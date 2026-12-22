@@ -1,0 +1,20 @@
+# Repository marker read by equip_rd.config.repo_root, and project metadata.
+name: "equip-rd-benchmark"
+owner: "Rafael Peres da Silva"
+stage: release-ready
+objective: "Release the datasets, case builder, scorer and baseline results of the EQUIP-RD study so that other methods can be evaluated across genetic ancestries."
+project_types:
+  - benchmark
+status: released
+visibility: public
+reuse_status: reusable
+data_sensitivity: public
+project_registry_url: "https://github.com/tkria/translational-intelligence"
+license: "Apache-2.0 (code); CC-BY-4.0 (data and documentation)"
+main_entry_point: "Makefile"
+validation_command: "make all"
+repository_url: "https://github.com/tkria/equip-rd-benchmark"
+release:
+  tag: "v1.0.0"
+  archive_status: deposited
+  archive_doi: "10.5281/zenodo.25533817"

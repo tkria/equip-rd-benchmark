@@ -1,0 +1,501 @@
+{
+  "note": "Every external file this repository downloads (fetched_by) and every resource its released data were derived from (derived_from). A download whose sha256 differs is rejected.",
+  "zenodo_doi": "10.5281/zenodo.25533817",
+  "zenodo_files_url": "https://zenodo.org/api/records/25533817/files",
+  "files": [
+    {
+      "path": "hgdp_wgs.20190516.statphase.autosomes.vcf.gz",
+      "url": "ftp://ngs.sanger.ac.uk/production/hgdp/hgdp_wgs.20190516/statphase/hgdp_wgs.20190516.statphase.autosomes.vcf.gz",
+      "sha256": "b325dafddc575f440c607d9f85e81a5a1a01d623e9cb0c8cd48077a6f8f07f89",
+      "bytes": 6318706296,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "HGDP whole genomes, statistically phased call set (Bergstrom et al. 2020, Science 367:eaay5012), Wellcome Sanger Institute",
+      "license": "Freely available with no restrictions on the types of analyses (release README); cite Bergstrom et al. 2020"
+    },
+    {
+      "path": "hgdp_wgs.20190516.statphase.autosomes.vcf.gz.tbi",
+      "url": "ftp://ngs.sanger.ac.uk/production/hgdp/hgdp_wgs.20190516/statphase/hgdp_wgs.20190516.statphase.autosomes.vcf.gz.tbi",
+      "sha256": "56bc698ebbac2f481b71abc9682e8530fa90b48d58e0d4d28239a1ab66631b3e",
+      "bytes": 2466051,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "index of the above",
+      "license": "as above"
+    },
+    {
+      "path": "GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "url": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/technical/reference/GRCh38_reference_genome/GRCh38_full_analysis_set_plus_decoy_hla.fa",
+      "sha256": "3b103f4742abfd54938fb0333e19ad067635c8eb86f1dbf0ce44b165c4292b50",
+      "bytes": 3263683042,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "GRCh38 full analysis set plus decoy and HLA (1000 Genomes Project)",
+      "license": "public"
+    },
+    {
+      "path": "GRCh38_full_analysis_set_plus_decoy_hla.fa.fai",
+      "url": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/technical/reference/GRCh38_reference_genome/GRCh38_full_analysis_set_plus_decoy_hla.fa.fai",
+      "sha256": "f361f004bdae5ca68d632458b01a3848d02834ac7176f378e177344d148a6a6d",
+      "bytes": 154196,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "index of the above",
+      "license": "public"
+    },
+    {
+      "path": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip",
+      "url": "{zenodo_files_url}/equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip/content",
+      "sha256": "79ca19798e00f8585de99f43da19706c6c62c4e7c8eaf14b88eb981b39333a82",
+      "bytes": 1622124731,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "unpacks": "gnomad_slim/ (44 files) and README.txt",
+      "source": "the slim gnomAD tables of this release, archived on Zenodo (tools/make_gnomad_slim.sh, packed by tools/make_zenodo_archive.py)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr1.slim.vcf.gz",
+      "sha256": "096cb10f9504bc9a5b26cb8f83eead9d5de0c87f251ae7c5613536caeaf8dc68",
+      "bytes": 161919051,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr1.slim.vcf.gz.tbi",
+      "sha256": "8f82b1b4a1d626b6e5fdf079edaf48acbf934a0935b8bed5e64d40ba9ad7e571",
+      "bytes": 74117,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr10.slim.vcf.gz",
+      "sha256": "7a50adc3bb8a5f3d7272e2e9fea9632a7cd3bded8c2d7ae26e7e73059f19f8c5",
+      "bytes": 64721334,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr10.slim.vcf.gz.tbi",
+      "sha256": "b058b72a1c650c5618ad8ad05e969ed3fcd38e8771697febf187113e1c53d5de",
+      "bytes": 34421,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr11.slim.vcf.gz",
+      "sha256": "9cfc661e4ec179314889ca576061a557c346447e4b2f6fc4425971b275c91520",
+      "bytes": 99340695,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr11.slim.vcf.gz.tbi",
+      "sha256": "b4e51c0f4f1da6fd56bdd1da9599d844bfea78ddee93a5635136a877beae8be6",
+      "bytes": 40033,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr12.slim.vcf.gz",
+      "sha256": "33ccfbf9dadc474eab67da36a8de4e3ff3d84dcec2aca7e36a5f17c2053ab74d",
+      "bytes": 90124665,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr12.slim.vcf.gz.tbi",
+      "sha256": "4723f43e9de918cfcfe059879b34a82222b0ea5264dc709e8f5ace242c709305",
+      "bytes": 40976,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr13.slim.vcf.gz",
+      "sha256": "b5d5cc2ee09baf8e45a26fc91aeedc484305ce075316324fa710ab06d710ee4c",
+      "bytes": 30112952,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr13.slim.vcf.gz.tbi",
+      "sha256": "85918cabc466951f24e89a5ff16494110b99fe51797d7e6780d89a897ed9d242",
+      "bytes": 16595,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr14.slim.vcf.gz",
+      "sha256": "f5fee3cff410e3e5d6c5a9c94058770d8216df31641f2386f8410ee35afb5909",
+      "bytes": 52253707,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr14.slim.vcf.gz.tbi",
+      "sha256": "f98e0e3b154fb1e1028a3f3ff365b716660805efcba6a99d7f4fe6701cde4215",
+      "bytes": 22919,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr15.slim.vcf.gz",
+      "sha256": "ffd37e4f6524005a04ae29bdef13261dcc98d6ab534b4ecbabc40521126656d5",
+      "bytes": 55281476,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr15.slim.vcf.gz.tbi",
+      "sha256": "02c17988b0f85971d04760292de40cc9568ac1f73addcb12e9a6c8086781e7bc",
+      "bytes": 22342,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr16.slim.vcf.gz",
+      "sha256": "b72dc85979077b74560e956bfc415e49a1b84c1b19945f890b16fe7a8fff11b9",
+      "bytes": 75850396,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr16.slim.vcf.gz.tbi",
+      "sha256": "ba8b2b04bdbbc754e7eb9c8eb7d7f573dbb9ac69eeefc1843c7cdf271c943b7d",
+      "bytes": 22703,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr17.slim.vcf.gz",
+      "sha256": "c5a8a5db729f8a68ffc00dc41ae80355972f655931f2c47cef381cb6ebaaebb9",
+      "bytes": 96823104,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr17.slim.vcf.gz.tbi",
+      "sha256": "54e876820566f2544c135d5c272811fa283e0f5d9973e5b9ffc574c0e8f5ff60",
+      "bytes": 32346,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr18.slim.vcf.gz",
+      "sha256": "a2c0dd357b2573782d2b5c241e70cc8d24f15fb53a754d0145b93ef3da9a4ebb",
+      "bytes": 26016356,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr18.slim.vcf.gz.tbi",
+      "sha256": "e3d70b51d44509db46fd41580eb6a302f3869e64aa5b9fd89006460bc19eb20b",
+      "bytes": 14160,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr19.slim.vcf.gz",
+      "sha256": "1256bdd4d4709a2531128dc1080e10c5ebca845f53b7d4916b5779372dfe2a2f",
+      "bytes": 118063249,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr19.slim.vcf.gz.tbi",
+      "sha256": "e73b404e4892ddab36b10e27f1950209aeadc2f42e29b2d4fc36ec1bee3d5dbe",
+      "bytes": 30061,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr2.slim.vcf.gz",
+      "sha256": "2a96ebbb80fcdb134e7f9d456f69203b5a6663deb0e8ce2d1dc87d96c021a92d",
+      "bytes": 123104508,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr2.slim.vcf.gz.tbi",
+      "sha256": "d2243a86502ce778e8cb8b6e33cfd65b81b30206dccbffb2fe997ee0b6645ecf",
+      "bytes": 59190,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr20.slim.vcf.gz",
+      "sha256": "4c29a2c04c7cd6b126244ed37ec76404fb7d519ba7ea4f782e55c37fdc3fb8d1",
+      "bytes": 43819876,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr20.slim.vcf.gz.tbi",
+      "sha256": "d443e12eece1bbce17e69d347b1b2a897bb3e1ee0b690fdf29bc86e95477a4ce",
+      "bytes": 16797,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr21.slim.vcf.gz",
+      "sha256": "1595b895d4c9c608dea2e0204ba1dff7af743dbc0eb378993b16a2675ec65e4f",
+      "bytes": 16554521,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr21.slim.vcf.gz.tbi",
+      "sha256": "a198d14093040886d1f27830bfc3b8e764df7dfd589ccd6357f7bf312326691b",
+      "bytes": 5886,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr22.slim.vcf.gz",
+      "sha256": "1c4f57b7bf669cf89156ad030ebe0deb45aa6b0b652c2b48416fa44087c2f68c",
+      "bytes": 36490580,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr22.slim.vcf.gz.tbi",
+      "sha256": "7df1ffefb5cfbb284cf9c1330b36b122fa38f987124220a9b0684296630c53b0",
+      "bytes": 10892,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr3.slim.vcf.gz",
+      "sha256": "abfd3a6cbf8d59cb1630b59e3d23ba9c7dc5733a612cbf5be93349dbbf33423a",
+      "bytes": 96480975,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr3.slim.vcf.gz.tbi",
+      "sha256": "6a09db5afc3ea1dfbbca03a2169ea142f31e2a14920ec3a751d20266b9428923",
+      "bytes": 48673,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr4.slim.vcf.gz",
+      "sha256": "cbd80a7472d8de7d06d7c34faca38ba56e0f2a68832beb614fd68e83b2ecd894",
+      "bytes": 67807324,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr4.slim.vcf.gz.tbi",
+      "sha256": "40d69427f20e2a09d9861843f01b4c079e633c2b95a10bcb9597685de9b2995b",
+      "bytes": 38016,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr5.slim.vcf.gz",
+      "sha256": "11e326ffcf2df88440703252c1751b02fcb7aae121324747bd2c1100943ac275",
+      "bytes": 74713711,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr5.slim.vcf.gz.tbi",
+      "sha256": "ea5cc208da1d9a7550f3af730fe69022cddb19818c02457590526a89445735e7",
+      "bytes": 39471,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr6.slim.vcf.gz",
+      "sha256": "2f213aa641e5b048af3742f9ca19245f049c03f2041a86784a5a78bba812dbe9",
+      "bytes": 82403928,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr6.slim.vcf.gz.tbi",
+      "sha256": "3924a0ca374646bc2e812568fe541931bededcbf2889836c9497203135ab9ec4",
+      "bytes": 41744,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr7.slim.vcf.gz",
+      "sha256": "45ba38b215a1e60aad3de42917d198be31cd97d3a3a054566abeac42a01822d1",
+      "bytes": 78192099,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr7.slim.vcf.gz.tbi",
+      "sha256": "bc3b370e185cb6bc1bc204a04d6c6ebe82fd8d32aacec86974c568d92650da06",
+      "bytes": 39439,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr8.slim.vcf.gz",
+      "sha256": "bf2ce41fb906fdeee8fa4593435826440f99744e1f5cc56507bb86060b19c0d6",
+      "bytes": 62322986,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr8.slim.vcf.gz.tbi",
+      "sha256": "14d2a7e193711d501b4a94eada0b147425039c22932fef6b0fe4ad2667ccf38b",
+      "bytes": 31313,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr9.slim.vcf.gz",
+      "sha256": "aed5abb013564300636635b9c9bd39c98b642d6e853fa0464c224d33da5626d0",
+      "bytes": 68999507,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    },
+    {
+      "path": "gnomad_slim/gnomad.exomes.v4.1.chr9.slim.vcf.gz.tbi",
+      "sha256": "276f90e702845746d0857abbcb97ef0c7f222a0a482c2556e035d6b360381116",
+      "bytes": 30835,
+      "fetched_by": "scripts/hgdp/fetch.py",
+      "source": "gnomAD v4.1 exomes, SNVs in data/analysis_region.bed.gz, FILTER and the 31 INFO fields the frequency rules read (tools/make_gnomad_slim.sh)",
+      "license": "CC0 1.0 (gnomAD); please acknowledge gnomAD",
+      "from_archive": "equip-rd-benchmark_gnomad-v4.1-slim_v1.0.0.zip"
+    }
+  ],
+  "derived_from": [
+    {
+      "name": "1000 Genomes Project high-coverage call set (NYGC), phased panel 20220422_3202_phased_SNV_INDEL_SV",
+      "url": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/",
+      "used_for": "data/genomes_1000g (coding SNVs of 120 genomes)",
+      "license": "open, no access or use restrictions (IGSR)"
+    },
+    {
+      "name": "gnomAD v4.1 exome sites",
+      "url": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1/vcf/exomes/",
+      "used_for": "data/frequency_1000g, data/causal_frequency.tsv, the slim tables",
+      "license": "CC0 1.0"
+    },
+    {
+      "name": "ClinVar VCF 20260728 (selection) and 20240730 (absence check)",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/",
+      "used_for": "data/diseases.tsv",
+      "license": "public domain (NCBI)",
+      "sha256": {
+        "clinvar_20260728.vcf.gz": "7592e22812d70314b53f73cbaaeb026e6e5e1549b3fab8f9a5f3d7a99ce00547",
+        "clinvar_20240730.vcf.gz": "746566551dc33fcc3ff418618721acb03b3d72a03d94b2db28c9ef3fa32caf80"
+      }
+    },
+    {
+      "name": "Human Phenotype Ontology v2026-06-23 (hp.json, phenotype.hpoa)",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/tag/v2026-06-23",
+      "used_for": "data/phenotype_profiles.tsv (term identifiers only)",
+      "license": "HPO terms of use (https://hpo.jax.org/license): cite the HPO and its release",
+      "sha256": {
+        "hp.json": "3b646565695329aa399e937883c68d5d424d0df5eaab2f22baa0e08d44fdbe87",
+        "phenotype.hpoa": "89004f85b253f980ffe84218d2c080665cbf67a57bbb322111d6a2db5eb31dff"
+      }
+    },
+    {
+      "name": "MANE v1.5 (Select and Plus Clinical) and GIAB stratifications v3.6 (low mappability and segmental duplications)",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.5/ ; https://ftp.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/genome-stratifications/v3.6/",
+      "used_for": "data/analysis_region.bed.gz",
+      "license": "public (NCBI, NIST)"
+    },
+    {
+      "name": "AlphaMissense hg38 predictions",
+      "url": "https://zenodo.org/records/10813168",
+      "used_for": "data/predictors/alphamissense.tsv",
+      "license": "CC BY 4.0 (Cheng et al. 2023)"
+    },
+    {
+      "name": "dbNSFP 4.1a (REVEL, ClinPred, BayesDel)",
+      "url": "https://doi.org/10.5281/zenodo.4323592",
+      "used_for": "not redistributed; research_code/scripts/it5/extract_predictors_union.py extracts the scores from your own copy",
+      "license": "academic, non-commercial use (dbNSFP licence); REVEL non-commercial"
+    }
+  ]
+}

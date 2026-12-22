@@ -1,0 +1,9 @@
+EQUIP-RD benchmark
+Copyright 2026 The authors (see CITATION.cff)
+
+Code in this repository is licensed under the Apache License, Version 2.0 (LICENSE). Datasets and documentation
+made by this project are licensed under the Creative Commons Attribution 4.0 International licence (LICENSE-DATA).
+
+The datasets are derived from the 1000 Genomes Project, gnomAD v4.1, ClinVar, the Human Phenotype Ontology
+(release 2026-06-23), AlphaMissense, MANE v1.5 and the GIAB genome stratifications v3.6. The HGDP genomes are rebuilt
+from the public release (Bergstrom et al. 2020) and are not redistributed. See THIRD_PARTY_NOTICES.md.

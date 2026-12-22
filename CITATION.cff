@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the paper below and the resources listed in THIRD_PARTY_NOTICES.md."
+title: "EQUIP-RD: an ancestry benchmark for rare-disease variant prioritisation"
+version: 1.0.0
+doi: 10.5281/zenodo.25533817
+repository-code: "https://github.com/tkria/equip-rd-benchmark"
+url: "https://github.com/tkria/equip-rd-benchmark"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - family-names: "Peres da Silva"
+    given-names: "Rafael"
+    affiliation: "Translational Intelligence, The Kids Research Institute Australia, Perth, WA, Australia; UWA Centre for Child Health Research, The University of Western Australia, Perth, WA, Australia"
+  - family-names: "Breen"
+    given-names: "James"
+    affiliation: "National Centre for Indigenous Genomics, Australian National University, Canberra, ACT, Australia; Black Ochre Data Labs (Indigenous Genomics), The Kids Research Institute Australia, Adelaide, SA, Australia"
+  - family-names: "Baynam"
+    given-names: "Gareth"
+    affiliation: "Rare Care Centre, Perth Children's Hospital, Perth, WA, Australia; Faculty of Health and Medical Sciences, The University of Western Australia, Perth, WA, Australia"
+  - family-names: "Lassmann"
+    given-names: "Timo"
+    affiliation: "Translational Intelligence, The Kids Research Institute Australia, Perth, WA, Australia; UWA Centre for Child Health Research, The University of Western Australia, Perth, WA, Australia"
+keywords:
+  - rare disease
+  - variant prioritisation
+  - genetic ancestry
+  - health equity
+  - allele frequency
+  - benchmark
+preferred-citation:
+  type: article
+  title: "EQUIP-RD: a benchmark of ancestry disparity across rare-disease variant prioritisation"
+  journal: "bioRxiv"
+  status: preprint
+  authors:
+    - family-names: "Peres da Silva"
+      given-names: "Rafael"
+      affiliation: "Translational Intelligence, The Kids Research Institute Australia, Perth, WA, Australia; UWA Centre for Child Health Research, The University of Western Australia, Perth, WA, Australia"
+    - family-names: "Breen"
+      given-names: "James"
+      affiliation: "National Centre for Indigenous Genomics, Australian National University, Canberra, ACT, Australia; Black Ochre Data Labs (Indigenous Genomics), The Kids Research Institute Australia, Adelaide, SA, Australia"
+    - family-names: "Baynam"
+      given-names: "Gareth"
+      affiliation: "Rare Care Centre, Perth Children's Hospital, Perth, WA, Australia; Faculty of Health and Medical Sciences, The University of Western Australia, Perth, WA, Australia"
+    - family-names: "Lassmann"
+      given-names: "Timo"
+      affiliation: "Translational Intelligence, The Kids Research Institute Australia, Perth, WA, Australia; UWA Centre for Child Health Research, The University of Western Australia, Perth, WA, Australia"
+  year: 2026
+references:
+  - type: data
+    title: "gnomAD v4.1"
+    authors:
+      - name: "gnomAD Project Consortium"
+    url: "https://gnomad.broadinstitute.org"
+    notes: "Guez et al. 2026, medRxiv, doi:10.64898/2026.03.23.26349081"
+  - type: data
+    title: "1000 Genomes Project high-coverage call set"
+    authors:
+      - name: "1000 Genomes Project Consortium"
+    url: "https://www.internationalgenome.org"
+  - type: data
+    title: "Human Genome Diversity Project whole genomes (Bergström et al. 2020)"
+    authors:
+      - family-names: "Bergström"
+        given-names: "Anders"
+    doi: "10.1126/science.aay5012"
+  - type: data
+    title: "ClinVar"
+    authors:
+      - name: "National Center for Biotechnology Information"
+    url: "https://www.ncbi.nlm.nih.gov/clinvar/"
+  - type: data
+    title: "Human Phenotype Ontology, release 2026-06-23"
+    authors:
+      - name: "Human Phenotype Ontology Consortium"
+    url: "https://hpo.jax.org"
+  - type: data
+    title: "AlphaMissense predictions"
+    authors:
+      - family-names: "Cheng"
+        given-names: "Jun"
+    doi: "10.1126/science.adg7492"

@@ -1,0 +1,48 @@
+## EQUIP-RD analysis script
+# Exomiser 15.x takes an analysis SCRIPT here: the sample, VCF, assembly and
+# output are CLI flags, not part of this file.
+---
+# PASS_ONLY: the only filter present removes non-coding consequences, which a
+# coding-restricted candidate set has none of, so nothing is actually dropped.
+# The runner asserts that by comparing ranked rows against candidates entering.
+analysisMode: PASS_ONLY
+# The values are maximum minor allele FREQUENCY percentages, not weights. An
+# empty map removes all cut-offs but also leaves every gene's mode of
+# inheritance UNDEFINED, and Exomiser then reports nothing at all (measured: 0
+# results from a VCF the exome preset scores fine). So the dominant model is
+# declared with a 100% cut-off: the model is available for scoring while the
+# frequency threshold cannot exclude anything. Combined with the empty
+# frequencySources below, Exomiser applies no frequency filtering whatsoever.
+inheritanceModes: {
+  AUTOSOMAL_DOMINANT: 100.0
+}
+# No frequency data loaded at all, so Exomiser cannot apply any frequency
+# treatment even in principle: the AF configuration from run_layer1.py is the
+# only frequency filtering anywhere in the pipeline. Verified to work in
+# combination with the variantEffectFilter below.
+frequencySources: []
+pathogenicitySources: [REVEL, MVP]
+# At least one VARIANT filter step is required. Measured: with no variant filter
+# at all Exomiser reports "0 filtered variants" and writes an empty result, even
+# for a VCF its own exome preset scores fine — the
+# "RUNNING AN ANALYSIS WITHOUT ANY VARIANT FILTERING" warning is effectively
+# fatal, not advisory. variantEffectFilter is used because it is the only filter
+# that removes nothing from a coding-restricted candidate set: every consequence
+# listed below is non-coding, and the candidate sets are MANE CDS variants.
+# Crucially it is NOT a frequency filter, so the AF configuration remains the
+# only frequency treatment, and it is identical in both arms.
+steps: [
+  variantEffectFilter: {
+    remove: [
+      UPSTREAM_GENE_VARIANT,
+      DOWNSTREAM_GENE_VARIANT,
+      INTERGENIC_VARIANT,
+      REGULATORY_REGION_VARIANT,
+      NON_CODING_TRANSCRIPT_EXON_VARIANT,
+      NON_CODING_TRANSCRIPT_INTRON_VARIANT
+    ]
+  },
+  inheritanceFilter: { },
+  omimPrioritiser: { },
+  hiPhivePrioritiser: { }
+]

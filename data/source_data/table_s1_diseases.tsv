@@ -1,0 +1,301 @@
+Gene	Disease	Disease identifiers	Causal variant (GRCh38)	ClinVar variation ID	ClinVar significance	Inheritance	Genotype placed	Consequence	Primary organ system	Phenotype terms
+ABCA12	Ichthyosis, congenital, autosomal recessive 4A	OMIM:601277	chr2:215001636:G:A	3384054	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the integument	7
+ABCA3	Surfactant metabolism dysfunction, pulmonary, 3	OMIM:610921	chr16:2323673:G:A	3580038	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the respiratory system	26
+ABCB11	Cholestasis, progressive familial intrahepatic 2	OMIM:601847	chr2:168971941:T:G	3776865	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the digestive system	13
+ABCB4	Cholestasis, intrahepatic, of pregnancy 3	OMIM:614972	chr7:87408164:A:G	3594920	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of prenatal development or birth	7
+ABCC6	Pseudoxanthoma elasticum	OMIM:264800	chr16:16188869:G:A	3780487	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the cardiovascular system	26
+ABCD4	Methylmalonic aciduria and homocystinuria, Cblj type	OMIM:614857	chr14:74296347:G:T	3576745	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	35
+ABHD16A	Spastic paraplegia 86, autosomal recessive	OMIM:619735	chr6:31693139:G:A	4292694	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	16
+ACADM	Acyl-Coa dehydrogenase, medium-chain, deficiency of	OMIM:201450	chr1:75761146:G:C	4739067	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	18
+ACADVL	Very long-chain acyl-CoA dehydrogenase deficiency	OMIM:201475	chr17:7223846:C:T	4727858	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of metabolism/homeostasis	28
+ACAN	Short stature and advanced bone age, with or without early-onset osteoarthritis and/or osteochondritis dissecans	OMIM:165800	chr15:88838812:A:T	3898520	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	15
+ACAT1	Alpha-methylacetoacetic aciduria	OMIM:203750	chr11:108138943:T:C	4293567	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	6
+ACTA1	Nemaline myopathy 3	OMIM:161800	chr1:229432783:C:T	3572955	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	38
+ACVRL1	Telangiectasia, hereditary hemorrhagic, type 2	OMIM:600376	chr12:51916137:C:T	4685539	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	38
+ADAR	Aicardi-Goutieres syndrome 6	OMIM:615010	chr1:154601564:G:A	3375734	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	22
+ADNP	Helsmoortel-van der Aa syndrome	OMIM:615873	chr20:50893580:A:C	3340566	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	112
+AGO1	Neurodevelopmental disorder with language delay and behavioral abnormalities, with or without seizures	OMIM:620292	chr1:35901519:G:A	3276168	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	35
+AHDC1	Xia-Gibbs syndrome	OMIM:615829	chr1:27551665:G:A	4845363	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	187
+AIPL1	Leber congenital amaurosis 4	OMIM:604393	chr17:6426922:A:T	3358958	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the eye	10
+AIRE	Autoimmune polyendocrinopathy syndrome , type I, with or without reversible metaphyseal dysplasia	OMIM:240300	chr21:44292310:G:A	3587692	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the immune system	57
+ALDH18A1	Spastic paraplegia 9A, autosomal dominant	OMIM:601162	chr10:95637176:G:A	3767627	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	31
+ALDH7A1	Epilepsy, pyridoxine-dependent	OMIM:266100	chr5:126550241:C:A	3339413	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	16
+ALG6	Congenital disorder of glycosylation, type Ic	OMIM:603147	chr1:63396566:G:T	4057465	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	11
+ALG8	Congenital disorder of glycosylation, type Ih	OMIM:608104	chr11:78124170:C:T	3574073	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the digestive system	33
+ALG9	Gillessen-Kaesbach-Nishimura syndrome	OMIM:263210	chr11:111865230:G:A	4705323	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the musculoskeletal system	35
+ALMS1	Alstrom syndrome	OMIM:203800	chr2:73451553:C:T	4768152	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	54
+ALPL	Hypophosphatasia, adult	OMIM:146300	chr1:21568133:G:A	3580031	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	13
+AMOTL1	Craniofaciocardiohepatic syndrome	OMIM:621192	chr11:94799660:G:A	3897539	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	108
+ANK1	Spherocytosis, type 1	OMIM:182900	chr8:41695180:C:A	3341320	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of blood and blood-forming tissues	8
+ANKRD11	KBG syndrome	OMIM:148050	chr16:89291094:G:A	3342373	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	54
+ANO5	Gnathodiaphyseal dysplasia	OMIM:166260	chr11:22250794:G:A	3337803	Pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	5
+AP5Z1	Spastic paraplegia 48, autosomal recessive	OMIM:613647	chr7:4784922:C:T	3777713	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	21
+APC	Adenomatous polyposis coli	OMIM:175100	chr5:112843509:G:T	3655971	Pathogenic	autosomal dominant	0|1	nonsense	Neoplasm	26
+ARID1A	Coffin-Siris syndrome 2	OMIM:614607	chr1:26767860:G:A	4680906	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	48
+ARID1B	Coffin-Siris syndrome 1	OMIM:135900	chr6:156779331:C:T	3340568	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	104
+ARL13B	Joubert syndrome 8	OMIM:612291	chr3:94043077:C:A	3589671	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	18
+ARSA	Metachromatic leukodystrophy	OMIM:250100	chr22:50626173:C:A	3588131	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	32
+ARSB	Mucopolysaccharidosis, type VI	OMIM:253200	chr5:78780649:C:A	3605151	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	61
+ASH1L	Intellectual developmental disorder, autosomal dominant 52	OMIM:617796	chr1:155480538:G:A	3900409	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	55
+ASXL3	Bainbridge-Ropers syndrome	OMIM:615485	chr18:33644943:C:T	3778645	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	88
+ATM	Ataxia-telangiectasia	OMIM:208900	chr11:108304813:C:T	3802771	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	47
+ATP1A1	Charcot-Marie-Tooth disease, axonal, type 2DD	OMIM:618036	chr1:116388756:C:T	3572864	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	10
+ATP1A3	Dystonia 12	OMIM:128235	chr19:41970304:G:A	3723594	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	16
+ATP6V1B2	Deafness, congenital, and onychodystrophy, autosomal dominant	OMIM:124480	chr8:20220383:G:A	3342486	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the integument	17
+ATP7B	Wilson disease	OMIM:277900	chr13:51937583:C:A	3576279	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	68
+BAP1	Tumor predisposition syndrome	OMIM:614327	chr3:52409878:T:C	3818824	Pathogenic	autosomal dominant	0|1	missense	Neoplasm	6
+BCKDHA	Maple syrup urine disease	OMIM:248600	chr19:41422643:G:C	3393412	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	22
+BCKDHB	Maple syrup urine disease, type Ib	OMIM:620698	chr6:80127549:C:T	3594153	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	7
+BCS1L	Gracile syndrome	OMIM:603358	chr2:218661167:T:G	3616593	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of metabolism/homeostasis	8
+BLM	Bloom syndrome	OMIM:210900	chr15:90761157:C:A	3340249	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the integument	42
+BMPR1A	Juvenile polyposis syndrome	OMIM:174900	chr10:86921666:G:A	3772866	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the digestive system	14
+BPTF	Neurodevelopmental disorder with dysmorphic facies and distal limb anomalies	OMIM:617755	chr17:67975804:C:T	3679943	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	27
+BRIP1	Fanconi anemia, complementation group J	OMIM:609054	chr17:61799245:C:A	3754316	Pathogenic	autosomal recessive	1|1	nonsense	Growth abnormality	8
+BTD	Biotinidase deficiencymultiple carboxylase deficiency, late-onset	OMIM:253260	chr3:15644320:T:C	3907157	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	26
+C12orf57	Temtamy syndrome	OMIM:218340	chr12:6944123:T:G	3625607	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of head or neck	34
+CACNA1A	Episodic ataxia, type 2	OMIM:108500	chr19:13452909:C:T	3483909	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	16
+CACNA1C	Timothy syndrome	OMIM:601005	chr12:2567731:T:C	3382740	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the cardiovascular system	29
+CAPN3	Muscular dystrophy, limb-girdle, type 2A	OMIM:253600	chr15:42388993:G:T	4688892	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	12
+CASR	Hypocalcemia, autosomal dominant 1	OMIM:601198	chr3:122283965:G:T	3485307	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of metabolism/homeostasis	17
+CCM2	Cerebral cavernous malformations 2	OMIM:603284	chr7:45068445:C:T	3572464	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	6
+CDAN1	Anemia, congenital dyserythropoietic, type Ia	OMIM:224120	chr15:42736719:G:A	3336216	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of blood and blood-forming tissues	20
+CDC42BPB	Chilton-Okur-Chung neurodevelopmental syndrome	OMIM:619841	chr14:102999631:G:A	3781031	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	102
+CDKN1B	Multiple endocrine neoplasia, type IV	OMIM:610755	chr12:12718014:A:T	3641354	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the endocrine system	11
+CENPF	Stromme syndrome	OMIM:243605	chr1:214642107:G:T	4699529	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	30
+CFH	Complement factor H deficiency	OMIM:609814	chr1:196715746:G:A	3381091	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the genitourinary system	7
+CFTR	Cystic fibrosis	OMIM:219700	chr7:117542103:G:T	3629912	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the respiratory system	31
+CHD3	Snijders Blok-Campeau syndrome	OMIM:618205	chr17:7908818:C:T	3376186	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	44
+CHD4	Sifrim-Hitz-Weiss syndrome	OMIM:617159	chr12:6592810:C:T	3766088	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	39
+CHRNG	Multiple pterygium syndrome, Lethal type	OMIM:253290	chr2:232540102:A:T	3586172	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the musculoskeletal system	25
+CHST6	Macular dystrophy, corneal, 1	OMIM:217800	chr16:75479447:C:T	3581262	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the eye	6
+CLCN1	Myotonia congenita, autosomal dominant	OMIM:160800	chr7:143316249:C:T	3340660	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	10
+CNGA3	Achromatopsia 2	OMIM:216900	chr2:98396360:G:T	3382582	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the eye	14
+CNOT3	Intellectual developmental disorder with speech delay, autism, and dysmorphic facies	OMIM:618672	chr19:54144033:C:T	3387823	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	40
+COL1A1	Osteogenesis imperfecta, type III	OMIM:259420	chr17:50196331:C:T	4075334	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	26
+COL1A2	Ehlers-danlos syndrome, type I	OMIM:130000	chr7:94405683:G:T	4075356	Pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	34
+COL2A1	Spondyloepiphyseal dysplasia congenita	OMIM:183900	chr12:47976919:C:T	3721123	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	37
+COL3A1	Ehlers-Danlos syndrome, Vascular type	OMIM:130050	chr2:188990343:G:A	4232233	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the respiratory system	52
+COL4A1	Brain small vessel disease 1 with or without ocular anomalies	OMIM:175780	chr13:110186490:C:T	3661676	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	46
+COL4A4	Alport syndrome 2, autosomal recessive	OMIM:203780	chr2:227057565:C:A	3585842	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the genitourinary system	14
+COL6A1	Bethlem myopathy 1A	OMIM:158810	chr21:45989635:G:C	4280643	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	48
+CP	ACERULOPLASMINEMIA	OMIM:604290	chr3:149185402:C:T	3629557	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	15
+CSNK2A1	Okur-Chung neurodevelopmental syndrome	OMIM:617062	chr20:505192:G:A	3359031	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	46
+CSNK2B	Poirier-Bienvenu neurodevelopmental syndrome	OMIM:618732	chr6:31666834:G:A	3341965	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	9
+CSPP1	Joubert syndrome 21	OMIM:615636	chr8:67074295:A:T	3357070	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	33
+CTLA4	Autoimmune lymphoproliferative syndrome, type V	OMIM:616100	chr2:203870882:C:T	4683129	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the immune system	23
+CUL3	Neurodevelopmental disorder with or without autism or seizures	OMIM:619239	chr2:224482000:G:A	4531822	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	22
+CUX1	Global developmental delay with or without impaired intellectual development	OMIM:618330	chr7:102201893:G:T	3767123	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	25
+CYB5R3	Methemoglobinemia due to deficiency of methemoglobin reductase	OMIM:250800	chr22:42631431:C:G	4531857	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	15
+CYBA	GRANULOMATOUS DISEASE, CHRONIC, AUTOSOMAL RECESSIVE, CYTOCHROME b-NEGATIVE	OMIM:233690	chr16:88651013:T:C	4072422	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the immune system	24
+CYP27A1	Cerebrotendinous xanthomatosis	OMIM:213700	chr2:218813083:C:T	3585668	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	37
+DGUOK	Mitochondrial DNA depletion syndrome 3 (hepatocerebral type)	OMIM:251880	chr2:73950634:G:A	3895753	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	36
+DHCR7	Smith-Lemli-Opitz syndrome	OMIM:270400	chr11:71437837:C:T	3709909	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	117
+DIAPH1	Seizures, cortical blindness, and microcephaly syndrome	OMIM:616632	chr5:141578568:G:A	3748740	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	11
+DNAAF11	Ciliary dyskinesia, primary, 19	OMIM:614935	chr8:132656903:A:C	3382932	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the respiratory system	13
+DNAH11	Ciliary dyskinesia, primary, 7	OMIM:611884	chr7:21636039:C:T	3776922	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the respiratory system	13
+DNAH5	Ciliary dyskinesia, primary, 3, with or without situs inversus	OMIM:608644	chr5:13708320:G:A	3591755	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the respiratory system	8
+DNMT3A	Tatton-Brown-Rahman syndrome	OMIM:615879	chr2:25248150:G:A	3603360	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	37
+DSC2	Arrhythmogenic right ventricular dysplasia, familial, 11	OMIM:610476	chr18:31091123:C:A	3613712	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the cardiovascular system	8
+DSP	Arrhythmogenic right ventricular dysplasia, familial, 8	OMIM:607450	chr6:7571572:C:T	3767931	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	7
+DUOXA2	Thyroid hormonogenesis, genetic defect in, 5	OMIM:274900	chr15:45116571:G:A	3577213	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the endocrine system	5
+DYNC1H1	Charcot-marie-tooth disease, axonal, type 2O	OMIM:614228	chr14:101980514:C:T	3613691	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	12
+DYSF	Miyoshi muscular dystrophy 1	OMIM:254130	chr2:71668754:G:A	3776168	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	11
+ECEL1	Arthrogryposis, distal, type 5D	OMIM:615065	chr2:232484105:G:A	3779602	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the musculoskeletal system	28
+ELAC2	Combined oxidative phosphorylation deficiency 17	OMIM:615440	chr17:13017723:G:T	3383145	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Growth abnormality	11
+ELANE	Neutropenia, severe congenital, 1, autosomal dominant	OMIM:202700	chr19:852331:G:A	3778313	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of blood and blood-forming tissues	10
+ENPP1	Cole disease	OMIM:615522	chr6:131872090:C:T	3593077	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the integument	15
+EPB42	Spherocytosis, type 5	OMIM:612690	chr15:43209331:G:A	3577128	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of blood and blood-forming tissues	8
+EPCAM	Diarrhea 5, with tufting enteropathy, congenital	OMIM:613217	chr2:47373850:C:G	3255333	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the digestive system	6
+ERCC4	Xeroderma pigmentosum, complementation group F	OMIM:278760	chr16:13935281:G:A	3578438	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the integument	28
+EXT1	Exostoses, multiple, type I	OMIM:133700	chr8:118110261:G:C	3340271	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	13
+EXT2	Exostoses, multiple, type II	OMIM:133701	chr11:44108125:C:G	3641347	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	13
+F2	Congenital prothrombin deficiency	OMIM:613679	chr11:46739280:C:T	3721020	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of blood and blood-forming tissues	10
+F5	Factor V deficiency	OMIM:227400	chr1:169514330:C:A	3376900	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of blood and blood-forming tissues	9
+F7	Factor VII deficiency	OMIM:227500	chr13:113118616:C:T	3351690	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of blood and blood-forming tissues	9
+FAM161A	Retinitis pigmentosa 28	OMIM:606068	chr2:61842306:C:A	4805425	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	5
+FANCA	Fanconi anemia	OMIM:227650	chr16:89782892:G:C	4081389	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the genitourinary system	34
+FAS	Autoimmune lymphoproliferative syndrome	OMIM:601859	chr10:89014133:A:T	4541559	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the immune system	25
+FBXO11	Intellectual developmental disorder with dysmorphic facies and behavioral abnormalities	OMIM:618089	chr2:47822284:C:T	4277376	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	122
+FICD	Spastic paraplegia 92, autosomal recessive	OMIM:620911	chr12:108519219:G:A	4822008	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	33
+FOXG1	Rett syndrome, congenital variant	OMIM:613454	chr14:28767923:T:G	4526890	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	48
+FOXN1	T-CELL IMMUNODEFICIENCY, CONGENITAL ALOPECIA, AND NAIL DYSTROPHY	OMIM:601705	chr17:28530798:G:A	3367209	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the integument	7
+FOXP2	Speech-language disorder-1	OMIM:602081	chr7:114652234:C:T	3764648	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	5
+FUS	Amyotrophic lateral sclerosis 6, with or without frontotemporal dementia	OMIM:608030	chr16:31191010:C:T	4792377	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	6
+G6PC1	Glycogen storage disease Ia	OMIM:232200	chr17:42911244:T:C	3336291	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	28
+GABRB3	Epilepsy, childhood absence, susceptibility to, 1	OMIM:600131	chr15:26772413:C:G	3754031	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	5
+GABRG2	Epileptic encephalopathy, early infantile, 74	OMIM:618396	chr5:162142286:A:T	3280411	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	16
+GALK1	Galactokinase deficiency with cataracts	OMIM:230200	chr17:75758250:A:G	3339547	Pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	6
+GAMT	Cerebral creatine deficiency syndrome 2	OMIM:612736	chr19:1399926:A:G	4537499	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	30
+GANAB	Polycystic kidney disease 3	OMIM:600666	chr11:62630747:G:A	3900707	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	5
+GLDC	Glycine encephalopathy	OMIM:605899	chr9:6534778:T:C	3597477	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	18
+GNRHR	Hypogonadotropic hypogonadism 7 without anosmia	OMIM:146110	chr4:67753867:G:A	3590756	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the genitourinary system	10
+GNS	Mucopolysaccharidosis, type IIID	OMIM:252940	chr12:64721621:G:A	3575157	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	69
+GP1BA	Bernard-Soulier syndrome	OMIM:231200	chr17:4933404:C:G	4087790	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of blood and blood-forming tissues	13
+GRHPR	Hyperoxaluria, primary, type II	OMIM:260000	chr9:37428498:C:T	3359188	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the genitourinary system	10
+GRIN1	Neurodevelopmental disorder with or without hyperkinetic movements and seizures, autosomal dominant	OMIM:614254	chr9:137163193:C:G	3342850	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	36
+GRIN2B	Intellectual developmental disorder, autosomal dominant 6, with or without seizures	OMIM:613970	chr12:13567109:G:T	3381750	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	19
+GSS	Hemolytic anemia due to glutathione synthetase deficiency	OMIM:231900	chr20:34929475:G:T	3587203	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of metabolism/homeostasis	6
+GYS2	Glycogen storage disease 0, liver	OMIM:240600	chr12:21575922:G:A	3574543	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of metabolism/homeostasis	6
+H3-3A	Bryant-Li-Bhoj neurodevelopmental syndrome 1	OMIM:619720	chr1:226064419:C:T	3343880	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	66
+HECW2	Neurodevelopmental disorder with hypotonia, seizures, and absent language	OMIM:617268	chr2:196242138:T:C	3364637	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	39
+HEXB	Sandhoff disease	OMIM:268800	chr5:74715623:G:T	3592761	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	34
+HGD	Alkaptonuria	OMIM:203500	chr3:120633256:C:A	3385043	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	25
+HLCS	Holocarboxylase synthetase deficiency	OMIM:253270	chr21:36936724:C:A	3587678	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	22
+HNRNPU	Epileptic encephalopathy, early infantile, 54	OMIM:617391	chr1:244863683:G:A	3897867	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	17
+HPD	Hawkinsinuria	OMIM:140350	chr12:121847138:G:A	3574324	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of metabolism/homeostasis	11
+HSD3B2	Adrenal hyperplasia, congenital, due to 3-beta-hydroxysteroid dehydrogenase 2 deficiency	OMIM:201810	chr1:119422250:G:T	3578252	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the genitourinary system	20
+IDUA	Hurler syndrome	OMIM:607014	chr4:1001712:G:T	3591555	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	63
+INSR	Hyperinsulinemic hypoglycemia, familial, 5	OMIM:609968	chr19:7125483:G:A	3896504	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the endocrine system	5
+ITGA2B	Bleeding disorder, platelet-type, 16	OMIM:187800	chr17:44384950:C:T	3891410	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of blood and blood-forming tissues	8
+ITGA3	Interstitial lung disease, nephrotic syndrome, and epidermolysis bullosa, congenital	OMIM:614748	chr17:50071380:G:A	3358856	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the integument	31
+ITGB4	Epidermolysis bullosa, junctional, with pyloric atresia	OMIM:226730	chr17:75751037:G:A	3582978	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the integument	20
+ITPR1	Spinocerebellar ataxia 29, congenital nonprogressive	OMIM:117360	chr3:4811293:C:T	3377491	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	135
+KCNJ1	Bartter syndrome, type 2	OMIM:241200	chr11:128839936:A:T	3599178	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	47
+KCNQ2	Seizures, benign familial neonatal, 1	OMIM:121200	chr20:63433846:G:A	3775845	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	6
+KCNT1	Developmental and epileptic encephalopathy 14	OMIM:614959	chr9:135768866:A:G	3776017	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	31
+KDM2B	Neurodevelopmental disorder with congenital cardiac defects and variable renal and ocular abnormalities	OMIM:621474	chr12:121453166:C:T	3340739	Pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	135
+KIF11	Microcephaly with or without chorioretinopathy, lymphedema, or impaired intellectual development	OMIM:152950	chr10:92621445:G:T	3637353	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	39
+KIF5C	Cortical dysplasia, complex, with other brain malformations 2	OMIM:615282	chr2:148941617:A:G	3384044	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	19
+KMT2A	Wiedemann-Steiner syndrome	OMIM:605130	chr11:118501042:T:C	3337230	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	74
+KMT2E	O'donnell-Luria-Rodan syndrome	OMIM:618512	chr7:105110350:C:T	3698655	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	27
+KRAS	Noonan syndrome 3	OMIM:609942	chr12:25227320:C:G	4698285	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	57
+LCAT	Fish-Eye disease	OMIM:136120	chr16:67942698:C:T	3581208	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	5
+LDLR	Hypercholesterolemia, familial, 1	OMIM:143890	chr19:11105496:G:C	3776094	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the integument	5
+LIPA	Wolman disease	OMIM:620151	chr10:89228334:G:T	4691978	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the digestive system	9
+LMX1B	Focal segmental glomerulosclerosis 10	OMIM:256020	chr9:126615472:C:T	3720898	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the genitourinary system	5
+LPL	Hyperlipidemia, familial combined, 3	OMIM:144250	chr8:19939443:G:C	3595455	Pathogenic	autosomal dominant	0|1	missense	Abnormality of metabolism/homeostasis	8
+LRP2	Donnai-Barrow syndrome	OMIM:222448	chr2:169213840:G:A	3584816	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	37
+LZTR1	Noonan syndrome 2	OMIM:605275	chr22:20985886:C:A	3376218	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	77
+MAFB	Multicentric carpotarsal osteolysis syndrome	OMIM:166300	chr20:40688675:G:A	3381372	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	26
+MAP2K1	Cardiofaciocutaneous syndrome 3	OMIM:615279	chr15:66444666:G:T	3897831	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	22
+MAT1A	Methionine adenosyltransferase I/III deficiency	OMIM:250850	chr10:80284020:C:A	3375460	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	7
+MBD4	Tumor predisposition syndrome 2	OMIM:619975	chr3:129433222:C:T	4104668	Pathogenic	autosomal dominant	0|1	nonsense	Neoplasm	8
+MED13	Intellectual developmental disorder 61	OMIM:618009	chr17:61984841:T:C	3391500	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	19
+MFSD8	Macular dystrophy with central cone involvement	OMIM:616170	chr4:127930771:G:A	3590143	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	9
+MKKS	Mckusick-Kaufman syndrome	OMIM:236700	chr20:10407717:G:A	4057102	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the genitourinary system	19
+MLH3	Colorectal cancer	OMIM:114500	chr14:75048389:G:A	3396646	Pathogenic	autosomal dominant	0|1	nonsense	Neoplasm	6
+MRPL49	Perrault syndrome 1	OMIM:233400	chr11:65125520:C:T	2691723	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	23
+MSH3	Familial adenomatous polyposis 4	OMIM:617100	chr5:80864845:T:A	3379266	Pathogenic	autosomal recessive	1|1	nonsense	Neoplasm	9
+MTO1	Combined oxidative phosphorylation deficiency 10	OMIM:614702	chr6:73482575:T:G	3399615	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of metabolism/homeostasis	25
+MYO7A	Usher syndrome, type I	OMIM:276900	chr11:77213900:G:A	3382102	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	8
+NAA15	Intellectual developmental disorder, autosomal dominant 50, with behavioral abnormalities	OMIM:617787	chr4:139340916:G:A	4755718	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	9
+NAGLU	Charcot-Marie-Tooth disease, axonal, type 2V	OMIM:616491	chr17:42543316:C:T	3336527	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	10
+NALCN	Congenital contractures of the limbs and face, hypotonia, and developmental delay	OMIM:616266	chr13:101074647:G:A	4685487	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	39
+NBN	Nijmegen breakage syndrome	OMIM:251260	chr8:89981421:T:A	3648811	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	75
+NEK8	Polycystic kidney disease 8	OMIM:620903	chr17:28740540:C:T	3581785	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the genitourinary system	12
+NF2	Neurofibromatosis, type II	OMIM:101000	chr22:29671940:G:T	3382022	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	29
+NFIX	Malan syndrome	OMIM:614753	chr19:13025375:C:T	3342856	Pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	33
+NIPBL	Cornelia de Lange syndrome 1	OMIM:122470	chr5:36953739:G:A	3338842	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	125
+NKX2-5	Atrial septal defect 7, with or without AV conduction defects	OMIM:108900	chr5:173233069:G:A	3920040	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	13
+NOTCH3	Cerebral arteriopathy, autosomal dominant, with subcortical infarctsand leukoencephalopathy	OMIM:125310	chr19:15191648:C:A	3571609	Pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	25
+NPHS1	Nephrotic syndrome, type 1	OMIM:256300	chr19:35849063:C:A	3583727	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the genitourinary system	22
+NPHS2	Nephrotic syndrome, type 2	OMIM:600995	chr1:179575863:A:G	3574492	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the genitourinary system	7
+NR5A1	46,xx sex reversal 4	OMIM:617480	chr9:124500713:C:T	3596432	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the genitourinary system	8
+NTHL1	Familial adenomatous polyposis 3	OMIM:616415	chr16:2043712:G:T	3881358	Pathogenic	autosomal recessive	1|1	nonsense	Neoplasm	10
+OPA1	Optic atrophy 1	OMIM:165500	chr3:193692090:T:C	3338791	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the eye	14
+OPLAH	5-@oxoprolinase deficiency	OMIM:260005	chr8:144056465:G:A	4081569	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the digestive system	8
+PAH	Phenylketonuria	OMIM:261600	chr12:102855330:C:T	4540587	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	27
+PAX2	Congenital anomalies of kidney and urinary tract, susceptibility to	OMIM:610805	chr10:100749908:T:C	3602563	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the genitourinary system	5
+PAX3	Waardenburg syndrome, type 1	OMIM:193500	chr2:222297121:C:T	3337438	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	26
+PAX6	Aniridia	OMIM:106210	chr11:31801605:T:A	3383182	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the eye	24
+PCCA	Propionic acidemia	OMIM:606054	chr13:100262768:T:A	3384972	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	36
+PEX10	Peroxisome biogenesis disorder 6A (Zellweger)	OMIM:614870	chr1:2412500:C:G	3336181	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	13
+PEX6	Peroxisome biogenesis disorder 4A (Zellweger)	OMIM:614862	chr6:42966411:G:A	4294475	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	14
+PEX7	Rhizomelic chondrodysplasia punctata, type 1	OMIM:215100	chr6:136826413:T:G	3336540	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	28
+PHGDH	Phosphoglycerate dehydrogenase deficiency	OMIM:601815	chr1:119726861:C:T	4761805	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	15
+PIEZO2	Arthrogryposis, distal, type 5	OMIM:108145	chr18:10762976:C:T	3340624	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	40
+PIGN	Multiple congenital anomalies-hypotonia-seizures syndrome 1	OMIM:614080	chr18:62145973:C:T	3619707	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	54
+PIK3CD	Immunodeficiency 14	OMIM:615513	chr1:9720794:A:C	4684967	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the immune system	14
+PIK3R1	Short syndrome	OMIM:269880	chr5:68296313:A:T	3767319	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	52
+PKD1	Polycystic kidneys	OMIM:173900	chr16:2090999:C:T	3384003	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	8
+PKD2	Polycystic kidney disease 2	OMIM:613095	chr4:88019529:G:T	4531949	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the genitourinary system	18
+PKHD1	Polycystic kidney disease 4 with or without polycystic liver disease	OMIM:263200	chr6:51748083:C:A	3336522	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the digestive system	22
+PKP2	Arrhythmogenic right ventricular dysplasia, familial, 9	OMIM:609040	chr12:32796177:G:T	3338804	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	12
+PLOD1	Ehlers-Danlos syndrome, kyphoscoliotic type, 1	OMIM:225400	chr1:11966255:G:A	3579974	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the musculoskeletal system	52
+PMM2	Congenital disorder of glycosylation, type Ia	OMIM:212065	chr16:8811116:G:C	3339387	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	71
+PNKP	Developmental and epileptic encephalopathy 12	OMIM:613722	chr19:49862064:C:A	3375370	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	10
+POR	Antley-Bixler syndrome with genital anomalies and disordered steroidogenesis	OMIM:201750	chr7:75985947:T:C	3339945	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	71
+PPP2R1A	Houge-Janssens syndrome 2	OMIM:616362	chr19:52212727:G:A	3649140	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	36
+PPP2R5C	Houge-Janssens syndrome 4	OMIM:621185	chr14:101856736:T:C	4076587	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	115
+PRKCG	Spinocerebellar ataxia 14	OMIM:605361	chr19:53884178:C:A	3584067	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	15
+PRMT7	Short stature, brachydactyly, intellectual developmental disability, and seizures	OMIM:617157	chr16:68337544:T:A	3366822	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	63
+PROP1	Pituitary hormone deficiency, combined, 2	OMIM:262600	chr5:177993016:C:T	4526068	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the endocrine system	14
+PSEN1	Pick disease of brain	OMIM:172700	chr14:73198045:T:G	4071989	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	17
+PTPN11	Noonan syndrome 1	OMIM:163950	chr12:112473028:A:G	3376136	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	57
+PTS	Hyperphenylalaninemia, BH4-deficient, A	OMIM:261640	chr11:112228604:A:G	4750137	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	27
+PUF60	Verheij syndrome	OMIM:615583	chr8:143818516:G:A	3340606	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	37
+RAB27A	Griscelli syndrome, type 2	OMIM:607624	chr15:55205659:G:A	3363143	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the integument	12
+RAB3GAP1	Warburg micro syndrome 1	OMIM:600118	chr2:135120906:C:T	3901645	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	37
+RAG2	Combined cellular and humoral immune defects with granulomas	OMIM:233650	chr11:36593653:C:T	3599592	Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the immune system	5
+RAI1	Smith-Magenis syndrome	OMIM:182290	chr17:17798244:C:T	3312557	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	78
+RARS2	Pontocerebellar hypoplasia, type 6	OMIM:611523	chr6:87515019:G:A	3255582	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	38
+RB1	RETINOBLASTOMA	OMIM:180200	chr13:48303913:A:G	3787240	Likely pathogenic	autosomal dominant	0|1	missense	Neoplasm	11
+RERE	Neurodevelopmental disorder with or without anomalies of the brain, eye, or heart	OMIM:616975	chr1:8358237:T:G	4075321	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	86
+RFX6	Mitchell-Riley syndrome	OMIM:615710	chr6:116919267:C:T	3384097	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the digestive system	18
+RIT1	Noonan syndrome 8	OMIM:615355	chr1:155904471:A:G	3382471	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the cardiovascular system	30
+RP1	Retinitis pigmentosa 1	OMIM:180100	chr8:54626025:C:T	3775460	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	10
+RPE65	Leber congenital amaurosis, type II	OMIM:204100	chr1:68429799:G:A	3758005	Pathogenic	autosomal recessive	1|1	missense	Abnormality of the eye	16
+RYR1	Malignant hyperthermia, susceptibility to, 1	OMIM:145600	chr19:38452964:C:A	4820220	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of metabolism/homeostasis	11
+SCAF4	Fliedner-Zweier syndrome	OMIM:620511	chr21:31693468:G:A	3899522	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	36
+SCN2A	Epileptic encephalopathy, early infantile, 11	OMIM:613721	chr2:165354603:G:T	3897643	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	11
+SCN8A	Epileptic encephalopathy, early infantile, 13	OMIM:614558	chr12:51794620:G:T	3375774	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	26
+SCNN1A	Liddle syndrome 3	OMIM:618126	chr12:6349187:G:A	3575087	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the endocrine system	5
+SDHB	Gastrointestinal stromal tumor	OMIM:606764	chr1:17022650:G:T	4788956	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the digestive system	8
+SLC12A3	Gitelman syndrome	OMIM:263800	chr16:56904410:A:G	3581074	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	37
+SLC25A13	Citrullinemia, type II, adult-onset	OMIM:603471	chr7:96121703:A:C	3336478	Pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	17
+SLC26A3	Diarrhea 1, secretory chloride, congenital	OMIM:214700	chr7:107783285:C:T	3594229	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of metabolism/homeostasis	18
+SLC26A4	Pendred syndrome	OMIM:274600	chr7:107690124:G:C	3384109	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the ear	8
+SLC3A1	Cystinuria	OMIM:220100	chr2:44312619:C:T	3586670	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the genitourinary system	7
+SLC45A2	Albinism, oculocutaneous, type IV	OMIM:606574	chr5:33944785:C:T	3336588	Pathogenic/Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the eye	7
+SMPD1	Niemann-Pick disease, type A	OMIM:257200	chr11:6391803:G:C	3768650	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	37
+SOD1	Amyotrophic lateral sclerosis 1	OMIM:105400	chr21:31668556:G:C	3602194	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	13
+SOX11	Intellectual developmental disorder with microcephaly and with or without ocular malformations or hypogonadotropic hypogonadism	OMIM:615866	chr2:5693026:C:A	4082371	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	39
+SOX5	Lamb-Shaffer syndrome	OMIM:616803	chr12:23543291:A:G	3382648	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	27
+SOX9	Campomelic dysplasia	OMIM:114290	chr17:72123926:C:T	3375473	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	89
+SPAST	Spastic paraplegia 4, autosomal dominant	OMIM:182601	chr2:32144956:G:A	3378005	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	22
+SPEN	Radio-Tartaglia syndrome	OMIM:619312	chr1:15935742:C:T	4076208	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	78
+SPG11	Amyotrophic lateral sclerosis 5, juvenile	OMIM:602099	chr15:44572755:G:A	3577141	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	16
+SPTB	Spherocytosis, type 2	OMIM:616649	chr14:64793046:C:A	3382032	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of blood and blood-forming tissues	8
+SPTBN1	Developmental delay, impaired speech, and behavioral abnormalities	OMIM:619475	chr2:54631207:C:T	4087713	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	186
+SRRM2	Intellectual developmental disorder, autosomal dominant 72	OMIM:620439	chr16:2756569:C:T	3358975	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	33
+STIM1	Stormorken syndrome	OMIM:185070	chr11:3967560:C:T	4532276	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of blood and blood-forming tissues	26
+STING1	STING-associated vasculopathy, infantile-onset	OMIM:615934	chr5:139477423:C:G	3383481	Pathogenic	autosomal dominant	0|1	missense	Abnormality of the immune system	38
+STK11	Melanoma, cutaneous malignant	OMIM:155600	chr19:1207060:C:G	3892570	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the integument	6
+STK4	Immunodeficiency-110 with lymphoproliferation	OMIM:614868	chr20:44981926:C:T	3587269	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the immune system	25
+STX11	Hemophagocytic lymphohistiocytosis, familial, 4	OMIM:603552	chr6:144187023:C:A	3593212	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the immune system	19
+SURF1	Leigh syndrome	OMIM:256000	chr9:133352752:A:C	3336110	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the nervous system	30
+TBK1	Frontotemporal dementia and/or amyotrophic lateral sclerosis 4	OMIM:616439	chr12:64495749:A:C	4709988	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	17
+TCF4	Pitt-Hopkins syndrome	OMIM:610954	chr18:55228987:C:A	3383034	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of head or neck	59
+TCTN2	Meckel syndrome, type 8	OMIM:613885	chr12:123690557:C:T	3574349	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	22
+TECRL	Ventricular tachycardia, catecholaminergic polymorphic, 3	OMIM:614021	chr4:64309916:A:T	3805415	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the cardiovascular system	12
+TEK	Glaucoma 3, primary congenital, E	OMIM:617272	chr9:27192551:C:T	3780702	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the eye	5
+TG	Thyroid dyshormonogenesis 3	OMIM:274700	chr8:132908209:C:T	3595263	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the endocrine system	27
+TGFB2	Loeys-Dietz syndrome 4	OMIM:614816	chr1:218436029:A:T	3360082	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	45
+TGFBR1	Loeys-Dietz syndrome 1	OMIM:609192	chr9:99137957:C:G	3806422	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	59
+TGFBR2	Loeys-Dietz syndrome 2	OMIM:610168	chr3:30672253:G:A	3363263	Pathogenic	autosomal dominant	0|1	missense	Abnormality of the cardiovascular system	62
+TMEM127	PHEOCHROMOCYTOMA	OMIM:171300	chr2:96253991:G:T	3587020	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	16
+TNFAIP3	Autoinflammatory syndrome, familial, Behcet-like	OMIM:616744	chr6:137871486:C:T	3718613	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the immune system	14
+TNRC6B	Global developmental delay with speech and behavioral abnormalities	OMIM:619243	chr22:40266991:C:T	3338309	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	24
+TRIO	Intellectual developmental disorder, autosomal dominant 44, with microcephaly	OMIM:617061	chr5:14394050:C:T	3366985	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	66
+TRPC6	Focal segmental glomerulosclerosis 2	OMIM:603965	chr11:101453086:G:T	3598781	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the genitourinary system	6
+TRPS1	Trichorhinophalangeal syndrome, type I	OMIM:190350	chr8:115604801:T:A	3757862	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the musculoskeletal system	53
+TSC1	Tuberous sclerosis-1	OMIM:191100	chr9:132910631:A:T	4085150	Pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	37
+TSC2	Tuberous sclerosis-2	OMIM:613254	chr16:2062600:G:A	3609734	Likely pathogenic	autosomal dominant	0|1	missense	Neoplasm	38
+TTN	Cardiomyopathy, dilated, 1G	OMIM:604145	chr2:178740065:C:A	3812277	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the cardiovascular system	7
+TTR	Amyloidosis, hereditary, transthyretin-related	OMIM:105210	chr18:31595246:G:C	3464275	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	51
+TUBA4A	Congenital myopathy 26	OMIM:621225	chr2:219251020:G:A	4854417	Pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	25
+TYRP1	Albinism, oculocutaneous, type III	OMIM:203290	chr9:12694084:T:C	3336274	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the integument	5
+UCHL1	Spastic paraplegia 79A, autosomal dominant	OMIM:620221	chr4:41257735:C:T	4531939	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	11
+UMOD	Tubulointerstitial kidney disease, autosomal dominant, 1	OMIM:162000	chr16:20348897:C:A	3578761	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the genitourinary system	33
+UNC80	Hypotonia, infantile, with psychomotor retardation and characteristic facies 2	OMIM:616801	chr2:209793792:C:T	3681924	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	50
+USH2A	Retinitis pigmentosa 39	OMIM:613809	chr1:215877785:C:T	3657649	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the eye	6
+VCP	Charcot-Marie-Tooth disease, axonal, type 2Y	OMIM:616687	chr9:35066710:G:A	3768936	Pathogenic/Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of limbs	12
+VPS13B	Cohen syndrome	OMIM:216550	chr8:99823874:C:T	3595014	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of head or neck	59
+WAC	Desanto-Shinawi syndrome	OMIM:616708	chr10:28583426:C:G	4293612	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	37
+WNT1	Osteogenesis imperfecta, type XV	OMIM:615220	chr12:48980462:G:A	3336151	Likely pathogenic	autosomal recessive	1|1	missense	Abnormality of the musculoskeletal system	12
+ZBTB20	Primrose syndrome	OMIM:259050	chr3:114339334:C:T	3377072	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the musculoskeletal system	86
+ZBTB7A	Macrocephaly, neurodevelopmental delay, lymphoid hyperplasia, and persistent fetal hemoglobin	OMIM:619769	chr19:4054003:G:T	3573594	Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of the nervous system	26
+ZEB2	Mowat-Wilson syndrome	OMIM:235730	chr2:144400022:T:G	4082197	Likely pathogenic	autosomal dominant	0|1	missense	Abnormality of the nervous system	67
+ZMYM2	Neurodevelopmental-craniofacial syndrome with variable renal and cardiac abnormalities	OMIM:619522	chr13:20082795:C:T	3365273	Pathogenic/Likely pathogenic	autosomal dominant	0|1	nonsense	Abnormality of head or neck	71
+ZMYND10	Ciliary dyskinesia, primary, 22	OMIM:615444	chr3:50342083:G:A	3617264	Pathogenic/Likely pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the respiratory system	17
+ZNF142	Neurodevelopmental disorder with impaired speech and hyperkinetic movements	OMIM:618425	chr2:218644610:G:A	3896767	Pathogenic	autosomal recessive	1|1	nonsense	Abnormality of the nervous system	14

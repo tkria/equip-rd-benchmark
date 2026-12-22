@@ -1,0 +1,1492 @@
+# Ported verbatim from equitable_vus@c31b646 configs/poc.yaml (frozen-study parameters).
+# Iteration-3 parameters are appended in the 'iteration3' block at the end.
+
+# EQUIP-RD — central scientific configuration for the proof of concept.
+#
+# Every scientific parameter of the POC lives here. Code must read values from
+# this file rather than hard-coding thresholds, field names, group lists or
+# sample sets. Sections for layers that are not yet implemented are present so
+# that later layers extend this file instead of replacing it; they are marked
+# `implemented: false` and are not read by any Layer-0 code.
+#
+# Provenance rule: any result must record the config_id below together with the
+# code commit and the resource manifest checksums (data/manifests/).
+
+schema_version: 1
+config_id: layer0-v1
+description: >-
+  Layer 0 foundation: frozen genomic backgrounds, coding-region definition,
+  gnomAD v4.1 frequency reference, and the frequency configurations that
+  Layer 1 will compare. No filtering experiment is executed at Layer 0.
+
+# ---------------------------------------------------------------------------
+# Genome build and coordinate conventions
+# ---------------------------------------------------------------------------
+genome:
+  build: GRCh38
+  # 1000 Genomes 30x analysis-set reference (no ALT contigs, plus decoy/HLA).
+  # Same reference used by the NYGC pipeline that produced the background
+  # callset, so background coordinates need no liftover.
+  reference_resource_id: reference_grch38_1kg_analysis_set
+  contig_naming: ucsc            # chr-prefixed; 1kGP 30x, gnomAD v4.1 and MANE all agree
+  analysis_contigs:              # Layer 1 scope
+    - chr1
+    - chr2
+    - chr3
+    - chr4
+    - chr5
+    - chr6
+    - chr7
+    - chr8
+    - chr9
+    - chr10
+    - chr11
+    - chr12
+    - chr13
+    - chr14
+    - chr15
+    - chr16
+    - chr17
+    - chr18
+    - chr19
+    - chr20
+    - chr21
+    - chr22
+  # chrX/chrY are excluded from Layer 1 because ploidy handling and the
+  # pseudoautosomal regions require decisions (sex-aware genotype counting)
+  # that are not needed for the autosomal candidate-burden comparison.
+  # Layer 6 must revisit this if X-linked inheritance models are included.
+  excluded_contigs: [chrX, chrY, chrM]
+
+# ---------------------------------------------------------------------------
+# Genomic backgrounds
+# ---------------------------------------------------------------------------
+backgrounds:
+  source_resource_id: onekg_30x_phased_panel
+  # Ancestry labels are the population labels reported by the 1000 Genomes
+  # Project. They are NOT computationally inferred, and they are NOT gnomAD
+  # genetic-ancestry groups (see frequency.ancestry_label_mapping).
+  label_source: 1000g_reported_population
+  require_unrelated: true
+  relatedness_source_resource_id: onekg_sample_pedigree_population
+
+  # Layer 1 design: one homogeneous population per superpopulation, so that
+  # "genomic background" varies along a single, interpretable axis. Using
+  # superpopulation-wide sampling would mix multiple populations per group and
+  # confound within-group heterogeneity with the between-group contrast.
+  selection:
+    design: one_population_per_superpopulation
+    populations:
+      AFR: YRI       # Yoruba in Ibadan, Nigeria
+      EUR: CEU       # Utah residents of Northern/Western European ancestry
+      EAS: CHB       # Han Chinese in Beijing, China
+    n_per_population: 5
+    # Deterministic and reproducible without randomness: lexicographic order of
+    # sample_id among eligible samples. No seed is required.
+    rule: first_n_by_sorted_sample_id
+    seed: null
+    eligibility:
+      unrelated_only: true          # sample must be in the 2504 unrelated set
+      both_parents_absent: true     # pedigree father_id and mother_id must be "0"
+      must_be_in_callset: true      # sample column must exist in the background VCF
+  frozen_manifest: data/manifests/backgrounds_layer1.tsv
+
+  # How the carried-variant cache is cut from the remote background callset.
+  extraction:
+    # Opposite conclusion to the gnomAD panel, for a concrete reason: the coding
+    # target is ~1% of the genome and this callset is genome-wide WGS, so seeking
+    # to the coding intervals transfers a small fraction of the 29.8 GB release,
+    # whereas gnomAD's exome release has its variants concentrated in coding
+    # sequence and is therefore cheaper to stream whole. Both modes are
+    # available on both resources; the default reflects what was measured.
+    mode: windows
+    # Remote region queries against this callset are latency-bound, not
+    # bandwidth-bound: 100 coding intervals of chr21 took 97 s of wall clock for
+    # 0.75 s of CPU, about 1 s per interval. At the measured 5.5 MB/s link speed
+    # one request therefore costs as much wall clock as ~5 MB of transfer, so
+    # merging two nearby intervals into one request pays for itself whenever the
+    # gap between them is worth less than that in file bytes — for this callset,
+    # gaps up to a few hundred kb.
+    # Measured on chr21 (1901 coding intervals, 0.32 Mb of CDS):
+    #   slop      windows   window coverage   approx transfer of the 427 MB contig
+    #   0            1901          0.32 Mb     ~5 MB, but 1901 latency-bound requests
+    #   2000          628          4.75 Mb     ~43 MB
+    #   10000         183          9.64 Mb     ~88 MB
+    # 2000 is the working compromise: it removes two thirds of the requests while
+    # transferring a fifth of what a 10 kb slop moves, and stays far below the
+    # 29.8 GB a full stream would read. This is transfer tuning only — what the
+    # cache contains is fixed by retain_window_slop_bp — so it can be overridden
+    # per run with --query-slop without affecting any result.
+    query_window_slop_bp: 2000
+    # What is kept, as opposed to what is requested. Mirrors
+    # frequency.panel.query_window_slop_bp so the backgrounds and the frequency
+    # panel cover identical territory, and so raising
+    # variants.region.padding_bp to <= 50 needs no re-extraction of either.
+    retain_window_slop_bp: 50
+    cache_dir: data/interim/backgrounds
+    # A variant enters the cache only if the selected samples actually carry it,
+    # so the cache is "what these backgrounds have", not "what the panel holds".
+    require_carried: true
+    # Indels and other classes are kept in the cache and excluded by the
+    # analysis, so Layer 2 spike-ins do not need a re-extraction.
+    keep_all_variant_classes: true
+
+# ---------------------------------------------------------------------------
+# Variant space
+# ---------------------------------------------------------------------------
+variants:
+  classes: [SNV]                 # single-nucleotide substitutions only at Layer 1
+  exclude_symbolic_alleles: true # drop <*>, spanning deletions (*), <CN..> etc.
+  require_acgt: true
+  min_alt_genotype_count: 1      # a variant is "carried" if the sample has >=1 ALT allele
+
+  region:
+    definition_id: mane_v1_5_cds
+    description: >-
+      Union of CDS intervals of MANE Select and MANE Plus Clinical transcripts.
+      One transcript per protein-coding gene (plus extra clinically relevant
+      transcripts), jointly agreed by NCBI and EMBL-EBI, released only on
+      GRCh38, and stable across releases. This gives a small, versioned,
+      biologically interpretable coding target that is compatible with the
+      transcript sets used downstream by VEP and Exomiser.
+    source_resource_id: mane_v1_5_ensembl_gff
+    include_transcript_tags: [MANE_Select, MANE_Plus_Clinical]
+    feature_type: CDS
+    padding_bp: 0                # no splice-region padding at Layer 1
+    merge_overlapping: true
+    built_path: data/interim/annotations/mane_v1_5_cds.autosomes.bed.gz
+    # Recorded limitation: protein-coding genes without a MANE transcript are
+    # out of scope at Layer 1 (see the MANE
+    # `protein_coding_genes_not_in_mane` list in the same release).
+
+  normalization:
+    # Applied identically to backgrounds and to the frequency reference before
+    # any cross-resource matching.
+    split_multiallelics: true    # bcftools norm -m -any  (one ALT per record)
+    left_align_and_trim: true    # bcftools norm -f <reference FASTA>
+    reference_check: warn        # bcftools norm --check-ref w: fix/warn, count mismatches
+    drop_ref_mismatch: true      # records whose REF disagrees with the FASTA are dropped and counted
+    uppercase_alleles: true
+    variant_key_format: "{chrom}:{pos}:{ref}:{alt}"   # chr-prefixed, 1-based POS
+    variant_key_contig_style: ucsc
+
+# ---------------------------------------------------------------------------
+# Population-frequency reference
+# ---------------------------------------------------------------------------
+frequency:
+  source: gnomAD
+  version: "4.1"
+  # gnomAD v4.1 exomes (730,947 exomes) rather than the genomes or the joint
+  # release. Reasons, in order of weight:
+  #   1. Overlap avoidance. gnomAD v4 genomes are the v3.1 genomes, which
+  #      include the 1000 Genomes samples used here as backgrounds. Using
+  #      genomes or joint frequencies would let each background contribute to
+  #      the frequency estimate used to filter it, which is exactly the
+  #      circularity this benchmark is trying to measure.
+  #   2. Power in the target region. In CDS the exomes callset has ~10x the
+  #      allele number of the genomes callset.
+  #   3. Size. Coding-restricted extraction is tractable on a laptop.
+  # `joint` is retained as a configurable sensitivity analysis (Layer 5).
+  dataset: exomes
+  available_datasets: [exomes, joint]
+  source_resource_id: gnomad_v41_exomes_sites
+  panel_path: data/interim/gnomad/gnomad.exomes.v4.1.mane_v1_5_cds.af_panel.vcf.gz
+
+  # How the local coding-restricted panel is cut from the remote release.
+  panel:
+    # gnomAD sites VCFs carry 413 INFO fields. Only the fields listed or derived
+    # here are kept, which is what makes a local panel affordable. Anything not
+    # kept is unavailable to later layers without re-extraction, so the list is
+    # deliberately wider than Layer 1 needs.
+    keep_all_variant_classes: true   # indels are retained; SNV restriction is applied by the analysis
+    keep_group_fields_for: all_groups # AC/AN/AF for every gnomAD group, not only the grpmax ones
+    keep_extra_fields: [nhomalt, variant_type, allele_type, monoallelic, only_het]
+    keep_non_ukb_subset: true        # AF/AC/AN for the non-UKB subset, for Layer-5 sensitivity analysis
+    dropped_fields_note: >-
+      The VEP CSQ field is dropped. It is by far the largest INFO field, the
+      coding-region definition here is interval-based rather than
+      consequence-based, and Layer 4 annotates consequences with its own
+      pinned VEP/Exomiser transcript set.
+    # How the remote release is read. Measured on this release, not assumed:
+    # extraction is network-bound (CPU under 5%), and seeking to each of the
+    # 184,724 coding windows re-fetches bgzip blocks that neighbouring exons
+    # share, which came to ~15 kB transferred per retained record. Reading each
+    # contig once from start to end and filtering on the fly transfers the
+    # 192.6 GB autosomal release exactly once and is therefore strictly cheaper
+    # for a whole-genome build. `windows` remains available and is the cheaper
+    # mode for one or two contigs.
+    # NB: the delivered panel was built in TWO modes. See
+    # mixed_extraction_modes below before reusing it beyond the SNV analysis.
+    extraction_mode: stream
+
+    # -----------------------------------------------------------------------
+    # MIXED EXTRACTION SEMANTICS — read before reusing this panel.
+    #
+    # `stream` was chosen when the link measured 5.5 MB/s, where reading each
+    # release whole beat seeking per coding window. The link later degraded to
+    # ~0.75 MB/s and the trade-off inverted: for the 10 unbuilt contigs, stream
+    # projected 31.1 h against 10.6 h for windows (78.2 GB of transfer versus
+    # 71992 indexed window reads at 3.17 s each across 6 workers). Those
+    # contigs were therefore built in `windows` mode. Completed contigs were
+    # NOT rebuilt.
+    #
+    # The modes are NOT byte-identical. bcftools --targets-file (stream) keeps
+    # a record when its POS falls inside an interval; --regions-file (windows)
+    # keeps any record OVERLAPPING it. Windows mode is a strict superset,
+    # picking up long deletions that begin before a window.
+    #
+    # Measured on 40 chr21 windows, windows-mode fetch vs the stream-built
+    # panel:
+    #   SNVs               8186 vs 8186 — EXACT set match, zero differences
+    #   windows-only rows  15, every one an indel (0 SNVs)
+    #   stream-only rows   0
+    # Example: a 32 bp deletion at chr21:10543269, present only in windows mode.
+    #
+    # This benchmark is SNV-only (see variants.classes), so the mixed semantics
+    # cannot affect any current scientific result: every SNV the analysis
+    # consumes is identical under both modes. Enforced by tests/test_snv_only.py
+    # rather than left to convention.
+    #
+    # The panel is NOT a homogeneous general-purpose indel resource: its indel
+    # content differs systematically at window boundaries between the
+    # stream-built and windows-built contigs.
+    # -----------------------------------------------------------------------
+    mixed_extraction_modes:
+      status: accepted_for_snv_only_analysis
+      stream_built_contigs: [chr1, chr2, chr3, chr4, chr5, chr6, chr7, chr8,
+                             chr9, chr10, chr13, chr21]
+      windows_built_contigs: [chr11, chr12, chr14, chr15, chr16, chr17, chr18,
+                              chr19, chr20, chr22]
+      snv_content_identical: true
+      snv_validation:
+        contig: chr21
+        n_windows_compared: 40
+        snvs_stream: 8186
+        snvs_windows: 8186
+        snv_sets_identical: true
+        windows_only_records: 15
+        windows_only_snvs: 0
+        stream_only_records: 0
+      indel_content_homogeneous: false
+      safe_for_snv_analysis: true
+      safe_as_general_indel_resource: false
+      # If this panel is ever extended to analyse indels, every contig must be
+      # rebuilt under a single extraction mode first. The boundary asymmetry
+      # above is systematic, not random.
+      rebuild_required_before_indel_analysis: true
+
+    # Query windows are the CDS intervals padded by this much before merging.
+    # In stream mode this only affects which records are retained, not transfer.
+    # 50 bp keeps the panel essentially at CDS size while still covering the
+    # essential splice-site positions (±8 bp) and a little flank, so raising
+    # variants.region.padding_bp to <= 50 later needs no re-extraction.
+    query_window_slop_bp: 50
+    # The panel therefore covers CDS ±50 bp. The exact coding restriction is
+    # applied by the analysis against variants.region.built_path, not baked into
+    # the panel, so the panel stays reusable if the padding decision changes.
+    restrict_output_to_exact_cds: false
+
+  # Only PASS records are used as frequency evidence. Non-PASS records are
+  # retained in the panel and flagged, so the effect of this choice is testable
+  # rather than baked in.
+  use_filtered_records: false
+
+  fields:
+    global_af: AF                # "Alternate allele frequency" over all gnomAD v4.1 exome samples
+    global_ac: AC
+    global_an: AN
+    group_af_template: "AF_{group}"
+    group_ac_template: "AC_{group}"
+    group_an_template: "AN_{group}"
+    gnomad_grpmax_af: AF_grpmax  # gnomAD's own group-max, used only to validate ours
+    gnomad_grpmax_group: grpmax
+    faf95_max: fafmax_faf95_max  # filtering allele frequency, kept for Layer 5
+    region_flags: [lcr, segdup, non_par]
+
+  # gnomAD v4.1 genetic-ancestry groups present in the exomes release.
+  all_groups: [afr, amr, asj, eas, fin, mid, nfe, remaining, sas]
+
+  group_max:
+    # group_max_af := max over `included_groups` of AF_<group>, considering only
+    # groups whose AF is actually reported for the record (see missingness).
+    included_groups: [afr, amr, eas, mid, nfe, sas]
+    excluded_groups: [asj, fin, remaining]
+    exclusion_rationale: >-
+      Matches the gnomAD v4.1 grpmax definition: the bottlenecked Ashkenazi
+      Jewish and European Finnish groups and the unassigned "Remaining
+      individuals" group are omitted. Bottlenecked-group frequencies are poor
+      proxies for the general population and would make the group-max filter
+      discard variants for reasons unrelated to the ancestries being compared.
+      This list was not taken from documentation: it was determined empirically
+      on gnomAD v4.1 exomes chr21 coding records, where the maximum over
+      {afr, amr, eas, mid, nfe, sas} reproduced AF_grpmax on 3317/3317 PASS
+      records, while omitting `mid` reproduced only 3215/3317. The check is
+      re-run by scripts/validate_resources.py, so a release that changes the
+      definition fails rather than shifting results silently.
+      `ami` (Amish) exists only in the genomes release and is therefore absent
+      here; it belongs to `excluded_groups` if `dataset: joint` is selected.
+    joint_dataset_excluded_groups: [ami, asj, fin, remaining]
+    min_group_an: null           # no allele-number requirement at Layer 1
+    validate_against_gnomad_grpmax: true
+    grpmax_agreement_tolerance: 1.0e-6
+
+  threshold: 0.01
+  configurations:
+    - id: global_af
+      description: Retain variants with global gnomAD AF below the threshold.
+      statistic: global_af
+      threshold: 0.01
+      operator: lt
+    - id: group_max_af
+      description: >-
+        Retain variants with group-max gnomAD AF below the threshold. Stricter
+        than global AF, and is the standard rare-disease filter.
+      statistic: group_max_af
+      threshold: 0.01
+      operator: lt
+  paired_design: true            # each background is evaluated under every configuration
+
+  # ------------------------------------------------------------------
+  # Threshold sensitivity (B3). A separate, additive analysis: it asks how
+  # candidate burden and causal retention move as the AF cut-off tightens.
+  #
+  # The primary threshold stays 0.01 and is preregistered. It is listed here
+  # only so the sweep contains its own baseline; observing that some other
+  # threshold looks better is NOT grounds for changing `configurations` above.
+  #
+  # Tightening the cut-off is not free. A rarer cut-off removes more competing
+  # background variants, but it also moves toward the frequency of the causal
+  # allele itself, so causal-retention failures are an expected outcome at the
+  # strict end rather than a bug. Every failure is reported, per statistic and
+  # per threshold; none may be dropped from the sweep, because "the strictest
+  # threshold gives the lowest burden" is only true if the answer survives it.
+  # ------------------------------------------------------------------
+  threshold_sensitivity:
+    role: sensitivity
+    primary_threshold: 0.01        # must equal `threshold` above
+    thresholds: [0.01, 0.005, 0.001, 0.0001]
+    statistics: [global_af, group_max_af]
+    report_causal_retention: true
+    discard_retention_failures: false
+
+  # ------------------------------------------------------------------
+  # Missing-frequency behaviour. Every variant gets exactly one status;
+  # the status is written to the output and candidate counts must be
+  # reported broken down by status, because differential missingness is
+  # itself a mechanism of reference-panel bias.
+  # ------------------------------------------------------------------
+  missingness:
+    policy_id: explicit_missing_v1
+    default_action: retain_as_candidate
+    statuses:
+      present:
+        description: PASS record matched; requested AF present and numeric.
+        action: evaluate
+      present_ac_zero:
+        description: >-
+          PASS record matched with AC = 0 (allele seen in gnomAD only in
+          samples/genotypes that were filtered out). AF is 0 and is used.
+        action: evaluate
+        af_value: 0.0
+      site_absent:
+        description: No gnomAD record for the normalized variant key.
+        action: retain_as_candidate
+        af_value: null           # explicitly NOT 0.0
+      present_filtered:
+        description: >-
+          Record matched but FILTER != PASS and use_filtered_records is false,
+          so its frequency is not used as evidence.
+        action: retain_as_candidate
+        af_value: null
+      missing_global_af:
+        description: Record matched and PASS, but the global AF field is absent or ".".
+        action: retain_as_candidate
+        af_value: null
+      partial_group_af:
+        description: >-
+          Record matched and PASS, but AF is reported for only some included
+          groups. group_max_af is computed over the observed groups and
+          n_groups_observed is recorded.
+        action: evaluate
+      no_group_af:
+        description: >-
+          Record matched and PASS, but no included group reports a usable AF
+          (all missing, or AN = 0 for every included group).
+        action: retain_as_candidate
+        af_value: null
+    # A group contributes to group_max_af only if its AF is present AND its AN
+    # is present and greater than zero. AN = 0 means "not observed in this
+    # group", which is not the same as "frequency 0 in this group".
+    group_requires_positive_an: true
+    treat_absent_as_af_zero: false
+    record_status_in_output: true
+    report_counts_by_status: true
+
+  # ------------------------------------------------------------------
+  # Layer 1B — missingness sensitivity condition.
+  #
+  # The primary policy above retains a variant whenever its frequency cannot be
+  # used as evidence. That is the conservative choice for a diagnostic filter,
+  # but it means part of the candidate burden is a floor imposed by gnomAD's
+  # coverage and quality flags rather than by allele frequency. This second
+  # policy removes that floor so the two can be told apart.
+  #
+  # It is a SENSITIVITY analysis, not a replacement. `missingness` above remains
+  # the primary policy; both are run and reported side by side, and no
+  # scientific conclusion is drawn from this one alone.
+  #
+  # The split between "usable" and "unusable" frequency evidence:
+  #   evaluate  present            a numeric frequency from a PASS record
+  #   evaluate  present_ac_zero    AC = 0 is evidence of absence, so AF = 0 is real
+  #   evaluate  partial_group_af   some approved groups report; the maximum over
+  #                                observed groups is genuine ancestry-frequency
+  #                                information, merely incomplete. Counting it as
+  #                                unusable would discard real evidence and
+  #                                overstate how much of the burden is artefact.
+  #   exclude   present_filtered   record failed gnomAD's own filters
+  #   exclude   site_absent        no record at all
+  #   exclude   missing_global_af  PASS record, global AF absent
+  #   exclude   no_group_af        PASS record, no approved group reports
+  #
+  # `exclude` means the variant does not contribute to the candidate count under
+  # this policy. It does NOT mean the variant is judged common; it means the
+  # frequency filter has nothing to say about it. The candidate counts under
+  # this policy are therefore a LOWER bound on burden, just as the primary
+  # policy's are an upper bound.
+  missingness_sensitivity:
+    policy_id: exclude_unusable_frequency
+    role: sensitivity
+    default_action: exclude
+    statuses:
+      present:
+        action: evaluate
+      present_ac_zero:
+        action: evaluate
+        af_value: 0.0
+      partial_group_af:
+        action: evaluate
+      present_filtered:
+        action: exclude
+        af_value: null
+      site_absent:
+        action: exclude
+        af_value: null
+      missing_global_af:
+        action: exclude
+        af_value: null
+      no_group_af:
+        action: exclude
+        af_value: null
+    group_requires_positive_an: true
+    treat_absent_as_af_zero: false
+    record_status_in_output: true
+    report_counts_by_status: true
+
+  # Which policies Layer 1 runs. The first is the primary; results from the
+  # others are reported alongside it and never in place of it.
+  policies:
+    - block: missingness
+      id: explicit_missing_v1
+      role: primary
+      label: retain-on-missing
+    - block: missingness_sensitivity
+      id: exclude_unusable_frequency
+      role: sensitivity
+      label: exclude-unusable
+
+# ---------------------------------------------------------------------------
+# Callable-region policy
+# ---------------------------------------------------------------------------
+callable_regions:
+  # Decision for Layer 1: no callable-region mask is applied. The background
+  # callset is uniform 30x WGS with a single filtered/phased release, and the
+  # analysis is already restricted to MANE CDS, so the dominant technical
+  # artefact classes are largely excluded. Adding a mask now would introduce a
+  # further versioned dependency before there is a measurement to protect.
+  # Documented limitation: low-mappability and segmental-duplication CDS
+  # remains in scope at Layer 1, and mappability differs between ancestries,
+  # so this must be revisited as a Layer 5 control.
+  apply: false
+  planned_source_resource_id: giab_stratifications_v36_lowmap_segdup
+  planned_mode: exclude          # subtract difficult regions from the coding BED
+  # gnomAD per-variant `lcr` and `segdup` flags are already carried in the AF
+  # panel, so a sensitivity analysis is possible without new downloads.
+
+# ---------------------------------------------------------------------------
+# Experimental data model — identifiers that connect layers
+# ---------------------------------------------------------------------------
+data_model:
+  identifiers:
+    background_id: "{population}_{sample_id}"
+    sample_id: 1000 Genomes sample accession, e.g. NA19625
+    variant_key: "{chrom}:{pos}:{ref}:{alt}"  # post-normalization, GRCh38, chr-prefixed
+    configuration_id: frequency.configurations[].id
+    case_id: "{disease_id}__{background_id}"  # Layer 3
+    causal_variant_id: variant_key of the spiked-in variant  # Layer 2
+  layer1_primary_outcome: candidate_variant_count_per_background_per_configuration
+
+# ---------------------------------------------------------------------------
+# Later layers — declared for continuity, not implemented
+# ---------------------------------------------------------------------------
+layers:
+  layer0_foundation:
+    implemented: true
+  layer1_reference_frequency:
+    implemented: true
+    outcome: candidate_variant_count_per_background_per_configuration
+    comparison: paired within background across frequency.configurations
+    output_dir: results/generated/layer1
+    # The primary count is meaningless without these, so they are part of the
+    # specification rather than optional extras.
+    required_outputs:
+      - candidate_burden.tsv            # includes the carried-variant denominator
+      - burden_by_status.tsv            # differential missingness is a bias mechanism
+      - paired_comparison.tsv
+      - normalization_stats.tsv
+      - variant_detail_sample.tsv       # one background, auditable by hand
+      - run_provenance.json
+    # Reported, not asserted: a variant common only in a group excluded from
+    # group-max (fin, asj, remaining) can exceed the threshold on global AF while
+    # its group-max AF is below it, so the group-max filter can retain a variant
+    # the global filter drops. A large count indicates a bug; a small one is
+    # expected.
+    report_global_above_group_max: true
+    detail_background_id: null          # null = first background in the manifest
+  layer2_causal_spikein:
+    implemented: true
+    case_set_id: chr21_dev_v1
+    # This case set is an INTEGRATION CONTROL, not leakage-robust evidence.
+    # ClinVar VariationID 14464 has been in ClinVar since 1999-10-01, so it
+    # predates every Exomiser data bundle and CADD release and will be in
+    # whatever ClinVar whitelist is pinned. It exercises the full path and its
+    # rank is a pipeline assertion; no claim about predictor performance or
+    # equity may rest on it. See docs/layer4_version_compatibility.md section 6.
+    case_set_role: integration_control
+    leakage_robust: false
+    output_dir: results/generated/layer2
+    manifest: data/manifests/causal_variants.tsv
+    spiked_cache_dir: data/interim/backgrounds_spiked
+    n_causal_variants: 1         # one variant for the development slice
+
+    # ------------------------------------------------------------------
+    # Frozen selection rule. Every criterion is a property of the variant,
+    # the disease or the reference resources — none of them is a property of
+    # the Layer-1 result. The rule was fixed and documented before it was run,
+    # and the tie-break is deliberately arbitrary with respect to the science
+    # so that the selected variant cannot have been chosen for its effect on
+    # candidate burden or on any ancestry arm.
+    # ------------------------------------------------------------------
+    selection:
+      rule_id: clinvar_2star_dominant_v1
+      source_resource_id: clinvar_vcf_grch38
+      inheritance_source_resource_id: hpo_annotations
+      contigs: [chr21]           # the development slice; widened for the full POC
+      variant_classes: [single_nucleotide_variant]
+      clinical_significance:
+        - Pathogenic
+        - Likely_pathogenic
+        - Pathogenic/Likely_pathogenic
+      # ClinVar 2-star and above. 1-star (single submitter, or conflicting)
+      # and 0-star assertions are excluded.
+      review_status:
+        - practice_guideline                                  # 4 star
+        - reviewed_by_expert_panel                            # 3 star
+        - "criteria_provided,_multiple_submitters,_no_conflicts"  # 2 star
+      require_within_coding_regions: true   # the frozen MANE CDS definition
+      require_reference_allele_match: true  # ClinVar REF must equal the GRCh38 base
+      require_absent_from_backgrounds: true # nothing may already carry it
+      inheritance:
+        # "Clearly supported dominant" made testable: the disease must be
+        # annotated autosomal dominant in the HPO disease annotations and must
+        # NOT also be annotated autosomal recessive. Diseases with both modes
+        # are excluded rather than assumed dominant.
+        model: autosomal_dominant
+        require_hpo_terms: [HP:0000006]     # Autosomal dominant inheritance
+        exclude_hpo_terms: [HP:0000007]     # Autosomal recessive inheritance
+      # Layer 3 needs a usable phenotype profile for the same disease, so a
+      # disease with almost no curated phenotype is not usable here even if its
+      # inheritance is unambiguous.
+      min_disease_hpo_terms: 5
+      disease_id_prefixes: [OMIM, ORPHA]
+      # Arbitrary with respect to the experiment: ClinVar assigns VariationIDs
+      # in submission order, which is unrelated to allele frequency, ancestry,
+      # or anything this benchmark measures.
+      tie_break: lowest_clinvar_variation_id
+
+    # ------------------------------------------------------------------
+    # Inheritance model and injected genotype. Kept configurable so recessive
+    # and compound-heterozygous cases can be added for the full POC without
+    # touching the injection code.
+    # ------------------------------------------------------------------
+    genotype:
+      model: autosomal_dominant
+      spike_genotype: "0|1"      # heterozygous
+      # Guard: the genotype must carry the alternate-allele dosage the declared
+      # inheritance model implies, so a configuration typo cannot silently model
+      # the wrong disease mechanism.
+      expected_alt_allele_count: 1
+    inheritance_models:
+      autosomal_dominant:
+        spike_genotype: "0|1"
+        expected_alt_allele_count: 1
+      autosomal_recessive:
+        spike_genotype: "1|1"
+        expected_alt_allele_count: 2
+  layer3_disease_counterfactual:
+    implemented: true
+    case_set_id: chr21_dev_v1
+    output_dir: results/generated/layer3
+    cases_dir: data/interim/cases
+    manifest: data/manifests/cases.tsv
+    case_source_resource_id: phenopacket_store
+    phenopacket_schema_version: "2.0"
+
+    phenotype:
+      # Frozen and recorded: the phenotype is the DISEASE-level curated profile,
+      # never an individual patient's presentation.
+      #
+      # Phenopacket Store 0.1.27 does contain 11 curated SCAF4 cases for
+      # OMIM:620511, and they were deliberately NOT used. Each Store case
+      # carries its own causal variant, so pairing one of those patient-specific
+      # phenotypes with the causal variant selected here would create a
+      # variant-phenotype chimera. The disease-level profile preserves the
+      # intended counterfactual — identical causal variant, identical disease
+      # phenotype, identical inheritance across every genomic background — and
+      # keeps the SCAF4 case methodologically consistent with the RUNX1
+      # integration control, which is built the same way.
+      #
+      # Note also that the existence of Store case PMID_32730804_Individual_5,
+      # whose variant happens to be time-split eligible, played no part in
+      # causal-variant selection: the frozen Layer-2 rule never reads
+      # Phenopacket Store, and a test asserts its inputs contain no such term.
+      source_id: hpoa_disease_profile
+      # Frozen primary profile: every curated phenotypic-abnormality term for
+      # the disease. This is the "perfect clinician" case — it isolates the
+      # genomic-background effect by leaving nothing else to vary. Reduced and
+      # noisy profiles are Layer-5 sensitivity conditions, not replacements.
+      profile_id: hpoa_full_v1
+      source: hpoa
+      # Phenopacket Store is checked first on every build; the check is recorded
+      # so a future release containing a compatible case is picked up rather
+      # than assumed absent.
+      prefer_phenopacket_store: true
+      construction: all_curated_terms
+      aspect: P                  # phenotypic abnormalities only
+      exclude_negated: true      # rows qualified NOT are negations, not evidence
+      # Inheritance is modelled explicitly by the interpretation, so inheritance
+      # terms (aspect I) must never leak into the phenotype profile: a ranker
+      # given "autosomal dominant" as a phenotype would be scored on a term no
+      # clinician enters as an observation.
+      exclude_inheritance_terms: true
+      n_terms: null              # null = all; set for a reduced profile
+      order: sorted_by_hpo_id    # deterministic, and independent of any result
+      constructions_available: [all_curated_terms, first_n_by_hpo_id]
+
+    subject:
+      # Held constant rather than taken from the background donor. The design
+      # requires the pseudo-patients to differ only in genomic background, and
+      # the 1000 Genomes donors are not all the same sex. For an autosomal
+      # dominant case sex is not used by the ranker, so asserting none is both
+      # honest and keeps the counterfactual clean. The donor's reported sex is
+      # recorded in the case manifest instead. Layer 6 must revisit this if
+      # X-linked inheritance models are added.
+      sex: UNKNOWN_SEX
+
+    interpretation:
+      progress_status: SOLVED
+      interpretation_status: CAUSATIVE
+      acmg_classification: PATHOGENIC
+      allelic_state:
+        autosomal_dominant: {id: "GENO:0000135", label: heterozygous}
+        autosomal_recessive: {id: "GENO:0000136", label: homozygous}
+
+    # Checked programmatically on every build. Anything listed as held constant
+    # must be byte-identical across all 15 pseudo-patients; anything listed as
+    # varying must be distinct.
+    held_constant_fields:
+      - disease_id
+      - disease_name
+      - inheritance_model
+      - causal_variant_key
+      - spike_genotype
+      - allelic_state_id
+      - hpo_profile
+      - subject_sex
+      - acmg_classification
+    varying_fields:
+      - background_id
+      - sample_id
+      - population
+      - superpopulation
+  layer4_ranking:
+    implemented: true
+    exomiser:
+      # Software and data are both PINNED. The release notes document 15.x
+      # against 2512 and 14.1.x against the 2402/2406 era, so whether 15.1.0
+      # loads 2406 was a fact to establish rather than infer: it does, and the
+      # smoke test plus the RUNX1 integration control both pass against it.
+      status: pinned
+      data_version: "2406"
+      data_bundles: [2406_hg38.zip, 2406_phenotype.zip]
+      approx_download_bytes: 29744410196
+      software_version: "15.1.0"
+      # Retained only to record what was considered. 15.1.0 loads 2406, so the
+      # fallback was never exercised.
+      software_version_fallback: "14.1.0"
+      fallback_exercised: false
+      # Exomiser is a JVM application; the runtime is not a Python dependency,
+      # and it is part of the pinned configuration rather than a property of
+      # whatever shell happens to invoke it.
+      #
+      # 15.1.0 is compiled to class-file major version 65, so it requires Java
+      # 21+. An earlier ">=17" pin here was wrong and produced
+      # UnsupportedClassVersionError before any input was read. This is a
+      # software requirement, not a software/data incompatibility, so it is not
+      # grounds for the 14.1.0 fallback.
+      requires_java: ">=21"
+      java_class_file_major_version: 65
+      java_runtime_validated: "openjdk 21 (conda-forge, equip-rd-tools)"
+      # The conda-forge JDK is not on PATH on macOS: it installs under
+      # $CONDA_PREFIX/lib/jvm/bin and macOS ships a /usr/bin/java stub that
+      # resolves but starts no JVM. src/equip_rd/jvm.py refuses to fall back to
+      # that stub, because doing so reports every causal variant as not found —
+      # indistinguishable from a genuine ranking failure.
+      java_home_hint: "$CONDA_PREFIX/lib/jvm"
+      smoke_test:
+        # Minimal end-to-end run before pinning: one background, the RUNX1
+        # integration case, whitelist OFF. It asserts the pipeline loads the
+        # data and finds the causal variant at all — not how well it ranks it.
+        case_id: chr21_dev_v1__YRI_NA18486
+        assert_causal_variant_present: true
+        assert_analysis_completes: true
+        whitelist: false
+      # Bring-up order: whitelist OFF first with the integration control, then
+      # the ON arm, then time-split variants for the analysis that carries
+      # scientific weight.
+      bring_up_whitelist: false
+    predictors: []
+    # CADD is a second predictor, not a prerequisite: Exomiser computes its own
+    # variant pathogenicity scores. Recommended for Layer 5 as a comparator, and
+    # then only as a CDS-restricted subset — the whole-genome file is 87.5 GB and
+    # the analysis needs 32.1 Mb of it.
+    cadd:
+      status: deferred_to_layer5
+      version: "1.7"
+      build_date: "2024-01-29"
+      restrict_to_coding_regions: true
+    metrics: [recall_at_1, recall_at_5, recall_at_10, median_causal_rank]
+  layer5_controls:
+    implemented: false
+    frequency_conditions: [global_af, group_max_af, no_frequency_filter]
+    # The property defaults to ON, and must therefore always be written
+    # explicitly. An earlier note here recorded the opposite, inferred from both
+    # whitelist keys being commented out in Exomiser's shipped
+    # application.properties. That inference was wrong: measured against
+    # 15.1.0 + 2406, omitting the key loads 238630 whitelist variants and scores
+    # the causal variant 1.0 instead of 0.6. Setting it to false loads 0.
+    #
+    # Layer 4 is brought up in the OFF arm so that a ClinVar hit cannot mask a
+    # broken frequency filter or a mis-specified phenotype profile by ranking the
+    # causal variant first regardless of either.
+    exomiser_clinvar_whitelist: [false, true]
+    exomiser_whitelist_property: exomiser.hg38.use-clinvar-white-list
+    exomiser_whitelist_default_is_on: true
+    exomiser_whitelist_must_be_written_explicitly: true
+
+    # Leakage time-split. Proposed, not yet pinned: see the open items in
+    # docs/layer4_version_compatibility.md section 9.
+    clinvar_time_split:
+      status: pinned
+      rule_id: clinvar_absent_before_cutoff_v1
+      # The Exomiser bundle sets the binding cutoff: it is later than the CADD
+      # v1.7 build (2024-01-29) in both candidate scenarios, so one cutoff
+      # covers both predictors.
+      cutoff_resource: exomiser_data_bundle
+      cutoff_release_id: "2406"
+      baseline_clinvar_release: "20240730"
+      current_clinvar_release: "20260728"
+      # Strict: no ClinVar record at the normalized key in the baseline release.
+      # A variant already in the whitelist under any classification has been
+      # seen by the pipeline, so "present but not yet P/LP" is not good enough.
+      # Baseline moved from 20240603 to 20240728 after the empirical bundle gate
+      # failed. The bundle's ClinVar members are dated 2024-06-13, so a 20240603
+      # baseline left a ten-day window in which a variant could be absent from
+      # the baseline and yet present in the bundle. The RULE is unchanged; only
+      # the baseline release moved, to sit safely after the observed snapshot.
+      #
+      # Strict, and pinned: no ClinVar record at all at the normalized key in
+      # the baseline release. A variant already known to ClinVar under any
+      # classification has been seen by the pipeline, so "present but not yet
+      # P/LP" is not a sufficient guarantee.
+      eligibility: absent_from_baseline_release
+      eligibility_alternatives: [absent_from_baseline_release, not_pathogenic_in_baseline_release]
+      # Where the time-split case set is written. It is SEPARATE from the
+      # integration control, which is never replaced.
+      case_set_id: chr21_timesplit_v1
+      case_set_role: time_split
+      leakage_robust: true
+      # ACCEPTED DESIGN LIMIT for this chr21 development POC.
+      #
+      # The time-split case and the integration control share gene RUNX1 and
+      # disease OMIM:601399, and their causal variants lie 9 bp apart
+      # (34859485 vs 34859494). They are therefore NOT two independent disease
+      # cases. The two exist for different purposes:
+      #
+      #   VariationID 14464   integration control — already known to the bundled
+      #                       ClinVar/whitelist; proves the pipeline runs.
+      #   VariationID 3342374 time-split evaluation variant — confirmed ABSENT
+      #                       from the pinned Exomiser 2406 knowledge gate.
+      #
+      # Accepted deliberately: reselecting into another gene was declined for this
+      # development slice. Holding disease, phenotype profile and inheritance
+      # identical also means the only difference between the two case sets is the
+      # causal variant's leakage status.
+      same_gene_as_integration_control: true
+      independent_disease_from_control: false
+      # Do NOT carry this design into the multi-disease benchmark: later cases
+      # must use distinct genes and diseases, or disease-level effects cannot be
+      # separated from variant-level ones.
+      reuse_for_multi_disease_benchmark: false
+      manifest: data/manifests/causal_variants_timesplit.tsv
+      n_causal_variants: 1
+      # Measured on the 101 qualifying chr21 candidates of the frozen Layer-2
+      # rule, by earliest ClinVar evaluation date:
+      #   cutoff 2024-01-29 (CADD v1.7)   -> 11/101 eligible
+      #   cutoff 2024-06    (bundle 2406) -> 10/101 eligible
+      #   cutoff 2025-12    (bundle 2512) ->  1/101 eligible
+      # Pinning the newest bundle would leave no usable leakage control.
+      feasibility_chr21: {cutoff_2406: 10, cutoff_2512: 1, pool: 101}
+      verify_against_bundle_whitelist: true
+  layer6_full_scale:
+    implemented: false
+    n_per_population: 10
+    n_diseases: 20
+    n_causal_variants: 20
+
+    # -----------------------------------------------------------------------
+    # First step toward full scale: a small catalogue of INDEPENDENT
+    # leakage-robust cases, one per gene. Everything in this block is declared
+    # BEFORE the selector runs. The ordering and the difficulty thresholds in
+    # particular must be frozen in advance, or "select 5 cases" becomes "select
+    # the 5 cases that give the result I want".
+    # -----------------------------------------------------------------------
+    expansion_5case_v1:
+      status: frozen
+      # Measured after selection, recorded so the achievable mix is a fact rather
+      # than a claim. All figures under the identical evidence + leakage rule.
+      selection_outcome:
+        n_candidates_meeting_rule: 467
+        n_distinct_genes_available: 214
+        n_distinct_diseases_available: 219
+        selected_genes: [FBN1, TUBB2B, COL7A1, TP63, KMT2C]
+        n_distinct_genes_selected: 5
+        n_distinct_diseases_selected: 5
+        # Consequence mix: 4 missense (TP63's is missense in one MANE transcript and
+        # 3'UTR in another) and 1 nonsense.
+        consequences: [missense_variant, nonsense]
+        gate_failures: 0
+      # Inheritance availability, measured by re-streaming ClinVar under each model
+      # with every other criterion identical. AR is NOT scarce: the AD-only
+      # catalogue is a consequence of the active layer-2 inheritance config, not of
+      # the evidence or leakage rules, so an AR expansion is a config change rather
+      # than a redesign.
+      inheritance_availability:
+        autosomal_dominant: {n_candidates: 524, n_genes: 231}
+        autosomal_recessive: {n_candidates: 682, n_genes: 369}
+      inheritance_models_selected: [autosomal_dominant]
+      # Homozygous AR spike-in IS supported: inheritance_models.autosomal_recessive
+      # declares 1|1 / 2 alternate alleles and InheritanceModel enforces the pairing.
+      # Compound heterozygosity is NOT: the manifest carries one causal allele per
+      # case and the spike-in writes one record, so it needs real architecture
+      # rather than a special case.
+      ar_homozygous_supported: true
+      ar_compound_het_supported: false
+      case_set_id: expansion_5case_v1
+      n_cases: 5
+      manifest: data/manifests/causal_variants_expansion_5case_v1.tsv
+      qc_table: data/manifests/expansion_5case_v1_qc.tsv
+      case_set_role: expansion
+      leakage_robust: true
+
+      # Genome-wide. The gnomAD AF panel is being built for exactly these
+      # contigs, so a case selected here is runnable once it finishes.
+      contigs: all_analysis_contigs
+
+      # The evidence and leakage rules are NOT re-specified here. They are
+      # layer2's frozen rule plus the layer5 time-split requirement, reused
+      # verbatim: a second copy would drift and the sets would stop being
+      # comparable.
+      reuse_selection_rule_from: layers.layer2_causal_spikein.selection
+      require_absent_from_baseline: true
+
+      # Frozen deterministic ordering. Ascending ClinVar VariationID is
+      # arbitrary with respect to allele frequency, ancestry, candidate burden
+      # and rank, so a case cannot have been chosen for its effect on any
+      # result. Identical to layer2's tie-break.
+      ordering: ascending_clinvar_variation_id
+
+      # Greedy over that ordering, in two passes. Pass 1 requires the gene AND
+      # the primary disease to be unused; only if fewer than n_cases survive
+      # does pass 2 relax the disease constraint while still requiring a new
+      # gene. Diversity is therefore attempted but never bought by weakening
+      # the evidence or leakage criteria.
+      selection_passes:
+        - {require_new_gene: true, require_new_disease: true}
+        - {require_new_gene: true, require_new_disease: false}
+
+      # The chr21 development cases are controls and examples, not members of
+      # this catalogue. Excluded by gene so a second RUNX1 variant cannot enter
+      # either.
+      exclude_genes: [RUNX1]
+      exclude_variant_keys:
+        - chr21:34859485:C:T    # VariationID 14464, integration control
+        - chr21:34859494:T:C    # VariationID 3342374, chr21 time-split case
+
+      # Inputs the selector must never read. Enforced by a test rather than by
+      # convention: the catalogue has to be frozen before genome-wide ancestry
+      # results exist, or the whole design is circular.
+      forbidden_inputs:
+        - ancestry_label
+        - superpopulation
+        - candidate_burden
+        - global_af_result
+        - group_max_af_result
+        - exomiser_rank
+        - recall
+
+      # -------------------------------------------------------------------
+      # Phenotype difficulty. Characterisation only: cases are NEVER included
+      # or excluded because of how these numbers come out. The chr21 RUNX1
+      # development case scores pheno 1.0000 against 0.0027 for the next gene
+      # (~235x), which makes it trivially easy — the point of this diagnostic
+      # is to say so out loud for each new case.
+      # -------------------------------------------------------------------
+      phenotype_difficulty:
+        # A fixed competitor pool, identical for every case: one real ClinVar
+        # variant per gene (lowest VariationID) over the same high-confidence
+        # coding SNVs the selector considers. So the causal gene competes
+        # against every other disease-associated gene, not against whatever
+        # happens to sit on its chromosome.
+        competitor_pool: one_variant_per_gene_from_selection_pool
+        competitor_pool_ordering: lowest_clinvar_variation_id
+        # All inheritance modes declared at 100% so the MOI filter cannot drop
+        # a competitor gene and flatter the causal gene's rank.
+        neutralise_inheritance_filter: true
+        metrics:
+          - causal_gene_phenotype_score
+          - causal_gene_phenotype_rank
+          - next_best_gene_phenotype_score
+          - causal_to_next_best_ratio
+          - n_genes_within_tie_epsilon
+        tie_epsilon: 0.01
+        # Thresholds fixed before any case was inspected.
+        categories:
+          very_easy:
+            causal_is_unique_top_gene: true
+            min_causal_score: 0.85
+            min_ratio_to_next_best: 1.5
+          moderate:
+            max_causal_rank: 10
+          ambiguous:
+            causal_rank_worse_than: 10
+            or_n_tied_at_least: 5
+
+    # -----------------------------------------------------------------------
+    # Breadth-first five-disease POC. Four arms over the SAME frozen catalogue,
+    # separating the reference-panel effect from any residual ranking effect.
+    # Everything here is declared before any arm runs.
+    # -----------------------------------------------------------------------
+    breadth_first_5case:
+      status: declared
+      scope_id: breadth_first_5case
+      case_set_id: expansion_5case_v1        # unchanged, frozen
+      banner: "BREADTH-FIRST 5-DISEASE POC — NOT FINAL 20-DISEASE BENCHMARK"
+      arms:
+        A:
+          id: global_af
+          question: "Does global AF filtering produce ancestry-dependent candidate burden?"
+          n_analyses: 75
+        B:
+          id: group_max_af
+          question: "Does group-max AF reduce that disparity while retaining the causal variant?"
+          n_analyses: 75
+        C:
+          id: no_frequency_filter
+          question: "With no frequency filtering, does Exomiser show ancestry-dependent ranking?"
+          # Every analysis-eligible coding SNV the background carries: the same
+          # variant-class, coding-region and QC rules as the other arms, with the
+          # gnomAD frequency step simply not applied. Eligibility is NOT relaxed
+          # to enlarge the arm.
+          candidate_set: all_analysis_eligible_carried_variants
+          burden_equalised: false
+          n_analyses: 75
+          # Exomiser must not reintroduce frequency filtering of its own.
+          # Asserted per run by run_exomiser.assert_no_frequency_filtering.
+          require_no_exomiser_frequency_source: true
+        D:
+          id: burden_equalised
+          question: "With burden equalised, does causal ranking still differ by ancestry?"
+          source_pool: group_max_af
+          # K = smallest non-causal candidate count across that disease's 15
+          # backgrounds; each background then enters with K non-causal + 1 causal.
+          k_rule: min_non_causal_count_across_backgrounds
+          force_retain_causal: true
+          # A pure function of (seed, variant key) via sha256, so selection cannot
+          # depend on ancestry, rank, score, or proximity to the causal gene.
+          # Python's built-in hash is salted per process and would not reproduce.
+          sampling: deterministic_sha256_of_seed_and_variant_key
+          seeds: [11, 23, 37, 53, 71]      # preregistered, fixed before any result
+          n_seeds: 5
+          preserve_natural_composition: true
+          synthetic_competitors: false
+          n_analyses: 375
+      total_analyses: 600
+      # Language discipline: a difference surviving equalisation is NOT called
+      # algorithmic bias at this scale.
+      residual_effect_term: residual ancestry-associated Exomiser ranking behaviour
+      interpretation_channels:
+        - reference_panel_effect
+        - downstream_filtering_consequence
+        - residual_ranking_effect
+        - null_residual_result
+      caveats:
+        - "Five diseases is a POC, not a powered study; report effect sizes and
+           consistency rather than significance."
+        - "Arm D equalises burden but deliberately preserves each background's
+           natural candidate composition, so it cannot by itself prove presence or
+           absence of algorithmic bias."
+        - "Arm C is not burden-equalised; its ancestry differences confound burden
+           with composition."
+
+    # -----------------------------------------------------------------------
+    # 20-disease catalogue. The frozen five are carried over unchanged; fifteen
+    # more are selected under the SAME evidence and leakage rules. Declared
+    # before selection, and before any ancestry outcome for the new cases has
+    # been computed.
+    # -----------------------------------------------------------------------
+    expansion_20case_v1:
+      status: frozen
+      # Measured after selection. The 10/10 target was met using only validated
+      # mechanisms (heterozygous AD, homozygous AR); no compound-het case was
+      # introduced. Consequence diversity was retained rather than collapsing to
+      # missense, which matters because CADD scores all SNV classes.
+      selection_outcome:
+        n_cases: 20
+        n_distinct_genes: 20
+        n_distinct_diseases: 20
+        n_distinct_chromosomes: 13
+        inheritance: {autosomal_dominant: 10, autosomal_recessive: 10}
+        target_met: true
+        consequence: {missense_variant: 11, nonsense: 9}
+        eligible_pool: {autosomal_dominant: 467, autosomal_recessive: 597}
+        leakage_gate: {checks: 107, failed: 0, cases_recognised_by_bundle: 0}
+      case_set_id: expansion_20case_v1
+      n_cases: 20
+      n_carried_over: 5              # FBN1, TUBB2B, COL7A1, TP63, KMT2C
+      n_new: 15
+      manifest: data/manifests/causal_variants_expansion_20case_v1.tsv
+      qc_table: data/manifests/expansion_20case_v1_qc.tsv
+      carried_over_from: expansion_5case_v1
+
+      # Same rules as the five-case catalogue, reused rather than restated.
+      reuse_selection_rule_from: layers.layer2_causal_spikein.selection
+      require_absent_from_baseline: true
+      ordering: ascending_clinvar_variation_id
+      selection_passes:
+        - {require_new_gene: true, require_new_disease: true}
+        - {require_new_gene: true, require_new_disease: false}
+
+      # Inheritance. The original design wanted a balanced AD/AR set. Both
+      # heterozygous AD and homozygous AR spike-ins are supported and validated;
+      # compound heterozygosity is NOT. A quota will never be met by inventing
+      # compound-het cases — if a balanced split cannot be reached with validated
+      # mechanisms, the shortfall is reported instead.
+      inheritance_models: [autosomal_dominant, autosomal_recessive]
+      target_split: {autosomal_dominant: 10, autosomal_recessive: 10}
+      allow_compound_het: false
+      quota_may_be_unmet: true
+      # New cases are taken from whichever model is furthest BELOW its target,
+      # counting the carried-over cases. Blind alternation ignored that all five
+      # carried-over cases are dominant and produced 13/7; the recessive pool has
+      # 320 eligible genes, so the shortfall was a mechanism artefact rather than a
+      # scientific limit. Deterministic and outcome-independent: the choice depends
+      # only on the declared target and the counts so far, never on a result.
+      fill_toward_target: true
+      interleave_models: false
+
+      # The five already frozen are all autosomal dominant, so the fifteen new
+      # cases start from an AD-heavy base. Recorded so the final split is read
+      # correctly.
+      carried_over_inheritance: {autosomal_dominant: 5, autosomal_recessive: 0}
+
+      # CADD covers all SNV classes, so consequence diversity is retained
+      # deliberately rather than collapsing to missense. Reported, never forced.
+      report_consequence_distribution: true
+      force_consequence_balance: false
+
+      exclude_genes: [RUNX1]        # chr21 development/control cases
+      forbidden_inputs:
+        - ancestry_label
+        - superpopulation
+        - candidate_burden
+        - global_af_result
+        - group_max_af_result
+        - exomiser_rank
+        - recall
+        - cadd_score
+
+# ---------------------------------------------------------------------------
+# Full-POC scale target (informational; Layer 1 does not use this)
+# ---------------------------------------------------------------------------
+scale_targets:
+  full_poc:
+    backgrounds_per_superpopulation: 10
+    superpopulations: [AFR, EUR, EAS]
+    diseases: 20
+    causal_variants: 20
+
+# ---------------------------------------------------------------------------
+# Iteration 3 (plan approved 2026-10-15). Status: DRAFT until the P0
+# pre-registration commit freezes it; every change is recorded in
+# docs/iteration3/decisions.md in the same commit.
+# ---------------------------------------------------------------------------
+iteration3:
+  status: frozen_p0_2026-10-15
+  plan: docs/iteration3/plan.md
+
+  # Core backgrounds (Fig 2, Fig 3): 1000 Genomes NYGC exemplar populations,
+  # 20 frozen backgrounds each (manifests carried over from iteration 2).
+  populations_1kg: [YRI, CHB, CEU, FIN, PJL, MXL]
+  ratio_reference_population: CEU
+  backgrounds_per_1kg_population: 20
+  # Exemplar population -> gnomAD v4.1 exome genetic-ancestry component.
+  exemplar_component: {YRI: afr, CHB: eas, CEU: nfe, FIN: fin, PJL: sas, MXL: amr}
+  # Correspondence quality (docs/iteration2/stage3_fin_and_broad_group_design.md);
+  # a pre-declared covariate, never a selection input.
+  exemplar_match: {YRI: moderate, CHB: moderate, CEU: close, FIN: close, PJL: heterogeneous, MXL: heterogeneous}
+
+  # Fig 4: HGDP (Bergstrom 2020 statphase) groups absent from gnomAD exomes and
+  # release=false in gnomAD genomes (to be re-verified per sample, gate G1).
+  out_of_reference_groups:
+    OCE: {label: Oceanian, hgdp_populations: [PapuanSepik, PapuanHighlands, Bougainville], n: 28}
+    BIA: {label: Biaka, hgdp_populations: [Biaka], n: 22}
+    MBU: {label: Mbuti, hgdp_populations: [Mbuti], n: 13}
+    AMZ: {label: Indigenous Amazonian, hgdp_populations: [Karitiana, Surui], n: 17}  # 3 gnomAD-released samples excluded (G1)
+  # G1 rule: an out-of-reference background must not contribute to gnomAD genome frequencies
+  # (gnomAD v3.1 HGDP+1KG metadata release=True); such samples are excluded per sample.
+  out_of_reference_exclude_gnomad_released: true
+  same_callset_controls:
+    HYRI: {label: Yoruba (HGDP), hgdp_populations: [Yoruba], n: 20}
+    HAN: {label: Han (HGDP), hgdp_populations: [Han], n: 20}
+    FRA: {label: French (HGDP), hgdp_populations: [French], n: 20}
+
+  # Disease catalogue v2 (clinvar_expansion_v2 + stratification; approved default).
+  catalogue:
+    n_diseases: 100
+    strata: {inheritance: [AD, AR], consequence: [missense, nonsense]}
+    per_stratum: 25
+    min_per_primary_hpo_branch: 4
+    order: sha256_variation_id
+    bridge_set: expansion_20case_v1
+
+  frequency_rules: [global, grpmax, faf95]
+  primary_threshold: 0.01
+  # Supplementary threshold curve (log grid; 0.01 is the primary point).
+  threshold_grid: [1.0e-5, 3.0e-5, 1.0e-4, 3.0e-4, 1.0e-3, 3.0e-3, 5.0e-3, 1.0e-2, 2.0e-2, 5.0e-2]
+  # Fig 3 own-population reference size N (official gnomAD exome downsamplings);
+  # 'full' is each component's full size, plotted as a separate point.
+  reference_size_grid: [10, 100, 500, 1000, 2000, 5000, 10000]
+  reference_size_ranking_points: [10, 100, 1000, 10000, full]
+
+  # Predictor stage: AF use as model input (dbNSFP 4.1a + AlphaMissense).
+  predictors:
+    BayesDel_addAF: af_input
+    ClinPred: af_input
+    BayesDel_noAF: no_af
+    REVEL: no_af
+    AlphaMissense: training_informed
+
+  ranking_tools: [Exomiser, LIRICAL, DeepRare]     # DeepRare added 2026-10-18 (full scale-up replaced the pilot, see decisions.md)
+  phenotype_only_reference: [LIRICAL_phenotype_only, Exomiser_hiPhive, DeepRare_phenotype_only]
+  recall_k: [1, 5, 10]
+
+  # ---------------- P0 pre-registration (2026-10-15) ----------------
+  # Leave-self-out (LSO): a 1000 Genomes background's own genotype is subtracted
+  # from the total and from its expected gnomAD group before filtering it.
+  # (gnomAD FAQ: most 1KG samples with exome data are in v4.1 exomes.)
+  leave_self_out:
+    apply_to: [populations_1kg]
+    group_map: exemplar_component      # YRI->afr, CHB->eas, CEU->nfe, FIN->fin, PJL->sas, MXL->amr
+    alleles_per_sample: 2              # AN reduced by 2; AC reduced by the genotype's ALT count
+    floor_an_at_zero: true             # AN never below 0; AN 0 -> status no_group_af (never AF=0)
+    primary: true                      # 'as-is' frequencies are the sensitivity arm
+
+  faf:
+    statistic: hail_filtering_allele_frequency   # Whiffin 2017 as implemented by Hail
+    confidence: 0.95
+    precision: 1.0e-6
+    ac_le_1_gives_zero: true
+    groups: [afr, amr, eas, mid, nfe, sas]        # gnomAD v4.1 exome fafmax groups
+    reproduction_gate_tolerance: 1.0e-6           # vs fafmax_faf95_max on every panel record
+
+  predictor_thresholds:
+    # Pejaver et al. 2022 AJHG Table 2 (BayesDel there is the no-AF model).
+    REVEL: {pp3_supporting: 0.644, pp3_moderate: 0.773, pp3_strong: 0.932, source: Pejaver2022}
+    BayesDel_noAF: {pp3_supporting: 0.13, pp3_moderate: 0.27, pp3_strong: 0.50, source: Pejaver2022}
+    # No published calibration for these: the authors'/dbNSFP binary cutoffs.
+    BayesDel_addAF: {cutoff: 0.0692655, source: dbNSFP4.1a_readme}
+    ClinPred: {cutoff: 0.5, source: Alirezaie2018}
+    AlphaMissense: {cutoff: 0.564, source: Cheng2023_likely_pathogenic}
+    primary_level: pp3_supporting_or_cutoff
+    common_top_fraction: 0.10          # secondary threshold, as in the frozen Fig 5
+    unscored: retain_and_report        # unscored variants stay candidates; never scored 0
+
+  phenotype_profiles:
+    primary: sampled
+    sensitivity: full_hpoa_profile     # frozen-study input, bridge arm
+    sampled:
+      # Step 1 size: median observed terms per patient in Phenopacket Store 0.1.27
+      # (10,377 phenopackets; median 7, IQR 4-12). All terms if the profile is smaller.
+      n_terms: 7
+      n_terms_source: phenopacket_store_0.1.27_median_observed
+      selection: uniform_without_replacement   # HPOA frequencies not used (many missing)
+      # Step 2: PhEval HpoRandomiser algorithm (default scramble factor): keep n-s
+      # terms, replace s by a random direct parent, add s random terms from the
+      # Phenotypic-abnormality subtree; s = round(n * factor), banker's rounding.
+      scramble_factor: 0.5
+      scramble_source: pheval_0.7.14_create_noisy_phenopackets
+      seed_rule: sha256(per_disease_case_set_id + base_seed)   # identical for every background of a disease
+      base_seed: 20261015
+
+  ranking_subsets:
+    # Fixed now, before any result. Backgrounds = first k by sorted sample ID within
+    # each population's frozen 20; diseases = first d per stratum in catalogue order.
+    no_filter_arm: {backgrounds_per_population: 5, diseases: all}
+    threshold_curve: {backgrounds_per_population: 5, diseases: all, rules: [global, grpmax]}
+    fig3_augmenting: {backgrounds_per_population: 20, diseases: bridge_set_harmonised}
+    fig3_laptop_fallback: {backgrounds_per_population: 10, diseases_per_stratum: 10}
+    lirical: {backgrounds: all, diseases: all, rules: [grpmax]}
+
+  deeprare_pilot:
+    diseases_per_stratum: 5            # 20 diseases
+    backgrounds_per_population: 2      # 6 x 2 = 12 backgrounds -> 240 cases
+    rule: grpmax
+    phenotype_profile: sampled
+    requires_user_approval: true       # API keys, budget, sending public 1KG/HGDP-derived data
+
+  # Scale-up of the genotype-aware DeepRare arm (user-approved 2026-10-17; the 240 pilot cases are a subset of `core`).
+  deeprare_scaleup:
+    core:
+      diseases: all                      # 100 catalogue diseases
+      backgrounds_per_population: 2      # same 12 backgrounds as the pilot (first 2 per 1KG population by sorted sample id)
+      workpackage: wp_fig2_main
+      rule: grpmax
+      lso: 1
+      reference_population: CEU
+    hgdp:
+      diseases: all
+      backgrounds_per_group: 2           # first 2 per group by sorted sample id (backgrounds_it3_hgdp.tsv)
+      groups: [OCE, BIA, MBU, AMZ, HYRI, HAN, FRA]
+      workpackage: wp_fig4_main
+      rule: grpmax
+      lso: 0                             # as-is frequencies (HGDP backgrounds are not in gnomAD, except those excluded in G1)
+      reference_groups: [HYRI, HAN, FRA] # pooled same-callset controls
+    primary_endpoint: paired_population_contrast_vs_reference_recall_at_1_and_5_strict_and_lenient
+    equivalence_margin_recall_at_1: 0.10 # practical-equivalence margin (absolute), changeable by the user later
+    budget_usd_upper_bound_scale: 240    # hard stop on the upper-bound price scale ($0.50/$2.50 per MTok), core + hgdp together
+
+  bootstrap:
+    replicates: 10000
+    design: crossed_backgrounds_x_diseases
+    seed: 20261015
+
+  operations:
+    disk_floor_gib: 100                # runs stop below this much free disk
+    raw_output_audit_fraction: 0.01
+
+# ---------------------------------------------------------------------------
+# Iteration 4: robustness pass and new manuscript (docs/iteration4/plan.md).
+# Every value here is fixed before the analysis it governs is run or read; changes after the
+# freeze are recorded in docs/iteration4/decisions.md in the same commit. Values reuse the frozen
+# iteration-3 parameters wherever one exists (thresholds, KING cutoff, bootstrap seed).
+# ---------------------------------------------------------------------------
+iteration4:
+  status: frozen_p0_2026-11-11
+  plan: docs/iteration4/plan.md
+  design: docs/iteration4/design.md
+
+  # Shared bootstrap (src/equip_rd/bootstrap.py). A contrast between two groups that share
+  # diseases resamples the SAME diseases on both sides (paired) and the backgrounds of each side
+  # separately. Each table draws from its own stream, seed = sha256(table_id + seed), so adding a
+  # table never moves another table's intervals.
+  bootstrap:
+    replicates: 10000
+    design: paired_crossed_diseases_shared_backgrounds_per_side
+    seed: 20261015                     # = iteration3.bootstrap.seed
+    stream: per_table_sha256
+    interval: percentile_95
+  # Minimum detectable difference reported per contrast: (z_0.975 + z_0.80) x bootstrap SE.
+  power: {alpha: 0.05, power: 0.80}
+
+  # Gate G1b: per-sample gnomAD v4.1 exome membership of the 1000 Genomes backgrounds.
+  # Split by gnomAD v3.1 metadata project_meta.v2_release (true = likely carried into v4 exomes).
+  # Statistic per background: share of carried coding alleles with exome AC < the background's own
+  # ALT count at the site (impossible if the background is a member); HGDP controls calibrate the
+  # known-absent level. Separation rule: the two 1000 Genomes sets separate if their intervals of the
+  # mean statistic do not overlap. Separated -> leave-self-out applied to v2_release=true only (new
+  # sensitivity arm); not separated -> leave-self-out stays primary for all. Both arms reported.
+  g1b_membership:
+    split_field: project_meta.v2_release
+    calibration_groups: [HYRI, HAN, FRA]
+
+  # Disease catalogue v3: disjoint from v2, the bridge set and the RUNX1 controls; the same
+  # eligibility, absence and stratification rules as v2 (iteration3.catalogue). Size: the largest
+  # equal per-stratum count up to per_stratum_max that the eligible pool fills in every stratum.
+  # Primary disease set for every new analysis: the union v2 + v3; v2 alone is reported alongside.
+  catalogue_v3:
+    per_stratum_max: 50
+    strata: {inheritance: [AD, AR], consequence: [missense, nonsense]}
+    min_per_primary_hpo_branch: 4
+    order: sha256_variation_id
+    exclude: [catalogue_v2, expansion_20case_v1, RUNX1_controls]
+    primary_disease_set: union_v2_v3
+
+  # HGDP groups added to the out-of-reference set as exploratory: none in this release.
+  out_of_reference_groups_added: {}
+
+  # Fig 4 recall contrasts: each out-of-reference group against its declared reference.
+  # African-ancestry groups against the same-continent Yoruba control; others against the pooled
+  # controls (as in iteration 3). Pooled-control contrasts are kept for every group.
+  fig4_reference:
+    BIA: [HYRI]
+    MBU: [HYRI]
+    OCE: [HYRI, HAN, FRA]
+    AMZ: [HYRI, HAN, FRA]
+
+  # Predictor stage. A predictor's domain is the set of variants it is defined on: the
+  # non-synonymous / splice SNVs present in the dbNSFP 4.1a variant table (AlphaMissense: missense).
+  # Primary estimand: the change in log2 disparity across the cutoff WITHIN the domain.
+  # Pipeline bounds reported alongside: out-of-domain variants all retained (iteration-3 rule) and
+  # all removed (a consequence filter).
+  predictor_stage:
+    primary: within_domain
+    bounds: [out_of_domain_retained, out_of_domain_removed]
+    frequency_source_columns: [1000Gp3_AF, ExAC_AF]   # BayesDel_addAF MaxAF inputs (dbNSFP 4.1a readme)
+
+  # Gate G5b: emulated BayesDel_addAF recompute. Model addAF ~ f(noAF, source MaxAF) fitted on
+  # dbNSFP rows not among the benchmark candidates; passes if held-out R^2 >= 0.95. Pass -> addAF
+  # re-predicted with each HGDP group's own AF as MaxAF, reported as an emulation. Fail -> omitted.
+  g5b_emulated_recompute:
+    min_heldout_r2: 0.95
+    heldout_fraction: 0.2
+
+  # Burden-to-recall model over every ranked run: logistic regression of gene hit at rank 1 on
+  # log2(candidates), population indicators and the four case strata; intervals by bootstrap over
+  # diseases. The population coefficients given burden are the estimand.
+  burden_recall:
+    outcome: gene_hit_at_1
+    covariates: [log2_n_candidates, population, stratum]
+    tool: Exomiser
+
+  # Fig 3 reference size at more thresholds (all three already on iteration3.threshold_grid).
+  # x-axis also expressed as N / N*, N* = 1 / (2t).
+  fig3_thresholds: [1.0e-3, 5.0e-3, 1.0e-2]
+
+  # Fig 4 rescue.
+  rescue:
+    relatedness:
+      method: king_robust               # Hail hl.king on the HGDP statphase autosomes
+      exclude_kinship_above: 0.0884     # second degree (iteration3 design.md)
+      snv_filter: {min_maf: 0.05, ld_prune_r2: 0.1}
+    local_rule_primary: faf95           # equip_rd.faf.faf on the local AC/AN, combined by max with gnomAD's decision
+    local_rule_comparator: point_af     # the iteration-3 rule
+    groups: all                         # out-of-reference groups and the same-callset controls
+    matched_panel_n: min_pruned_panel_size   # one common N for every group, the smallest pruned panel
+    matched_panel_draws: 20
+    cross_callset_calibration: {HYRI: YRI, HAN: CHB, FRA: CEU}   # 1000 Genomes panel of the matched population, same N
+    harm_founder_af_grid: [3.0e-3, 5.0e-3, 1.0e-2, 2.0e-2, 5.0e-2]   # points of iteration3.threshold_grid
+    harm_clinvar_release: "20260728"
+
+  # New ranking arms (Exomiser 15.1.0 / 2406, batch mode, as in iteration 3).
+  exomiser_arms:
+    v3_1kg: {rules: [global, grpmax, faf95], lso: 1}
+    v3_hgdp: {rules: [global, grpmax, faf95], lso: 0}
+    rescue_v2_v3: {rules: [rescue_faf95_pruned, rescue_point_af_pruned]}
+    threshold_curve: {source: wp_threshold, scope: full_arm}   # 59,310 analyses (iteration3 deferral resolved)
+  lirical_arms:
+    hgdp_all_backgrounds_v2: {rule: grpmax, priority: 1}
+    hgdp_all_backgrounds_v3: {rule: grpmax, priority: 2, run_if_within_hours: 48}
+
+  # DeepRare robustness (no scale-up). Same overlay, host and settings as iteration 3.
+  deeprare_replicate:
+    diseases: pilot_20                 # iteration3 deeprare_pilot selection
+    backgrounds: core_12_plus_hgdp_14  # the iteration3 deeprare_scaleup backgrounds
+    replicate_index: 2
+    budget_usd_real_hard_stop: 20
+  deeprare_judge_agreement:
+    second_judge_model: claude-sonnet-5-5
+    sample_cases: 300
+    manual_review_sheet_cases: 100
+    agreement_statistic: cohen_kappa_on_strict_match
+
+  operations:
+    disk_floor_gib: 100                # = iteration3
+    new_data_cap_gib: 15               # iteration 4 stops before its new data passes this
+
+iteration5:
+  status: frozen_p0_2026-12-01
+  plan: docs/iteration5/plan.md
+  design: docs/iteration5/design.md
+  # Every main-text result rests on the 300-disease union (iteration4.catalogue_v3.primary_disease_set).
+  disease_set: data/manifests/it4/catalogue_union_v2_v3.tsv
+  bootstrap: {replicates: 10000, seed: 20261015, stream: per_table_sha256, interval: percentile_95}   # = iteration4
+
+  # Reference size, second catalogue (200 diseases) ranked as the first catalogue was (iteration3 Fig 3):
+  # own-component reference only, point allele frequency, primary threshold, 20 backgrounds per population;
+  # N = 0 is the no-filter arm with 5 backgrounds per population (as wp_fig2_nofilter).
+  reference_size_v3:
+    rule: ownAF
+    context: standalone
+    ranked_n: [10, 100, 1000, 10000, full]
+    backgrounds_per_population: 20
+    n0: {source: nofilter, threshold: 2.0, backgrounds_per_population: 5}
+    threshold: 1.0e-2
+  # The causal variant's decision in the reference-size arms uses the official gnomAD v4.1 exome
+  # downsampling counts AT the causal position (extracted for the 300 causal loci). A run whose causal
+  # variant the size-N reference filters is a miss. Applies to both catalogues at analysis time.
+  causal_downsampling: data/interim/it5/causal_downsampling
+
+  lirical_arms:
+    v3_1kg: {rule: grpmax, lso: 1, backgrounds: all}   # completes LIRICAL on the union for both cohorts
+
+  # DeepRare on the second catalogue: same overlay, host model, judge, settings and backgrounds
+  # (iteration3.deeprare_scaleup core 12 and hgdp 14). Hard stop on real spend; the usage counter is on
+  # the upper-bound price scale (5 x the real price, iteration4 decisions 2026-11-11).
+  deeprare_v3:
+    diseases: catalogue_v3
+    arms: [core, hgdp]
+    trial_cases: 20
+    budget_usd_real_hard_stop: 140   # raised from 120 (user decision 2026-12-02) to cover the Sonnet judge
+    usage_counter_scale: 5
+    # Judge (user decision 2026-12-01): claude-sonnet-5-5 for BOTH catalogues, so the union has one judge; the first
+    # catalogue's stored answers are re-scored (scored_sonnet.tsv); the iteration-3/4 Haiku-judged tables are unchanged.
+    judge_model: claude-sonnet-5-5
+    host_model: claude-haiku-5-5        # unchanged from iteration 3
+
+  # Predictor tables. Domain and cutoffs as iteration4.predictor_stage / iteration3.predictor_thresholds.
+  predictors:
+    frequency_rule: grpmax
+    domain: within_domain               # primary; whole-list bounds reported in the supplement
+    recall_k_primary: 1
+    recall_k_secondary: 5
+    rank: conservative                  # scripts/it3/analyse_vep_only.py: ties count against the causal variant
+    references: {1kg: CEU, hgdp: iteration4.fig4_reference}
+    rescue_lists: {panel: pruned_full, rules: [rescue_faf95_pruned, rescue_point_af_pruned], primary: rescue_faf95_pruned}
+    # BayesDel_addAF re-estimated (gate G5b model) for 1000 Genomes backgrounds with the background's own
+    # alleles removed from the dbNSFP 1000 Genomes phase 3 counts (global and its superpopulation);
+    # ExAC columns stay as observed (no allele numbers). Shown next to the observed score.
+    bayesdel_lso_emulation: {cohort: 1kg, corrected: [1000Gp3_AF, 1000Gp3_superpopulation_AF], uncorrected: [ExAC]}
+
+  operations:
+    disk_floor_gib: 100                # = iteration3
+    new_data_cap_gib: 10               # data/interim/it5

@@ -1,0 +1,261 @@
+genome_id	sample_id	cohort	population	source_population	role	group_label	genotypes_in_repository
+YRI_NA18486	NA18486	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18488	NA18488	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18489	NA18489	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18498	NA18498	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18499	NA18499	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18501	NA18501	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18502	NA18502	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18504	NA18504	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18505	NA18505	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18507	NA18507	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18508	NA18508	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18510	NA18510	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18511	NA18511	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18516	NA18516	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18517	NA18517	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18519	NA18519	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18520	NA18520	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18522	NA18522	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18523	NA18523	1000G	YRI	YRI	represented	YRI	yes
+YRI_NA18853	NA18853	1000G	YRI	YRI	represented	YRI	yes
+CHB_NA18525	NA18525	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18526	NA18526	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18528	NA18528	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18530	NA18530	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18531	NA18531	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18532	NA18532	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18533	NA18533	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18534	NA18534	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18535	NA18535	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18536	NA18536	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18537	NA18537	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18538	NA18538	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18539	NA18539	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18541	NA18541	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18542	NA18542	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18543	NA18543	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18544	NA18544	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18545	NA18545	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18546	NA18546	1000G	CHB	CHB	represented	CHB	yes
+CHB_NA18547	NA18547	1000G	CHB	CHB	represented	CHB	yes
+CEU_NA06984	NA06984	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA06985	NA06985	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA06986	NA06986	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA06989	NA06989	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA06994	NA06994	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA07000	NA07000	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA07037	NA07037	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA07051	NA07051	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA07056	NA07056	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA07347	NA07347	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA07357	NA07357	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11829	NA11829	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11830	NA11830	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11831	NA11831	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11832	NA11832	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11840	NA11840	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11843	NA11843	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11881	NA11881	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11892	NA11892	1000G	CEU	CEU	comparison	CEU	yes
+CEU_NA11893	NA11893	1000G	CEU	CEU	comparison	CEU	yes
+FIN_HG00171	HG00171	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00173	HG00173	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00174	HG00174	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00176	HG00176	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00177	HG00177	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00178	HG00178	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00179	HG00179	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00180	HG00180	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00181	HG00181	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00182	HG00182	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00183	HG00183	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00185	HG00185	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00186	HG00186	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00187	HG00187	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00188	HG00188	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00189	HG00189	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00190	HG00190	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00266	HG00266	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00267	HG00267	1000G	FIN	FIN	represented	FIN	yes
+FIN_HG00268	HG00268	1000G	FIN	FIN	represented	FIN	yes
+PJL_HG01583	HG01583	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG01586	HG01586	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG01589	HG01589	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG01593	HG01593	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02490	HG02490	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02491	HG02491	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02493	HG02493	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02494	HG02494	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02597	HG02597	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02600	HG02600	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02601	HG02601	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02603	HG02603	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02604	HG02604	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02648	HG02648	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02649	HG02649	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02651	HG02651	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02652	HG02652	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02654	HG02654	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02655	HG02655	1000G	PJL	PJL	represented	PJL	yes
+PJL_HG02657	HG02657	1000G	PJL	PJL	represented	PJL	yes
+MXL_NA19648	NA19648	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19649	NA19649	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19651	NA19651	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19652	NA19652	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19654	NA19654	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19655	NA19655	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19657	NA19657	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19658	NA19658	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19661	NA19661	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19663	NA19663	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19664	NA19664	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19669	NA19669	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19670	NA19670	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19676	NA19676	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19678	NA19678	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19679	NA19679	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19681	NA19681	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19682	NA19682	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19684	NA19684	1000G	MXL	MXL	represented	MXL	yes
+MXL_NA19716	NA19716	1000G	MXL	MXL	represented	MXL	yes
+AMZ_HGDP00832	HGDP00832	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00837	HGDP00837	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00843	HGDP00843	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00845	HGDP00845	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00846	HGDP00846	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00849	HGDP00849	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00852	HGDP00852	HGDP	AMZ	Surui	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00998	HGDP00998	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP00999	HGDP00999	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01001	HGDP01001	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01010	HGDP01010	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01012	HGDP01012	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01013	HGDP01013	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01014	HGDP01014	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01015	HGDP01015	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01018	HGDP01018	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+AMZ_HGDP01019	HGDP01019	HGDP	AMZ	Karitiana	absent	Indigenous Amazonian	no (make hgdp)
+BIA_HGDP00452	HGDP00452	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00453	HGDP00453	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00454	HGDP00454	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00455	HGDP00455	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00457	HGDP00457	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00458	HGDP00458	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00459	HGDP00459	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00460	HGDP00460	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00461	HGDP00461	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00464	HGDP00464	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00466	HGDP00466	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00469	HGDP00469	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00470	HGDP00470	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00472	HGDP00472	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00473	HGDP00473	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00475	HGDP00475	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00479	HGDP00479	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00985	HGDP00985	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP00986	HGDP00986	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP01086	HGDP01086	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP01090	HGDP01090	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+BIA_HGDP01094	HGDP01094	HGDP	BIA	Biaka	absent	Biaka	no (make hgdp)
+French_HGDP00511	HGDP00511	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00512	HGDP00512	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00513	HGDP00513	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00514	HGDP00514	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00515	HGDP00515	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00516	HGDP00516	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00517	HGDP00517	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00518	HGDP00518	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00519	HGDP00519	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00520	HGDP00520	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00521	HGDP00521	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00522	HGDP00522	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00523	HGDP00523	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00524	HGDP00524	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00525	HGDP00525	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00526	HGDP00526	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00527	HGDP00527	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00528	HGDP00528	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00529	HGDP00529	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+French_HGDP00530	HGDP00530	HGDP	FRA	French	control	French (HGDP)	no (make hgdp)
+Han_HGDP00774	HGDP00774	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00775	HGDP00775	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00776	HGDP00776	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00777	HGDP00777	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00778	HGDP00778	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00779	HGDP00779	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00780	HGDP00780	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00781	HGDP00781	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00782	HGDP00782	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00783	HGDP00783	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00784	HGDP00784	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00785	HGDP00785	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00786	HGDP00786	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00811	HGDP00811	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00812	HGDP00812	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00813	HGDP00813	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00814	HGDP00814	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00815	HGDP00815	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00817	HGDP00817	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Han_HGDP00818	HGDP00818	HGDP	HAN	Han	control	Han (HGDP)	no (make hgdp)
+Yoruba_HGDP00920	HGDP00920	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00924	HGDP00924	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00925	HGDP00925	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00926	HGDP00926	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00927	HGDP00927	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00928	HGDP00928	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00929	HGDP00929	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00930	HGDP00930	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00931	HGDP00931	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00932	HGDP00932	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00933	HGDP00933	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00934	HGDP00934	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00935	HGDP00935	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00936	HGDP00936	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00937	HGDP00937	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00938	HGDP00938	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00939	HGDP00939	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00940	HGDP00940	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00941	HGDP00941	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+Yoruba_HGDP00942	HGDP00942	HGDP	HYRI	Yoruba	control	Yoruba (HGDP)	no (make hgdp)
+MBU_HGDP00449	HGDP00449	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00450	HGDP00450	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00456	HGDP00456	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00462	HGDP00462	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00463	HGDP00463	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00467	HGDP00467	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00471	HGDP00471	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00474	HGDP00474	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00476	HGDP00476	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00478	HGDP00478	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00982	HGDP00982	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP00984	HGDP00984	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+MBU_HGDP01081	HGDP01081	HGDP	MBU	Mbuti	absent	Mbuti	no (make hgdp)
+Bougainville_HGDP00491	HGDP00491	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00540	HGDP00540	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00541	HGDP00541	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00542	HGDP00542	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00543	HGDP00543	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00544	HGDP00544	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00545	HGDP00545	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00546	HGDP00546	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanSepik_HGDP00547	HGDP00547	HGDP	OCE	PapuanSepik	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00548	HGDP00548	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00549	HGDP00549	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00550	HGDP00550	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00551	HGDP00551	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00552	HGDP00552	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00553	HGDP00553	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00554	HGDP00554	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00555	HGDP00555	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+PapuanHighlands_HGDP00556	HGDP00556	HGDP	OCE	PapuanHighlands	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00655	HGDP00655	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00656	HGDP00656	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00660	HGDP00660	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00661	HGDP00661	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00662	HGDP00662	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00663	HGDP00663	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00664	HGDP00664	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00787	HGDP00787	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP00788	HGDP00788	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)
+Bougainville_HGDP01027	HGDP01027	HGDP	OCE	Bougainville	absent	Oceanian	no (make hgdp)

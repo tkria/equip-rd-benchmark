@@ -1,0 +1,13 @@
+# Built cases, downloads, the HGDP rebuild, figures and scores: regenerated, never committed.
+# HGDP genotypes must never be committed (decision of the authors; see docs/data.md).
+/work/
+/results/
+
+# Local secrets.
+.env
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store

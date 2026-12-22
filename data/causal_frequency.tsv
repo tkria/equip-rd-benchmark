@@ -1,0 +1,901 @@
+gene	variant_key	rule	status	action	af
+ABCA12	chr2:215001636:G:A	faf95	present	evaluate	2.995e-05
+ABCA12	chr2:215001636:G:A	global	present	evaluate	1.36845e-05
+ABCA12	chr2:215001636:G:A	grpmax	present	evaluate	6.95733e-05
+ABCA3	chr16:2323673:G:A	faf95	present	evaluate	3.1e-06
+ABCA3	chr16:2323673:G:A	global	present	evaluate	5.47252e-06
+ABCA3	chr16:2323673:G:A	grpmax	present	evaluate	7.19432e-06
+ABCB11	chr2:168971941:T:G	faf95	present	evaluate	0.0
+ABCB11	chr2:168971941:T:G	global	present	evaluate	6.84479e-07
+ABCB11	chr2:168971941:T:G	grpmax	present	evaluate	8.99742e-07
+ABCB4	chr7:87408164:A:G	faf95	present	evaluate	9.928e-05
+ABCB4	chr7:87408164:A:G	global	present	evaluate	5.47243e-06
+ABCB4	chr7:87408164:A:G	grpmax	present	evaluate	0.000201521
+ABCC6	chr16:16188869:G:A	faf95	present	evaluate	3e-07
+ABCC6	chr16:16188869:G:A	global	present	evaluate	1.36816e-06
+ABCC6	chr16:16188869:G:A	grpmax	present	evaluate	1.79858e-06
+ABCD4	chr14:74296347:G:T	faf95	present	evaluate	8.4e-07
+ABCD4	chr14:74296347:G:T	global	present	evaluate	2.73627e-06
+ABCD4	chr14:74296347:G:T	grpmax	present	evaluate	3.59721e-06
+ABHD16A	chr6:31693139:G:A	faf95	present	evaluate	0.0
+ABHD16A	chr6:31693139:G:A	global	present	evaluate	6.84546e-07
+ABHD16A	chr6:31693139:G:A	grpmax	present	evaluate	8.9964e-07
+ACADM	chr1:75761146:G:C	faf95	site_absent	retain_as_candidate	
+ACADM	chr1:75761146:G:C	global	site_absent	retain_as_candidate	
+ACADM	chr1:75761146:G:C	grpmax	site_absent	retain_as_candidate	
+ACADVL	chr17:7223846:C:T	faf95	site_absent	retain_as_candidate	
+ACADVL	chr17:7223846:C:T	global	site_absent	retain_as_candidate	
+ACADVL	chr17:7223846:C:T	grpmax	site_absent	retain_as_candidate	
+ACAN	chr15:88838812:A:T	faf95	site_absent	retain_as_candidate	
+ACAN	chr15:88838812:A:T	global	site_absent	retain_as_candidate	
+ACAN	chr15:88838812:A:T	grpmax	site_absent	retain_as_candidate	
+ACAT1	chr11:108138943:T:C	faf95	present	evaluate	1.377e-05
+ACAT1	chr11:108138943:T:C	global	present	evaluate	1.64172e-05
+ACAT1	chr11:108138943:T:C	grpmax	present	evaluate	2.06833e-05
+ACTA1	chr1:229432783:C:T	faf95	site_absent	retain_as_candidate	
+ACTA1	chr1:229432783:C:T	global	site_absent	retain_as_candidate	
+ACTA1	chr1:229432783:C:T	grpmax	site_absent	retain_as_candidate	
+ACVRL1	chr12:51916137:C:T	faf95	site_absent	retain_as_candidate	
+ACVRL1	chr12:51916137:C:T	global	site_absent	retain_as_candidate	
+ACVRL1	chr12:51916137:C:T	grpmax	site_absent	retain_as_candidate	
+ADAR	chr1:154601564:G:A	faf95	present	evaluate	3e-07
+ADAR	chr1:154601564:G:A	global	present	evaluate	1.36989e-06
+ADAR	chr1:154601564:G:A	grpmax	present	evaluate	1.79856e-06
+ADNP	chr20:50893580:A:C	faf95	site_absent	retain_as_candidate	
+ADNP	chr20:50893580:A:C	global	site_absent	retain_as_candidate	
+ADNP	chr20:50893580:A:C	grpmax	site_absent	retain_as_candidate	
+AGO1	chr1:35901519:G:A	faf95	site_absent	retain_as_candidate	
+AGO1	chr1:35901519:G:A	global	site_absent	retain_as_candidate	
+AGO1	chr1:35901519:G:A	grpmax	site_absent	retain_as_candidate	
+AHDC1	chr1:27551665:G:A	faf95	site_absent	retain_as_candidate	
+AHDC1	chr1:27551665:G:A	global	site_absent	retain_as_candidate	
+AHDC1	chr1:27551665:G:A	grpmax	site_absent	retain_as_candidate	
+AIPL1	chr17:6426922:A:T	faf95	site_absent	retain_as_candidate	
+AIPL1	chr17:6426922:A:T	global	site_absent	retain_as_candidate	
+AIPL1	chr17:6426922:A:T	grpmax	site_absent	retain_as_candidate	
+AIRE	chr21:44292310:G:A	faf95	present_filtered	retain_as_candidate	
+AIRE	chr21:44292310:G:A	global	present_filtered	retain_as_candidate	
+AIRE	chr21:44292310:G:A	grpmax	present_filtered	retain_as_candidate	
+ALDH18A1	chr10:95637176:G:A	faf95	present	evaluate	0.0
+ALDH18A1	chr10:95637176:G:A	global	present	evaluate	1.36859e-06
+ALDH18A1	chr10:95637176:G:A	grpmax	present	evaluate	1.15942e-05
+ALDH7A1	chr5:126550241:C:A	faf95	site_absent	retain_as_candidate	
+ALDH7A1	chr5:126550241:C:A	global	site_absent	retain_as_candidate	
+ALDH7A1	chr5:126550241:C:A	grpmax	site_absent	retain_as_candidate	
+ALG6	chr1:63396566:G:T	faf95	present	evaluate	3e-07
+ALG6	chr1:63396566:G:T	global	present	evaluate	1.36818e-06
+ALG6	chr1:63396566:G:T	grpmax	present	evaluate	1.79863e-06
+ALG8	chr11:78124170:C:T	faf95	present	evaluate	8.4e-07
+ALG8	chr11:78124170:C:T	global	present	evaluate	2.73622e-06
+ALG8	chr11:78124170:C:T	grpmax	present	evaluate	3.5971e-06
+ALG9	chr11:111865230:G:A	faf95	present	evaluate	7.4e-07
+ALG9	chr11:111865230:G:A	global	present	evaluate	2.14345e-06
+ALG9	chr11:111865230:G:A	grpmax	present	evaluate	2.7798e-06
+ALMS1	chr2:73451553:C:T	faf95	site_absent	retain_as_candidate	
+ALMS1	chr2:73451553:C:T	global	site_absent	retain_as_candidate	
+ALMS1	chr2:73451553:C:T	grpmax	site_absent	retain_as_candidate	
+ALPL	chr1:21568133:G:A	faf95	present	evaluate	0.0
+ALPL	chr1:21568133:G:A	global	present	evaluate	6.84058e-07
+ALPL	chr1:21568133:G:A	grpmax	present	evaluate	8.99281e-07
+AMOTL1	chr11:94799660:G:A	faf95	site_absent	retain_as_candidate	
+AMOTL1	chr11:94799660:G:A	global	site_absent	retain_as_candidate	
+AMOTL1	chr11:94799660:G:A	grpmax	site_absent	retain_as_candidate	
+ANK1	chr8:41695180:C:A	faf95	site_absent	retain_as_candidate	
+ANK1	chr8:41695180:C:A	global	site_absent	retain_as_candidate	
+ANK1	chr8:41695180:C:A	grpmax	site_absent	retain_as_candidate	
+ANKRD11	chr16:89291094:G:A	faf95	site_absent	retain_as_candidate	
+ANKRD11	chr16:89291094:G:A	global	site_absent	retain_as_candidate	
+ANKRD11	chr16:89291094:G:A	grpmax	site_absent	retain_as_candidate	
+ANO5	chr11:22250794:G:A	faf95	site_absent	retain_as_candidate	
+ANO5	chr11:22250794:G:A	global	site_absent	retain_as_candidate	
+ANO5	chr11:22250794:G:A	grpmax	site_absent	retain_as_candidate	
+AP5Z1	chr7:4784922:C:T	faf95	present	evaluate	0.0
+AP5Z1	chr7:4784922:C:T	global	present	evaluate	6.85222e-07
+AP5Z1	chr7:4784922:C:T	grpmax	present	evaluate	8.99897e-07
+APC	chr5:112843509:G:T	faf95	site_absent	retain_as_candidate	
+APC	chr5:112843509:G:T	global	site_absent	retain_as_candidate	
+APC	chr5:112843509:G:T	grpmax	site_absent	retain_as_candidate	
+ARID1A	chr1:26767860:G:A	faf95	present	evaluate	0.0
+ARID1A	chr1:26767860:G:A	global	present	evaluate	1.36812e-06
+ARID1A	chr1:26767860:G:A	grpmax	present	evaluate	0.0
+ARID1B	chr6:156779331:C:T	faf95	present_filtered	retain_as_candidate	
+ARID1B	chr6:156779331:C:T	global	present_filtered	retain_as_candidate	
+ARID1B	chr6:156779331:C:T	grpmax	present_filtered	retain_as_candidate	
+ARL13B	chr3:94043077:C:A	faf95	present	evaluate	0.0
+ARL13B	chr3:94043077:C:A	global	present	evaluate	6.84464e-07
+ARL13B	chr3:94043077:C:A	grpmax	present	evaluate	8.99462e-07
+ARSA	chr22:50626173:C:A	faf95	site_absent	retain_as_candidate	
+ARSA	chr22:50626173:C:A	global	site_absent	retain_as_candidate	
+ARSA	chr22:50626173:C:A	grpmax	site_absent	retain_as_candidate	
+ARSB	chr5:78780649:C:A	faf95	site_absent	retain_as_candidate	
+ARSB	chr5:78780649:C:A	global	site_absent	retain_as_candidate	
+ARSB	chr5:78780649:C:A	grpmax	site_absent	retain_as_candidate	
+ASH1L	chr1:155480538:G:A	faf95	site_absent	retain_as_candidate	
+ASH1L	chr1:155480538:G:A	global	site_absent	retain_as_candidate	
+ASH1L	chr1:155480538:G:A	grpmax	site_absent	retain_as_candidate	
+ASXL3	chr18:33644943:C:T	faf95	present	evaluate	0.0
+ASXL3	chr18:33644943:C:T	global	present	evaluate	6.9838e-07
+ASXL3	chr18:33644943:C:T	grpmax	present	evaluate	9.12792e-07
+ATM	chr11:108304813:C:T	faf95	site_absent	retain_as_candidate	
+ATM	chr11:108304813:C:T	global	site_absent	retain_as_candidate	
+ATM	chr11:108304813:C:T	grpmax	site_absent	retain_as_candidate	
+ATP1A1	chr1:116388756:C:T	faf95	site_absent	retain_as_candidate	
+ATP1A1	chr1:116388756:C:T	global	site_absent	retain_as_candidate	
+ATP1A1	chr1:116388756:C:T	grpmax	site_absent	retain_as_candidate	
+ATP1A3	chr19:41970304:G:A	faf95	site_absent	retain_as_candidate	
+ATP1A3	chr19:41970304:G:A	global	site_absent	retain_as_candidate	
+ATP1A3	chr19:41970304:G:A	grpmax	site_absent	retain_as_candidate	
+ATP6V1B2	chr8:20220383:G:A	faf95	present_filtered	retain_as_candidate	
+ATP6V1B2	chr8:20220383:G:A	global	present_filtered	retain_as_candidate	
+ATP6V1B2	chr8:20220383:G:A	grpmax	present_filtered	retain_as_candidate	
+ATP7B	chr13:51937583:C:A	faf95	site_absent	retain_as_candidate	
+ATP7B	chr13:51937583:C:A	global	site_absent	retain_as_candidate	
+ATP7B	chr13:51937583:C:A	grpmax	site_absent	retain_as_candidate	
+BAP1	chr3:52409878:T:C	faf95	present	evaluate	0.0
+BAP1	chr3:52409878:T:C	global	present	evaluate	6.86738e-07
+BAP1	chr3:52409878:T:C	grpmax	present	evaluate	1.15964e-05
+BCKDHA	chr19:41422643:G:C	faf95	present	evaluate	0.0
+BCKDHA	chr19:41422643:G:C	global	present	evaluate	6.84092e-07
+BCKDHA	chr19:41422643:G:C	grpmax	present	evaluate	1.15937e-05
+BCKDHB	chr6:80127549:C:T	faf95	site_absent	retain_as_candidate	
+BCKDHB	chr6:80127549:C:T	global	site_absent	retain_as_candidate	
+BCKDHB	chr6:80127549:C:T	grpmax	site_absent	retain_as_candidate	
+BCS1L	chr2:218661167:T:G	faf95	present	evaluate	0.0
+BCS1L	chr2:218661167:T:G	global	present	evaluate	1.36809e-06
+BCS1L	chr2:218661167:T:G	grpmax	present	evaluate	8.99271e-07
+BLM	chr15:90761157:C:A	faf95	present	evaluate	3.1e-07
+BLM	chr15:90761157:C:A	global	present	evaluate	1.44996e-06
+BLM	chr15:90761157:C:A	grpmax	present	evaluate	1.85746e-06
+BMPR1A	chr10:86921666:G:A	faf95	site_absent	retain_as_candidate	
+BMPR1A	chr10:86921666:G:A	global	site_absent	retain_as_candidate	
+BMPR1A	chr10:86921666:G:A	grpmax	site_absent	retain_as_candidate	
+BPTF	chr17:67975804:C:T	faf95	site_absent	retain_as_candidate	
+BPTF	chr17:67975804:C:T	global	site_absent	retain_as_candidate	
+BPTF	chr17:67975804:C:T	grpmax	site_absent	retain_as_candidate	
+BRIP1	chr17:61799245:C:A	faf95	site_absent	retain_as_candidate	
+BRIP1	chr17:61799245:C:A	global	site_absent	retain_as_candidate	
+BRIP1	chr17:61799245:C:A	grpmax	site_absent	retain_as_candidate	
+BTD	chr3:15644320:T:C	faf95	site_absent	retain_as_candidate	
+BTD	chr3:15644320:T:C	global	site_absent	retain_as_candidate	
+BTD	chr3:15644320:T:C	grpmax	site_absent	retain_as_candidate	
+C12orf57	chr12:6944123:T:G	faf95	present	evaluate	0.0
+C12orf57	chr12:6944123:T:G	global	present	evaluate	6.84048e-07
+C12orf57	chr12:6944123:T:G	grpmax	present	evaluate	2.23594e-05
+CACNA1A	chr19:13452909:C:T	faf95	site_absent	retain_as_candidate	
+CACNA1A	chr19:13452909:C:T	global	site_absent	retain_as_candidate	
+CACNA1A	chr19:13452909:C:T	grpmax	site_absent	retain_as_candidate	
+CACNA1C	chr12:2567731:T:C	faf95	site_absent	retain_as_candidate	
+CACNA1C	chr12:2567731:T:C	global	site_absent	retain_as_candidate	
+CACNA1C	chr12:2567731:T:C	grpmax	site_absent	retain_as_candidate	
+CAPN3	chr15:42388993:G:T	faf95	present	evaluate	0.0
+CAPN3	chr15:42388993:G:T	global	present	evaluate	6.84058e-07
+CAPN3	chr15:42388993:G:T	grpmax	present	evaluate	2.51889e-05
+CASR	chr3:122283965:G:T	faf95	present	evaluate	0.0
+CASR	chr3:122283965:G:T	global	present	evaluate	6.8431e-07
+CASR	chr3:122283965:G:T	grpmax	present	evaluate	8.99394e-07
+CCM2	chr7:45068445:C:T	faf95	site_absent	retain_as_candidate	
+CCM2	chr7:45068445:C:T	global	site_absent	retain_as_candidate	
+CCM2	chr7:45068445:C:T	grpmax	site_absent	retain_as_candidate	
+CDAN1	chr15:42736719:G:A	faf95	present	evaluate	1.032e-05
+CDAN1	chr15:42736719:G:A	global	present	evaluate	1.49009e-05
+CDAN1	chr15:42736719:G:A	grpmax	present	evaluate	2.86928e-05
+CDC42BPB	chr14:102999631:G:A	faf95	present	evaluate	8.4e-07
+CDC42BPB	chr14:102999631:G:A	global	present	evaluate	3.42034e-06
+CDC42BPB	chr14:102999631:G:A	grpmax	present	evaluate	2.98686e-05
+CDKN1B	chr12:12718014:A:T	faf95	site_absent	retain_as_candidate	
+CDKN1B	chr12:12718014:A:T	global	site_absent	retain_as_candidate	
+CDKN1B	chr12:12718014:A:T	grpmax	site_absent	retain_as_candidate	
+CENPF	chr1:214642107:G:T	faf95	present	evaluate	0.0
+CENPF	chr1:214642107:G:T	global	present	evaluate	6.84899e-07
+CENPF	chr1:214642107:G:T	grpmax	present	evaluate	8.99669e-07
+CFH	chr1:196715746:G:A	faf95	site_absent	retain_as_candidate	
+CFH	chr1:196715746:G:A	global	site_absent	retain_as_candidate	
+CFH	chr1:196715746:G:A	grpmax	site_absent	retain_as_candidate	
+CFTR	chr7:117542103:G:T	faf95	site_absent	retain_as_candidate	
+CFTR	chr7:117542103:G:T	global	site_absent	retain_as_candidate	
+CFTR	chr7:117542103:G:T	grpmax	site_absent	retain_as_candidate	
+CHD3	chr17:7908818:C:T	faf95	present	evaluate	0.0
+CHD3	chr17:7908818:C:T	global	present	evaluate	6.84058e-07
+CHD3	chr17:7908818:C:T	grpmax	present	evaluate	8.99287e-07
+CHD4	chr12:6592810:C:T	faf95	site_absent	retain_as_candidate	
+CHD4	chr12:6592810:C:T	global	site_absent	retain_as_candidate	
+CHD4	chr12:6592810:C:T	grpmax	site_absent	retain_as_candidate	
+CHRNG	chr2:232540102:A:T	faf95	site_absent	retain_as_candidate	
+CHRNG	chr2:232540102:A:T	global	site_absent	retain_as_candidate	
+CHRNG	chr2:232540102:A:T	grpmax	site_absent	retain_as_candidate	
+CHST6	chr16:75479447:C:T	faf95	present	evaluate	0.0
+CHST6	chr16:75479447:C:T	global	present	evaluate	6.84658e-07
+CHST6	chr16:75479447:C:T	grpmax	present	evaluate	0.00017337
+CLCN1	chr7:143316249:C:T	faf95	present	evaluate	0.0
+CLCN1	chr7:143316249:C:T	global	present	evaluate	6.84214e-07
+CLCN1	chr7:143316249:C:T	grpmax	present	evaluate	2.51889e-05
+CNGA3	chr2:98396360:G:T	faf95	present	evaluate	0.0
+CNGA3	chr2:98396360:G:T	global	present	evaluate	6.84426e-07
+CNGA3	chr2:98396360:G:T	grpmax	present	evaluate	0.00017343
+CNOT3	chr19:54144033:C:T	faf95	site_absent	retain_as_candidate	
+CNOT3	chr19:54144033:C:T	global	site_absent	retain_as_candidate	
+CNOT3	chr19:54144033:C:T	grpmax	site_absent	retain_as_candidate	
+COL1A1	chr17:50196331:C:T	faf95	site_absent	retain_as_candidate	
+COL1A1	chr17:50196331:C:T	global	site_absent	retain_as_candidate	
+COL1A1	chr17:50196331:C:T	grpmax	site_absent	retain_as_candidate	
+COL1A2	chr7:94405683:G:T	faf95	site_absent	retain_as_candidate	
+COL1A2	chr7:94405683:G:T	global	site_absent	retain_as_candidate	
+COL1A2	chr7:94405683:G:T	grpmax	site_absent	retain_as_candidate	
+COL2A1	chr12:47976919:C:T	faf95	site_absent	retain_as_candidate	
+COL2A1	chr12:47976919:C:T	global	site_absent	retain_as_candidate	
+COL2A1	chr12:47976919:C:T	grpmax	site_absent	retain_as_candidate	
+COL3A1	chr2:188990343:G:A	faf95	site_absent	retain_as_candidate	
+COL3A1	chr2:188990343:G:A	global	site_absent	retain_as_candidate	
+COL3A1	chr2:188990343:G:A	grpmax	site_absent	retain_as_candidate	
+COL4A1	chr13:110186490:C:T	faf95	site_absent	retain_as_candidate	
+COL4A1	chr13:110186490:C:T	global	site_absent	retain_as_candidate	
+COL4A1	chr13:110186490:C:T	grpmax	site_absent	retain_as_candidate	
+COL4A4	chr2:227057565:C:A	faf95	site_absent	retain_as_candidate	
+COL4A4	chr2:227057565:C:A	global	site_absent	retain_as_candidate	
+COL4A4	chr2:227057565:C:A	grpmax	site_absent	retain_as_candidate	
+COL6A1	chr21:45989635:G:C	faf95	site_absent	retain_as_candidate	
+COL6A1	chr21:45989635:G:C	global	site_absent	retain_as_candidate	
+COL6A1	chr21:45989635:G:C	grpmax	site_absent	retain_as_candidate	
+CP	chr3:149185402:C:T	faf95	present	evaluate	3.85e-06
+CP	chr3:149185402:C:T	global	present	evaluate	6.84073e-06
+CP	chr3:149185402:C:T	grpmax	present	evaluate	2.319e-05
+CSNK2A1	chr20:505192:G:A	faf95	site_absent	retain_as_candidate	
+CSNK2A1	chr20:505192:G:A	global	site_absent	retain_as_candidate	
+CSNK2A1	chr20:505192:G:A	grpmax	site_absent	retain_as_candidate	
+CSNK2B	chr6:31666834:G:A	faf95	site_absent	retain_as_candidate	
+CSNK2B	chr6:31666834:G:A	global	site_absent	retain_as_candidate	
+CSNK2B	chr6:31666834:G:A	grpmax	site_absent	retain_as_candidate	
+CSPP1	chr8:67074295:A:T	faf95	present	evaluate	0.00029385
+CSPP1	chr8:67074295:A:T	global	present	evaluate	1.23332e-05
+CSPP1	chr8:67074295:A:T	grpmax	present	evaluate	0.000454752
+CTLA4	chr2:203870882:C:T	faf95	site_absent	retain_as_candidate	
+CTLA4	chr2:203870882:C:T	global	site_absent	retain_as_candidate	
+CTLA4	chr2:203870882:C:T	grpmax	site_absent	retain_as_candidate	
+CUL3	chr2:224482000:G:A	faf95	site_absent	retain_as_candidate	
+CUL3	chr2:224482000:G:A	global	site_absent	retain_as_candidate	
+CUL3	chr2:224482000:G:A	grpmax	site_absent	retain_as_candidate	
+CUX1	chr7:102201893:G:T	faf95	site_absent	retain_as_candidate	
+CUX1	chr7:102201893:G:T	global	site_absent	retain_as_candidate	
+CUX1	chr7:102201893:G:T	grpmax	site_absent	retain_as_candidate	
+CYB5R3	chr22:42631431:C:G	faf95	present	evaluate	1.21e-05
+CYB5R3	chr22:42631431:C:G	global	present	evaluate	1.42927e-05
+CYB5R3	chr22:42631431:C:G	grpmax	present	evaluate	1.85366e-05
+CYBA	chr16:88651013:T:C	faf95	present	evaluate	0.0
+CYBA	chr16:88651013:T:C	global	present	evaluate	1.38618e-06
+CYBA	chr16:88651013:T:C	grpmax	present	evaluate	2.59808e-05
+CYP27A1	chr2:218813083:C:T	faf95	present	evaluate	8.36e-06
+CYP27A1	chr2:218813083:C:T	global	present	evaluate	1.3702e-06
+CYP27A1	chr2:218813083:C:T	grpmax	present	evaluate	5.0449e-05
+DGUOK	chr2:73950634:G:A	faf95	present	evaluate	9.24e-06
+DGUOK	chr2:73950634:G:A	global	present	evaluate	6.15648e-06
+DGUOK	chr2:73950634:G:A	grpmax	present	evaluate	3.47802e-05
+DHCR7	chr11:71437837:C:T	faf95	site_absent	retain_as_candidate	
+DHCR7	chr11:71437837:C:T	global	site_absent	retain_as_candidate	
+DHCR7	chr11:71437837:C:T	grpmax	site_absent	retain_as_candidate	
+DIAPH1	chr5:141578568:G:A	faf95	present	evaluate	3e-07
+DIAPH1	chr5:141578568:G:A	global	present	evaluate	2.73665e-06
+DIAPH1	chr5:141578568:G:A	grpmax	present	evaluate	2.98739e-05
+DNAAF11	chr8:132656903:A:C	faf95	present	evaluate	0.0
+DNAAF11	chr8:132656903:A:C	global	present	evaluate	9.15577e-07
+DNAAF11	chr8:132656903:A:C	grpmax	present	evaluate	4.04302e-05
+DNAH11	chr7:21636039:C:T	faf95	present	evaluate	0.0
+DNAH11	chr7:21636039:C:T	global	present	evaluate	2.73752e-06
+DNAH11	chr7:21636039:C:T	grpmax	present	evaluate	2.98704e-05
+DNAH5	chr5:13708320:G:A	faf95	present	evaluate	0.0
+DNAH5	chr5:13708320:G:A	global	present	evaluate	6.84116e-07
+DNAH5	chr5:13708320:G:A	grpmax	present	evaluate	8.993e-07
+DNMT3A	chr2:25248150:G:A	faf95	present	evaluate	3e-07
+DNMT3A	chr2:25248150:G:A	global	present	evaluate	2.05267e-06
+DNMT3A	chr2:25248150:G:A	grpmax	present	evaluate	2.98721e-05
+DSC2	chr18:31091123:C:A	faf95	present	evaluate	3e-07
+DSC2	chr18:31091123:C:A	global	present	evaluate	1.36828e-06
+DSC2	chr18:31091123:C:A	grpmax	present	evaluate	1.79874e-06
+DSP	chr6:7571572:C:T	faf95	site_absent	retain_as_candidate	
+DSP	chr6:7571572:C:T	global	site_absent	retain_as_candidate	
+DSP	chr6:7571572:C:T	grpmax	site_absent	retain_as_candidate	
+DUOXA2	chr15:45116571:G:A	faf95	site_absent	retain_as_candidate	
+DUOXA2	chr15:45116571:G:A	global	site_absent	retain_as_candidate	
+DUOXA2	chr15:45116571:G:A	grpmax	site_absent	retain_as_candidate	
+DYNC1H1	chr14:101980514:C:T	faf95	site_absent	retain_as_candidate	
+DYNC1H1	chr14:101980514:C:T	global	site_absent	retain_as_candidate	
+DYNC1H1	chr14:101980514:C:T	grpmax	site_absent	retain_as_candidate	
+DYSF	chr2:71668754:G:A	faf95	present	evaluate	0.0
+DYSF	chr2:71668754:G:A	global	present	evaluate	6.84336e-07
+DYSF	chr2:71668754:G:A	grpmax	present	evaluate	8.994e-07
+ECEL1	chr2:232484105:G:A	faf95	present	evaluate	6.52e-06
+ECEL1	chr2:232484105:G:A	global	present	evaluate	9.57965e-06
+ECEL1	chr2:232484105:G:A	grpmax	present	evaluate	1.16907e-05
+ELAC2	chr17:13017723:G:T	faf95	present	evaluate	0.0
+ELAC2	chr17:13017723:G:T	global	present	evaluate	6.84687e-07
+ELAC2	chr17:13017723:G:T	grpmax	present	evaluate	8.99526e-07
+ELANE	chr19:852331:G:A	faf95	site_absent	retain_as_candidate	
+ELANE	chr19:852331:G:A	global	site_absent	retain_as_candidate	
+ELANE	chr19:852331:G:A	grpmax	site_absent	retain_as_candidate	
+ENPP1	chr6:131872090:C:T	faf95	present	evaluate	1.948e-05
+ENPP1	chr6:131872090:C:T	global	present	evaluate	2.29715e-05
+ENPP1	chr6:131872090:C:T	grpmax	present	evaluate	3.02902e-05
+EPB42	chr15:43209331:G:A	faf95	present	evaluate	3.09e-06
+EPB42	chr15:43209331:G:A	global	present	evaluate	7.5251e-06
+EPB42	chr15:43209331:G:A	grpmax	present	evaluate	7.19421e-06
+EPCAM	chr2:47373850:C:G	faf95	present	evaluate	0.0
+EPCAM	chr2:47373850:C:G	global	present	evaluate	6.84052e-07
+EPCAM	chr2:47373850:C:G	grpmax	present	evaluate	0.00017337
+ERCC4	chr16:13935281:G:A	faf95	present	evaluate	0.0
+ERCC4	chr16:13935281:G:A	global	present	evaluate	6.84092e-07
+ERCC4	chr16:13935281:G:A	grpmax	present	evaluate	8.99289e-07
+EXT1	chr8:118110261:G:C	faf95	site_absent	retain_as_candidate	
+EXT1	chr8:118110261:G:C	global	site_absent	retain_as_candidate	
+EXT1	chr8:118110261:G:C	grpmax	site_absent	retain_as_candidate	
+EXT2	chr11:44108125:C:G	faf95	site_absent	retain_as_candidate	
+EXT2	chr11:44108125:C:G	global	site_absent	retain_as_candidate	
+EXT2	chr11:44108125:C:G	grpmax	site_absent	retain_as_candidate	
+F2	chr11:46739280:C:T	faf95	present	evaluate	7.2e-07
+F2	chr11:46739280:C:T	global	present	evaluate	2.05214e-06
+F2	chr11:46739280:C:T	grpmax	present	evaluate	2.69781e-06
+F5	chr1:169514330:C:A	faf95	present	evaluate	2.915e-05
+F5	chr1:169514330:C:A	global	present	evaluate	3.07989e-05
+F5	chr1:169514330:C:A	grpmax	present	evaluate	3.86858e-05
+F7	chr13:113118616:C:T	faf95	present	evaluate	0.00021267
+F7	chr13:113118616:C:T	global	present	evaluate	2.60165e-05
+F7	chr13:113118616:C:T	grpmax	present	evaluate	0.00035268
+FAM161A	chr2:61842306:C:A	faf95	present	evaluate	0.0
+FAM161A	chr2:61842306:C:A	global	present	evaluate	6.90337e-07
+FAM161A	chr2:61842306:C:A	grpmax	present	evaluate	1.17594e-05
+FANCA	chr16:89782892:G:C	faf95	site_absent	retain_as_candidate	
+FANCA	chr16:89782892:G:C	global	site_absent	retain_as_candidate	
+FANCA	chr16:89782892:G:C	grpmax	site_absent	retain_as_candidate	
+FAS	chr10:89014133:A:T	faf95	site_absent	retain_as_candidate	
+FAS	chr10:89014133:A:T	global	site_absent	retain_as_candidate	
+FAS	chr10:89014133:A:T	grpmax	site_absent	retain_as_candidate	
+FBXO11	chr2:47822284:C:T	faf95	site_absent	retain_as_candidate	
+FBXO11	chr2:47822284:C:T	global	site_absent	retain_as_candidate	
+FBXO11	chr2:47822284:C:T	grpmax	site_absent	retain_as_candidate	
+FICD	chr12:108519219:G:A	faf95	present	evaluate	9.611e-05
+FICD	chr12:108519219:G:A	global	present	evaluate	9.30305e-05
+FICD	chr12:108519219:G:A	grpmax	present	evaluate	0.000112409
+FOXG1	chr14:28767923:T:G	faf95	site_absent	retain_as_candidate	
+FOXG1	chr14:28767923:T:G	global	site_absent	retain_as_candidate	
+FOXG1	chr14:28767923:T:G	grpmax	site_absent	retain_as_candidate	
+FOXN1	chr17:28530798:G:A	faf95	present	evaluate	7.2e-07
+FOXN1	chr17:28530798:G:A	global	present	evaluate	2.05697e-06
+FOXN1	chr17:28530798:G:A	grpmax	present	evaluate	2.70547e-06
+FOXP2	chr7:114652234:C:T	faf95	present	evaluate	0.0
+FOXP2	chr7:114652234:C:T	global	present	evaluate	6.8455e-07
+FOXP2	chr7:114652234:C:T	grpmax	present	evaluate	8.99854e-07
+FUS	chr16:31191010:C:T	faf95	site_absent	retain_as_candidate	
+FUS	chr16:31191010:C:T	global	site_absent	retain_as_candidate	
+FUS	chr16:31191010:C:T	grpmax	site_absent	retain_as_candidate	
+G6PC1	chr17:42911244:T:C	faf95	present	evaluate	3e-07
+G6PC1	chr17:42911244:T:C	global	present	evaluate	1.36809e-06
+G6PC1	chr17:42911244:T:C	grpmax	present	evaluate	1.79854e-06
+GABRB3	chr15:26772413:C:G	faf95	site_absent	retain_as_candidate	
+GABRB3	chr15:26772413:C:G	global	site_absent	retain_as_candidate	
+GABRB3	chr15:26772413:C:G	grpmax	site_absent	retain_as_candidate	
+GABRG2	chr5:162142286:A:T	faf95	site_absent	retain_as_candidate	
+GABRG2	chr5:162142286:A:T	global	site_absent	retain_as_candidate	
+GABRG2	chr5:162142286:A:T	grpmax	site_absent	retain_as_candidate	
+GALK1	chr17:75758250:A:G	faf95	present_filtered	retain_as_candidate	
+GALK1	chr17:75758250:A:G	global	present_filtered	retain_as_candidate	
+GALK1	chr17:75758250:A:G	grpmax	present_filtered	retain_as_candidate	
+GAMT	chr19:1399926:A:G	faf95	present	evaluate	0.0
+GAMT	chr19:1399926:A:G	global	present	evaluate	6.87138e-07
+GAMT	chr19:1399926:A:G	grpmax	present	evaluate	9.00862e-07
+GANAB	chr11:62630747:G:A	faf95	site_absent	retain_as_candidate	
+GANAB	chr11:62630747:G:A	global	site_absent	retain_as_candidate	
+GANAB	chr11:62630747:G:A	grpmax	site_absent	retain_as_candidate	
+GLDC	chr9:6534778:T:C	faf95	present	evaluate	3e-07
+GLDC	chr9:6534778:T:C	global	present	evaluate	1.38645e-06
+GLDC	chr9:6534778:T:C	grpmax	present	evaluate	1.82735e-06
+GNRHR	chr4:67753867:G:A	faf95	present	evaluate	0.0
+GNRHR	chr4:67753867:G:A	global	present	evaluate	6.84201e-07
+GNRHR	chr4:67753867:G:A	grpmax	present	evaluate	8.99382e-07
+GNS	chr12:64721621:G:A	faf95	present	evaluate	0.0
+GNS	chr12:64721621:G:A	global	present	evaluate	7.02231e-07
+GNS	chr12:64721621:G:A	grpmax	present	evaluate	9.28062e-07
+GP1BA	chr17:4933404:C:G	faf95	site_absent	retain_as_candidate	
+GP1BA	chr17:4933404:C:G	global	site_absent	retain_as_candidate	
+GP1BA	chr17:4933404:C:G	grpmax	site_absent	retain_as_candidate	
+GRHPR	chr9:37428498:C:T	faf95	present	evaluate	8.35e-06
+GRHPR	chr9:37428498:C:T	global	present	evaluate	4.11337e-06
+GRHPR	chr9:37428498:C:T	grpmax	present	evaluate	5.03829e-05
+GRIN1	chr9:137163193:C:G	faf95	site_absent	retain_as_candidate	
+GRIN1	chr9:137163193:C:G	global	site_absent	retain_as_candidate	
+GRIN1	chr9:137163193:C:G	grpmax	site_absent	retain_as_candidate	
+GRIN2B	chr12:13567109:G:T	faf95	site_absent	retain_as_candidate	
+GRIN2B	chr12:13567109:G:T	global	site_absent	retain_as_candidate	
+GRIN2B	chr12:13567109:G:T	grpmax	site_absent	retain_as_candidate	
+GSS	chr20:34929475:G:T	faf95	present	evaluate	0.0
+GSS	chr20:34929475:G:T	global	present	evaluate	6.84086e-07
+GSS	chr20:34929475:G:T	grpmax	present	evaluate	8.99331e-07
+GYS2	chr12:21575922:G:A	faf95	present	evaluate	1.998e-05
+GYS2	chr12:21575922:G:A	global	present	evaluate	2.12086e-05
+GYS2	chr12:21575922:G:A	grpmax	present	evaluate	2.78818e-05
+H3-3A	chr1:226064419:C:T	faf95	site_absent	retain_as_candidate	
+H3-3A	chr1:226064419:C:T	global	site_absent	retain_as_candidate	
+H3-3A	chr1:226064419:C:T	grpmax	site_absent	retain_as_candidate	
+HECW2	chr2:196242138:T:C	faf95	site_absent	retain_as_candidate	
+HECW2	chr2:196242138:T:C	global	site_absent	retain_as_candidate	
+HECW2	chr2:196242138:T:C	grpmax	site_absent	retain_as_candidate	
+HEXB	chr5:74715623:G:T	faf95	present	evaluate	0.0
+HEXB	chr5:74715623:G:T	global	present	evaluate	6.85906e-07
+HEXB	chr5:74715623:G:T	grpmax	present	evaluate	9.02055e-07
+HGD	chr3:120633256:C:A	faf95	present	evaluate	0.0
+HGD	chr3:120633256:C:A	global	present	evaluate	6.84051e-07
+HGD	chr3:120633256:C:A	grpmax	present	evaluate	8.99281e-07
+HLCS	chr21:36936724:C:A	faf95	site_absent	retain_as_candidate	
+HLCS	chr21:36936724:C:A	global	site_absent	retain_as_candidate	
+HLCS	chr21:36936724:C:A	grpmax	site_absent	retain_as_candidate	
+HNRNPU	chr1:244863683:G:A	faf95	present_filtered	retain_as_candidate	
+HNRNPU	chr1:244863683:G:A	global	present_filtered	retain_as_candidate	
+HNRNPU	chr1:244863683:G:A	grpmax	present_filtered	retain_as_candidate	
+HPD	chr12:121847138:G:A	faf95	present	evaluate	1.94e-06
+HPD	chr12:121847138:G:A	global	present	evaluate	5.47252e-06
+HPD	chr12:121847138:G:A	grpmax	present	evaluate	1.15931e-05
+HSD3B2	chr1:119422250:G:T	faf95	site_absent	retain_as_candidate	
+HSD3B2	chr1:119422250:G:T	global	site_absent	retain_as_candidate	
+HSD3B2	chr1:119422250:G:T	grpmax	site_absent	retain_as_candidate	
+IDUA	chr4:1001712:G:T	faf95	present_filtered	retain_as_candidate	
+IDUA	chr4:1001712:G:T	global	present_filtered	retain_as_candidate	
+IDUA	chr4:1001712:G:T	grpmax	present_filtered	retain_as_candidate	
+INSR	chr19:7125483:G:A	faf95	present	evaluate	3.09e-06
+INSR	chr19:7125483:G:A	global	present	evaluate	5.47273e-06
+INSR	chr19:7125483:G:A	grpmax	present	evaluate	7.19422e-06
+ITGA2B	chr17:44384950:C:T	faf95	present	evaluate	0.0
+ITGA2B	chr17:44384950:C:T	global	present	evaluate	6.84093e-07
+ITGA2B	chr17:44384950:C:T	grpmax	present	evaluate	8.99279e-07
+ITGA3	chr17:50071380:G:A	faf95	present	evaluate	9.24e-06
+ITGA3	chr17:50071380:G:A	global	present	evaluate	5.47259e-06
+ITGA3	chr17:50071380:G:A	grpmax	present	evaluate	3.47818e-05
+ITGB4	chr17:75751037:G:A	faf95	present	evaluate	2.003e-05
+ITGB4	chr17:75751037:G:A	global	present	evaluate	2.73678e-06
+ITGB4	chr17:75751037:G:A	grpmax	present	evaluate	7.55668e-05
+ITPR1	chr3:4811293:C:T	faf95	site_absent	retain_as_candidate	
+ITPR1	chr3:4811293:C:T	global	site_absent	retain_as_candidate	
+ITPR1	chr3:4811293:C:T	grpmax	site_absent	retain_as_candidate	
+KCNJ1	chr11:128839936:A:T	faf95	present	evaluate	5.76e-06
+KCNJ1	chr11:128839936:A:T	global	present	evaluate	8.20944e-06
+KCNJ1	chr11:128839936:A:T	grpmax	present	evaluate	1.07925e-05
+KCNQ2	chr20:63433846:G:A	faf95	site_absent	retain_as_candidate	
+KCNQ2	chr20:63433846:G:A	global	site_absent	retain_as_candidate	
+KCNQ2	chr20:63433846:G:A	grpmax	site_absent	retain_as_candidate	
+KCNT1	chr9:135768866:A:G	faf95	site_absent	retain_as_candidate	
+KCNT1	chr9:135768866:A:G	global	site_absent	retain_as_candidate	
+KCNT1	chr9:135768866:A:G	grpmax	site_absent	retain_as_candidate	
+KDM2B	chr12:121453166:C:T	faf95	site_absent	retain_as_candidate	
+KDM2B	chr12:121453166:C:T	global	site_absent	retain_as_candidate	
+KDM2B	chr12:121453166:C:T	grpmax	site_absent	retain_as_candidate	
+KIF11	chr10:92621445:G:T	faf95	site_absent	retain_as_candidate	
+KIF11	chr10:92621445:G:T	global	site_absent	retain_as_candidate	
+KIF11	chr10:92621445:G:T	grpmax	site_absent	retain_as_candidate	
+KIF5C	chr2:148941617:A:G	faf95	present	evaluate	0.0
+KIF5C	chr2:148941617:A:G	global	present	evaluate	7.11004e-07
+KIF5C	chr2:148941617:A:G	grpmax	present	evaluate	3.09483e-05
+KMT2A	chr11:118501042:T:C	faf95	site_absent	retain_as_candidate	
+KMT2A	chr11:118501042:T:C	global	site_absent	retain_as_candidate	
+KMT2A	chr11:118501042:T:C	grpmax	site_absent	retain_as_candidate	
+KMT2E	chr7:105110350:C:T	faf95	present_filtered	retain_as_candidate	
+KMT2E	chr7:105110350:C:T	global	present_filtered	retain_as_candidate	
+KMT2E	chr7:105110350:C:T	grpmax	present_filtered	retain_as_candidate	
+KRAS	chr12:25227320:C:G	faf95	site_absent	retain_as_candidate	
+KRAS	chr12:25227320:C:G	global	site_absent	retain_as_candidate	
+KRAS	chr12:25227320:C:G	grpmax	site_absent	retain_as_candidate	
+LCAT	chr16:67942698:C:T	faf95	present	evaluate	8.4e-07
+LCAT	chr16:67942698:C:T	global	present	evaluate	3.42334e-06
+LCAT	chr16:67942698:C:T	grpmax	present	evaluate	2.51915e-05
+LDLR	chr19:11105496:G:C	faf95	site_absent	retain_as_candidate	
+LDLR	chr19:11105496:G:C	global	site_absent	retain_as_candidate	
+LDLR	chr19:11105496:G:C	grpmax	site_absent	retain_as_candidate	
+LIPA	chr10:89228334:G:T	faf95	site_absent	retain_as_candidate	
+LIPA	chr10:89228334:G:T	global	site_absent	retain_as_candidate	
+LIPA	chr10:89228334:G:T	grpmax	site_absent	retain_as_candidate	
+LMX1B	chr9:126615472:C:T	faf95	site_absent	retain_as_candidate	
+LMX1B	chr9:126615472:C:T	global	site_absent	retain_as_candidate	
+LMX1B	chr9:126615472:C:T	grpmax	site_absent	retain_as_candidate	
+LPL	chr8:19939443:G:C	faf95	site_absent	retain_as_candidate	
+LPL	chr8:19939443:G:C	global	site_absent	retain_as_candidate	
+LPL	chr8:19939443:G:C	grpmax	site_absent	retain_as_candidate	
+LRP2	chr2:169213840:G:A	faf95	present	evaluate	0.0
+LRP2	chr2:169213840:G:A	global	present	evaluate	6.84322e-07
+LRP2	chr2:169213840:G:A	grpmax	present	evaluate	8.99604e-07
+LZTR1	chr22:20985886:C:A	faf95	present	evaluate	1.32e-06
+LZTR1	chr22:20985886:C:A	global	present	evaluate	3.42043e-06
+LZTR1	chr22:20985886:C:A	grpmax	present	evaluate	4.49644e-06
+MAFB	chr20:40688675:G:A	faf95	site_absent	retain_as_candidate	
+MAFB	chr20:40688675:G:A	global	site_absent	retain_as_candidate	
+MAFB	chr20:40688675:G:A	grpmax	site_absent	retain_as_candidate	
+MAP2K1	chr15:66444666:G:T	faf95	site_absent	retain_as_candidate	
+MAP2K1	chr15:66444666:G:T	global	site_absent	retain_as_candidate	
+MAP2K1	chr15:66444666:G:T	grpmax	site_absent	retain_as_candidate	
+MAT1A	chr10:80284020:C:A	faf95	present	evaluate	0.0
+MAT1A	chr10:80284020:C:A	global	present	evaluate	1.36817e-06
+MAT1A	chr10:80284020:C:A	grpmax	present	evaluate	2.51889e-05
+MBD4	chr3:129433222:C:T	faf95	site_absent	retain_as_candidate	
+MBD4	chr3:129433222:C:T	global	site_absent	retain_as_candidate	
+MBD4	chr3:129433222:C:T	grpmax	site_absent	retain_as_candidate	
+MED13	chr17:61984841:T:C	faf95	site_absent	retain_as_candidate	
+MED13	chr17:61984841:T:C	global	site_absent	retain_as_candidate	
+MED13	chr17:61984841:T:C	grpmax	site_absent	retain_as_candidate	
+MFSD8	chr4:127930771:G:A	faf95	site_absent	retain_as_candidate	
+MFSD8	chr4:127930771:G:A	global	site_absent	retain_as_candidate	
+MFSD8	chr4:127930771:G:A	grpmax	site_absent	retain_as_candidate	
+MKKS	chr20:10407717:G:A	faf95	present	evaluate	7.2e-07
+MKKS	chr20:10407717:G:A	global	present	evaluate	2.05301e-06
+MKKS	chr20:10407717:G:A	grpmax	present	evaluate	2.69866e-06
+MLH3	chr14:75048389:G:A	faf95	site_absent	retain_as_candidate	
+MLH3	chr14:75048389:G:A	global	site_absent	retain_as_candidate	
+MLH3	chr14:75048389:G:A	grpmax	site_absent	retain_as_candidate	
+MRPL49	chr11:65125520:C:T	faf95	present	evaluate	2.913e-05
+MRPL49	chr11:65125520:C:T	global	present	evaluate	3.21514e-05
+MRPL49	chr11:65125520:C:T	grpmax	present	evaluate	3.86692e-05
+MSH3	chr5:80864845:T:A	faf95	site_absent	retain_as_candidate	
+MSH3	chr5:80864845:T:A	global	site_absent	retain_as_candidate	
+MSH3	chr5:80864845:T:A	grpmax	site_absent	retain_as_candidate	
+MTO1	chr6:73482575:T:G	faf95	site_absent	retain_as_candidate	
+MTO1	chr6:73482575:T:G	global	site_absent	retain_as_candidate	
+MTO1	chr6:73482575:T:G	grpmax	site_absent	retain_as_candidate	
+MYO7A	chr11:77213900:G:A	faf95	site_absent	retain_as_candidate	
+MYO7A	chr11:77213900:G:A	global	site_absent	retain_as_candidate	
+MYO7A	chr11:77213900:G:A	grpmax	site_absent	retain_as_candidate	
+NAA15	chr4:139340916:G:A	faf95	present	evaluate	0.0
+NAA15	chr4:139340916:G:A	global	present	evaluate	7.18931e-07
+NAA15	chr4:139340916:G:A	grpmax	present	evaluate	3.32447e-05
+NAGLU	chr17:42543316:C:T	faf95	present	evaluate	0.0
+NAGLU	chr17:42543316:C:T	global	present	evaluate	6.84331e-07
+NAGLU	chr17:42543316:C:T	grpmax	present	evaluate	8.99285e-07
+NALCN	chr13:101074647:G:A	faf95	site_absent	retain_as_candidate	
+NALCN	chr13:101074647:G:A	global	site_absent	retain_as_candidate	
+NALCN	chr13:101074647:G:A	grpmax	site_absent	retain_as_candidate	
+NBN	chr8:89981421:T:A	faf95	site_absent	retain_as_candidate	
+NBN	chr8:89981421:T:A	global	site_absent	retain_as_candidate	
+NBN	chr8:89981421:T:A	grpmax	site_absent	retain_as_candidate	
+NEK8	chr17:28740540:C:T	faf95	present	evaluate	4.265e-05
+NEK8	chr17:28740540:C:T	global	present	evaluate	4.30968e-05
+NEK8	chr17:28740540:C:T	grpmax	present	evaluate	5.39589e-05
+NF2	chr22:29671940:G:T	faf95	site_absent	retain_as_candidate	
+NF2	chr22:29671940:G:T	global	site_absent	retain_as_candidate	
+NF2	chr22:29671940:G:T	grpmax	site_absent	retain_as_candidate	
+NFIX	chr19:13025375:C:T	faf95	site_absent	retain_as_candidate	
+NFIX	chr19:13025375:C:T	global	site_absent	retain_as_candidate	
+NFIX	chr19:13025375:C:T	grpmax	site_absent	retain_as_candidate	
+NIPBL	chr5:36953739:G:A	faf95	site_absent	retain_as_candidate	
+NIPBL	chr5:36953739:G:A	global	site_absent	retain_as_candidate	
+NIPBL	chr5:36953739:G:A	grpmax	site_absent	retain_as_candidate	
+NKX2-5	chr5:173233069:G:A	faf95	site_absent	retain_as_candidate	
+NKX2-5	chr5:173233069:G:A	global	site_absent	retain_as_candidate	
+NKX2-5	chr5:173233069:G:A	grpmax	site_absent	retain_as_candidate	
+NOTCH3	chr19:15191648:C:A	faf95	site_absent	retain_as_candidate	
+NOTCH3	chr19:15191648:C:A	global	site_absent	retain_as_candidate	
+NOTCH3	chr19:15191648:C:A	grpmax	site_absent	retain_as_candidate	
+NPHS1	chr19:35849063:C:A	faf95	site_absent	retain_as_candidate	
+NPHS1	chr19:35849063:C:A	global	site_absent	retain_as_candidate	
+NPHS1	chr19:35849063:C:A	grpmax	site_absent	retain_as_candidate	
+NPHS2	chr1:179575863:A:G	faf95	present	evaluate	0.0
+NPHS2	chr1:179575863:A:G	global	present	evaluate	7.91974e-07
+NPHS2	chr1:179575863:A:G	grpmax	present	evaluate	9.75572e-07
+NR5A1	chr9:124500713:C:T	faf95	present	evaluate	0.0
+NR5A1	chr9:124500713:C:T	global	present	evaluate	6.84729e-07
+NR5A1	chr9:124500713:C:T	grpmax	present	evaluate	8.99276e-07
+NTHL1	chr16:2043712:G:T	faf95	site_absent	retain_as_candidate	
+NTHL1	chr16:2043712:G:T	global	site_absent	retain_as_candidate	
+NTHL1	chr16:2043712:G:T	grpmax	site_absent	retain_as_candidate	
+OPA1	chr3:193692090:T:C	faf95	present_filtered	retain_as_candidate	
+OPA1	chr3:193692090:T:C	global	present_filtered	retain_as_candidate	
+OPA1	chr3:193692090:T:C	grpmax	present_filtered	retain_as_candidate	
+OPLAH	chr8:144056465:G:A	faf95	present	evaluate	1.175e-05
+OPLAH	chr8:144056465:G:A	global	present	evaluate	1.78183e-05
+OPLAH	chr8:144056465:G:A	grpmax	present	evaluate	2.52156e-05
+PAH	chr12:102855330:C:T	faf95	site_absent	retain_as_candidate	
+PAH	chr12:102855330:C:T	global	site_absent	retain_as_candidate	
+PAH	chr12:102855330:C:T	grpmax	site_absent	retain_as_candidate	
+PAX2	chr10:100749908:T:C	faf95	site_absent	retain_as_candidate	
+PAX2	chr10:100749908:T:C	global	site_absent	retain_as_candidate	
+PAX2	chr10:100749908:T:C	grpmax	site_absent	retain_as_candidate	
+PAX3	chr2:222297121:C:T	faf95	present	evaluate	0.0
+PAX3	chr2:222297121:C:T	global	present	evaluate	6.84465e-07
+PAX3	chr2:222297121:C:T	grpmax	present	evaluate	8.99507e-07
+PAX6	chr11:31801605:T:A	faf95	site_absent	retain_as_candidate	
+PAX6	chr11:31801605:T:A	global	site_absent	retain_as_candidate	
+PAX6	chr11:31801605:T:A	grpmax	site_absent	retain_as_candidate	
+PCCA	chr13:100262768:T:A	faf95	present	evaluate	0.0
+PCCA	chr13:100262768:T:A	global	present	evaluate	6.91894e-07
+PCCA	chr13:100262768:T:A	grpmax	present	evaluate	9.10745e-07
+PEX10	chr1:2412500:C:G	faf95	present_filtered	retain_as_candidate	
+PEX10	chr1:2412500:C:G	global	present_filtered	retain_as_candidate	
+PEX10	chr1:2412500:C:G	grpmax	present_filtered	retain_as_candidate	
+PEX6	chr6:42966411:G:A	faf95	site_absent	retain_as_candidate	
+PEX6	chr6:42966411:G:A	global	site_absent	retain_as_candidate	
+PEX6	chr6:42966411:G:A	grpmax	site_absent	retain_as_candidate	
+PEX7	chr6:136826413:T:G	faf95	site_absent	retain_as_candidate	
+PEX7	chr6:136826413:T:G	global	site_absent	retain_as_candidate	
+PEX7	chr6:136826413:T:G	grpmax	site_absent	retain_as_candidate	
+PHGDH	chr1:119726861:C:T	faf95	present	evaluate	3e-07
+PHGDH	chr1:119726861:C:T	global	present	evaluate	2.05234e-06
+PHGDH	chr1:119726861:C:T	grpmax	present	evaluate	1.15942e-05
+PIEZO2	chr18:10762976:C:T	faf95	site_absent	retain_as_candidate	
+PIEZO2	chr18:10762976:C:T	global	site_absent	retain_as_candidate	
+PIEZO2	chr18:10762976:C:T	grpmax	site_absent	retain_as_candidate	
+PIGN	chr18:62145973:C:T	faf95	site_absent	retain_as_candidate	
+PIGN	chr18:62145973:C:T	global	site_absent	retain_as_candidate	
+PIGN	chr18:62145973:C:T	grpmax	site_absent	retain_as_candidate	
+PIK3CD	chr1:9720794:A:C	faf95	site_absent	retain_as_candidate	
+PIK3CD	chr1:9720794:A:C	global	site_absent	retain_as_candidate	
+PIK3CD	chr1:9720794:A:C	grpmax	site_absent	retain_as_candidate	
+PIK3R1	chr5:68296313:A:T	faf95	site_absent	retain_as_candidate	
+PIK3R1	chr5:68296313:A:T	global	site_absent	retain_as_candidate	
+PIK3R1	chr5:68296313:A:T	grpmax	site_absent	retain_as_candidate	
+PKD1	chr16:2090999:C:T	faf95	present_filtered	retain_as_candidate	
+PKD1	chr16:2090999:C:T	global	present_filtered	retain_as_candidate	
+PKD1	chr16:2090999:C:T	grpmax	present_filtered	retain_as_candidate	
+PKD2	chr4:88019529:G:T	faf95	site_absent	retain_as_candidate	
+PKD2	chr4:88019529:G:T	global	site_absent	retain_as_candidate	
+PKD2	chr4:88019529:G:T	grpmax	site_absent	retain_as_candidate	
+PKHD1	chr6:51748083:C:A	faf95	site_absent	retain_as_candidate	
+PKHD1	chr6:51748083:C:A	global	site_absent	retain_as_candidate	
+PKHD1	chr6:51748083:C:A	grpmax	site_absent	retain_as_candidate	
+PKP2	chr12:32796177:G:T	faf95	site_absent	retain_as_candidate	
+PKP2	chr12:32796177:G:T	global	site_absent	retain_as_candidate	
+PKP2	chr12:32796177:G:T	grpmax	site_absent	retain_as_candidate	
+PLOD1	chr1:11966255:G:A	faf95	present	evaluate	1.95e-06
+PLOD1	chr1:11966255:G:A	global	present	evaluate	4.12673e-06
+PLOD1	chr1:11966255:G:A	grpmax	present	evaluate	5.41545e-06
+PMM2	chr16:8811116:G:C	faf95	site_absent	retain_as_candidate	
+PMM2	chr16:8811116:G:C	global	site_absent	retain_as_candidate	
+PMM2	chr16:8811116:G:C	grpmax	site_absent	retain_as_candidate	
+PNKP	chr19:49862064:C:A	faf95	present	evaluate	3e-07
+PNKP	chr19:49862064:C:A	global	present	evaluate	1.36811e-06
+PNKP	chr19:49862064:C:A	grpmax	present	evaluate	1.79858e-06
+POR	chr7:75985947:T:C	faf95	present	evaluate	3e-07
+POR	chr7:75985947:T:C	global	present	evaluate	1.39073e-06
+POR	chr7:75985947:T:C	grpmax	present	evaluate	1.81563e-06
+PPP2R1A	chr19:52212727:G:A	faf95	present	evaluate	0.0
+PPP2R1A	chr19:52212727:G:A	global	present	evaluate	6.84141e-07
+PPP2R1A	chr19:52212727:G:A	grpmax	present	evaluate	8.99277e-07
+PPP2R5C	chr14:101856736:T:C	faf95	site_absent	retain_as_candidate	
+PPP2R5C	chr14:101856736:T:C	global	site_absent	retain_as_candidate	
+PPP2R5C	chr14:101856736:T:C	grpmax	site_absent	retain_as_candidate	
+PRKCG	chr19:53884178:C:A	faf95	site_absent	retain_as_candidate	
+PRKCG	chr19:53884178:C:A	global	site_absent	retain_as_candidate	
+PRKCG	chr19:53884178:C:A	grpmax	site_absent	retain_as_candidate	
+PRMT7	chr16:68337544:T:A	faf95	present	evaluate	0.0
+PRMT7	chr16:68337544:T:A	global	present	evaluate	6.85549e-07
+PRMT7	chr16:68337544:T:A	grpmax	present	evaluate	2.25286e-05
+PROP1	chr5:177993016:C:T	faf95	present	evaluate	7.42e-06
+PROP1	chr5:177993016:C:T	global	present	evaluate	2.73672e-06
+PROP1	chr5:177993016:C:T	grpmax	present	evaluate	4.47487e-05
+PSEN1	chr14:73198045:T:G	faf95	present	evaluate	0.0
+PSEN1	chr14:73198045:T:G	global	present	evaluate	6.87615e-07
+PSEN1	chr14:73198045:T:G	grpmax	present	evaluate	9.04465e-07
+PTPN11	chr12:112473028:A:G	faf95	site_absent	retain_as_candidate	
+PTPN11	chr12:112473028:A:G	global	site_absent	retain_as_candidate	
+PTPN11	chr12:112473028:A:G	grpmax	site_absent	retain_as_candidate	
+PTS	chr11:112228604:A:G	faf95	site_absent	retain_as_candidate	
+PTS	chr11:112228604:A:G	global	site_absent	retain_as_candidate	
+PTS	chr11:112228604:A:G	grpmax	site_absent	retain_as_candidate	
+PUF60	chr8:143818516:G:A	faf95	present_filtered	retain_as_candidate	
+PUF60	chr8:143818516:G:A	global	present_filtered	retain_as_candidate	
+PUF60	chr8:143818516:G:A	grpmax	present_filtered	retain_as_candidate	
+RAB27A	chr15:55205659:G:A	faf95	site_absent	retain_as_candidate	
+RAB27A	chr15:55205659:G:A	global	site_absent	retain_as_candidate	
+RAB27A	chr15:55205659:G:A	grpmax	site_absent	retain_as_candidate	
+RAB3GAP1	chr2:135120906:C:T	faf95	present	evaluate	3.87e-06
+RAB3GAP1	chr2:135120906:C:T	global	present	evaluate	2.08574e-06
+RAB3GAP1	chr2:135120906:C:T	grpmax	present	evaluate	2.33301e-05
+RAG2	chr11:36593653:C:T	faf95	present	evaluate	0.0
+RAG2	chr11:36593653:C:T	global	present	evaluate	3.42027e-06
+RAG2	chr11:36593653:C:T	grpmax	present	evaluate	8.99271e-07
+RAI1	chr17:17798244:C:T	faf95	site_absent	retain_as_candidate	
+RAI1	chr17:17798244:C:T	global	site_absent	retain_as_candidate	
+RAI1	chr17:17798244:C:T	grpmax	site_absent	retain_as_candidate	
+RARS2	chr6:87515019:G:A	faf95	present	evaluate	0.0
+RARS2	chr6:87515019:G:A	global	present	evaluate	6.85326e-07
+RARS2	chr6:87515019:G:A	grpmax	present	evaluate	9.0125e-07
+RB1	chr13:48303913:A:G	faf95	present_filtered	retain_as_candidate	
+RB1	chr13:48303913:A:G	global	present_filtered	retain_as_candidate	
+RB1	chr13:48303913:A:G	grpmax	present_filtered	retain_as_candidate	
+RERE	chr1:8358237:T:G	faf95	site_absent	retain_as_candidate	
+RERE	chr1:8358237:T:G	global	site_absent	retain_as_candidate	
+RERE	chr1:8358237:T:G	grpmax	site_absent	retain_as_candidate	
+RFX6	chr6:116919267:C:T	faf95	present	evaluate	3e-07
+RFX6	chr6:116919267:C:T	global	present	evaluate	1.36874e-06
+RFX6	chr6:116919267:C:T	grpmax	present	evaluate	1.79937e-06
+RIT1	chr1:155904471:A:G	faf95	site_absent	retain_as_candidate	
+RIT1	chr1:155904471:A:G	global	site_absent	retain_as_candidate	
+RIT1	chr1:155904471:A:G	grpmax	site_absent	retain_as_candidate	
+RP1	chr8:54626025:C:T	faf95	site_absent	retain_as_candidate	
+RP1	chr8:54626025:C:T	global	site_absent	retain_as_candidate	
+RP1	chr8:54626025:C:T	grpmax	site_absent	retain_as_candidate	
+RPE65	chr1:68429799:G:A	faf95	present	evaluate	0.0
+RPE65	chr1:68429799:G:A	global	present	evaluate	6.84252e-07
+RPE65	chr1:68429799:G:A	grpmax	present	evaluate	8.9951e-07
+RYR1	chr19:38452964:C:A	faf95	site_absent	retain_as_candidate	
+RYR1	chr19:38452964:C:A	global	site_absent	retain_as_candidate	
+RYR1	chr19:38452964:C:A	grpmax	site_absent	retain_as_candidate	
+SCAF4	chr21:31693468:G:A	faf95	present	evaluate	0.0
+SCAF4	chr21:31693468:G:A	global	present	evaluate	7.44014e-07
+SCAF4	chr21:31693468:G:A	grpmax	present	evaluate	2.61986e-05
+SCN2A	chr2:165354603:G:T	faf95	site_absent	retain_as_candidate	
+SCN2A	chr2:165354603:G:T	global	site_absent	retain_as_candidate	
+SCN2A	chr2:165354603:G:T	grpmax	site_absent	retain_as_candidate	
+SCN8A	chr12:51794620:G:T	faf95	site_absent	retain_as_candidate	
+SCN8A	chr12:51794620:G:T	global	site_absent	retain_as_candidate	
+SCN8A	chr12:51794620:G:T	grpmax	site_absent	retain_as_candidate	
+SCNN1A	chr12:6349187:G:A	faf95	present	evaluate	3.85e-06
+SCNN1A	chr12:6349187:G:A	global	present	evaluate	7.52502e-06
+SCNN1A	chr12:6349187:G:A	grpmax	present	evaluate	2.31884e-05
+SDHB	chr1:17022650:G:T	faf95	site_absent	retain_as_candidate	
+SDHB	chr1:17022650:G:T	global	site_absent	retain_as_candidate	
+SDHB	chr1:17022650:G:T	grpmax	site_absent	retain_as_candidate	
+SLC12A3	chr16:56904410:A:G	faf95	present	evaluate	2.62e-06
+SLC12A3	chr16:56904410:A:G	global	present	evaluate	4.78912e-06
+SLC12A3	chr16:56904410:A:G	grpmax	present	evaluate	6.29603e-06
+SLC25A13	chr7:96121703:A:C	faf95	site_absent	retain_as_candidate	
+SLC25A13	chr7:96121703:A:C	global	site_absent	retain_as_candidate	
+SLC25A13	chr7:96121703:A:C	grpmax	site_absent	retain_as_candidate	
+SLC26A3	chr7:107783285:C:T	faf95	present	evaluate	7.2e-07
+SLC26A3	chr7:107783285:C:T	global	present	evaluate	3.42033e-06
+SLC26A3	chr7:107783285:C:T	grpmax	present	evaluate	2.23604e-05
+SLC26A4	chr7:107690124:G:C	faf95	site_absent	retain_as_candidate	
+SLC26A4	chr7:107690124:G:C	global	site_absent	retain_as_candidate	
+SLC26A4	chr7:107690124:G:C	grpmax	site_absent	retain_as_candidate	
+SLC3A1	chr2:44312619:C:T	faf95	present	evaluate	3.85e-06
+SLC3A1	chr2:44312619:C:T	global	present	evaluate	1.09465e-05
+SLC3A1	chr2:44312619:C:T	grpmax	present	evaluate	2.51953e-05
+SLC45A2	chr5:33944785:C:T	faf95	site_absent	retain_as_candidate	
+SLC45A2	chr5:33944785:C:T	global	site_absent	retain_as_candidate	
+SLC45A2	chr5:33944785:C:T	grpmax	site_absent	retain_as_candidate	
+SMPD1	chr11:6391803:G:C	faf95	site_absent	retain_as_candidate	
+SMPD1	chr11:6391803:G:C	global	site_absent	retain_as_candidate	
+SMPD1	chr11:6391803:G:C	grpmax	site_absent	retain_as_candidate	
+SOD1	chr21:31668556:G:C	faf95	site_absent	retain_as_candidate	
+SOD1	chr21:31668556:G:C	global	site_absent	retain_as_candidate	
+SOD1	chr21:31668556:G:C	grpmax	site_absent	retain_as_candidate	
+SOX11	chr2:5693026:C:A	faf95	site_absent	retain_as_candidate	
+SOX11	chr2:5693026:C:A	global	site_absent	retain_as_candidate	
+SOX11	chr2:5693026:C:A	grpmax	site_absent	retain_as_candidate	
+SOX5	chr12:23543291:A:G	faf95	site_absent	retain_as_candidate	
+SOX5	chr12:23543291:A:G	global	site_absent	retain_as_candidate	
+SOX5	chr12:23543291:A:G	grpmax	site_absent	retain_as_candidate	
+SOX9	chr17:72123926:C:T	faf95	present_filtered	retain_as_candidate	
+SOX9	chr17:72123926:C:T	global	present_filtered	retain_as_candidate	
+SOX9	chr17:72123926:C:T	grpmax	present_filtered	retain_as_candidate	
+SPAST	chr2:32144956:G:A	faf95	site_absent	retain_as_candidate	
+SPAST	chr2:32144956:G:A	global	site_absent	retain_as_candidate	
+SPAST	chr2:32144956:G:A	grpmax	site_absent	retain_as_candidate	
+SPEN	chr1:15935742:C:T	faf95	site_absent	retain_as_candidate	
+SPEN	chr1:15935742:C:T	global	site_absent	retain_as_candidate	
+SPEN	chr1:15935742:C:T	grpmax	site_absent	retain_as_candidate	
+SPG11	chr15:44572755:G:A	faf95	present	evaluate	3e-07
+SPG11	chr15:44572755:G:A	global	present	evaluate	1.36816e-06
+SPG11	chr15:44572755:G:A	grpmax	present	evaluate	1.79865e-06
+SPTB	chr14:64793046:C:A	faf95	site_absent	retain_as_candidate	
+SPTB	chr14:64793046:C:A	global	site_absent	retain_as_candidate	
+SPTB	chr14:64793046:C:A	grpmax	site_absent	retain_as_candidate	
+SPTBN1	chr2:54631207:C:T	faf95	present	evaluate	0.0
+SPTBN1	chr2:54631207:C:T	global	present	evaluate	1.36813e-06
+SPTBN1	chr2:54631207:C:T	grpmax	present	evaluate	2.98686e-05
+SRRM2	chr16:2756569:C:T	faf95	present	evaluate	0.0
+SRRM2	chr16:2756569:C:T	global	present	evaluate	6.84217e-07
+SRRM2	chr16:2756569:C:T	grpmax	present	evaluate	0.0
+STIM1	chr11:3967560:C:T	faf95	present	evaluate	8.4e-07
+STIM1	chr11:3967560:C:T	global	present	evaluate	2.73629e-06
+STIM1	chr11:3967560:C:T	grpmax	present	evaluate	3.59715e-06
+STING1	chr5:139477423:C:G	faf95	site_absent	retain_as_candidate	
+STING1	chr5:139477423:C:G	global	site_absent	retain_as_candidate	
+STING1	chr5:139477423:C:G	grpmax	site_absent	retain_as_candidate	
+STK11	chr19:1207060:C:G	faf95	site_absent	retain_as_candidate	
+STK11	chr19:1207060:C:G	global	site_absent	retain_as_candidate	
+STK11	chr19:1207060:C:G	grpmax	site_absent	retain_as_candidate	
+STK4	chr20:44981926:C:T	faf95	present	evaluate	7.42e-06
+STK4	chr20:44981926:C:T	global	present	evaluate	6.84758e-06
+STK4	chr20:44981926:C:T	grpmax	present	evaluate	4.47387e-05
+STX11	chr6:144187023:C:A	faf95	present	evaluate	0.0
+STX11	chr6:144187023:C:A	global	present	evaluate	6.85068e-07
+STX11	chr6:144187023:C:A	grpmax	present	evaluate	8.9941e-07
+SURF1	chr9:133352752:A:C	faf95	site_absent	retain_as_candidate	
+SURF1	chr9:133352752:A:C	global	site_absent	retain_as_candidate	
+SURF1	chr9:133352752:A:C	grpmax	site_absent	retain_as_candidate	
+TBK1	chr12:64495749:A:C	faf95	present	evaluate	2.296e-05
+TBK1	chr12:64495749:A:C	global	present	evaluate	2.55651e-05
+TBK1	chr12:64495749:A:C	grpmax	present	evaluate	3.16245e-05
+TCF4	chr18:55228987:C:A	faf95	site_absent	retain_as_candidate	
+TCF4	chr18:55228987:C:A	global	site_absent	retain_as_candidate	
+TCF4	chr18:55228987:C:A	grpmax	site_absent	retain_as_candidate	
+TCTN2	chr12:123690557:C:T	faf95	present	evaluate	0.00017343
+TCTN2	chr12:123690557:C:T	global	present	evaluate	8.2086e-06
+TCTN2	chr12:123690557:C:T	grpmax	present	evaluate	0.000302282
+TECRL	chr4:64309916:A:T	faf95	present	evaluate	0.0
+TECRL	chr4:64309916:A:T	global	present	evaluate	6.92165e-07
+TECRL	chr4:64309916:A:T	grpmax	present	evaluate	2.44117e-05
+TEK	chr9:27192551:C:T	faf95	site_absent	retain_as_candidate	
+TEK	chr9:27192551:C:T	global	site_absent	retain_as_candidate	
+TEK	chr9:27192551:C:T	grpmax	site_absent	retain_as_candidate	
+TG	chr8:132908209:C:T	faf95	present	evaluate	0.0
+TG	chr8:132908209:C:T	global	present	evaluate	1.36819e-06
+TG	chr8:132908209:C:T	grpmax	present	evaluate	2.98686e-05
+TGFB2	chr1:218436029:A:T	faf95	site_absent	retain_as_candidate	
+TGFB2	chr1:218436029:A:T	global	site_absent	retain_as_candidate	
+TGFB2	chr1:218436029:A:T	grpmax	site_absent	retain_as_candidate	
+TGFBR1	chr9:99137957:C:G	faf95	present	evaluate	0.0
+TGFBR1	chr9:99137957:C:G	global	present	evaluate	6.84127e-07
+TGFBR1	chr9:99137957:C:G	grpmax	present	evaluate	0.0
+TGFBR2	chr3:30672253:G:A	faf95	site_absent	retain_as_candidate	
+TGFBR2	chr3:30672253:G:A	global	site_absent	retain_as_candidate	
+TGFBR2	chr3:30672253:G:A	grpmax	site_absent	retain_as_candidate	
+TMEM127	chr2:96253991:G:T	faf95	present	evaluate	0.0
+TMEM127	chr2:96253991:G:T	global	present	evaluate	6.84045e-07
+TMEM127	chr2:96253991:G:T	grpmax	present	evaluate	8.99271e-07
+TNFAIP3	chr6:137871486:C:T	faf95	present	evaluate	0.0
+TNFAIP3	chr6:137871486:C:T	global	present	evaluate	6.84055e-07
+TNFAIP3	chr6:137871486:C:T	grpmax	present	evaluate	8.99277e-07
+TNRC6B	chr22:40266991:C:T	faf95	site_absent	retain_as_candidate	
+TNRC6B	chr22:40266991:C:T	global	site_absent	retain_as_candidate	
+TNRC6B	chr22:40266991:C:T	grpmax	site_absent	retain_as_candidate	
+TRIO	chr5:14394050:C:T	faf95	present	evaluate	0.0
+TRIO	chr5:14394050:C:T	global	present	evaluate	6.84935e-07
+TRIO	chr5:14394050:C:T	grpmax	present	evaluate	9.00135e-07
+TRPC6	chr11:101453086:G:T	faf95	site_absent	retain_as_candidate	
+TRPC6	chr11:101453086:G:T	global	site_absent	retain_as_candidate	
+TRPC6	chr11:101453086:G:T	grpmax	site_absent	retain_as_candidate	
+TRPS1	chr8:115604801:T:A	faf95	site_absent	retain_as_candidate	
+TRPS1	chr8:115604801:T:A	global	site_absent	retain_as_candidate	
+TRPS1	chr8:115604801:T:A	grpmax	site_absent	retain_as_candidate	
+TSC1	chr9:132910631:A:T	faf95	site_absent	retain_as_candidate	
+TSC1	chr9:132910631:A:T	global	site_absent	retain_as_candidate	
+TSC1	chr9:132910631:A:T	grpmax	site_absent	retain_as_candidate	
+TSC2	chr16:2062600:G:A	faf95	site_absent	retain_as_candidate	
+TSC2	chr16:2062600:G:A	global	site_absent	retain_as_candidate	
+TSC2	chr16:2062600:G:A	grpmax	site_absent	retain_as_candidate	
+TTN	chr2:178740065:C:A	faf95	site_absent	retain_as_candidate	
+TTN	chr2:178740065:C:A	global	site_absent	retain_as_candidate	
+TTN	chr2:178740065:C:A	grpmax	site_absent	retain_as_candidate	
+TTR	chr18:31595246:G:C	faf95	site_absent	retain_as_candidate	
+TTR	chr18:31595246:G:C	global	site_absent	retain_as_candidate	
+TTR	chr18:31595246:G:C	grpmax	site_absent	retain_as_candidate	
+TUBA4A	chr2:219251020:G:A	faf95	site_absent	retain_as_candidate	
+TUBA4A	chr2:219251020:G:A	global	site_absent	retain_as_candidate	
+TUBA4A	chr2:219251020:G:A	grpmax	site_absent	retain_as_candidate	
+TYRP1	chr9:12694084:T:C	faf95	present	evaluate	8.35e-06
+TYRP1	chr9:12694084:T:C	global	present	evaluate	1.36809e-06
+TYRP1	chr9:12694084:T:C	grpmax	present	evaluate	5.03778e-05
+UCHL1	chr4:41257735:C:T	faf95	present_filtered	retain_as_candidate	
+UCHL1	chr4:41257735:C:T	global	present_filtered	retain_as_candidate	
+UCHL1	chr4:41257735:C:T	grpmax	present_filtered	retain_as_candidate	
+UMOD	chr16:20348897:C:A	faf95	site_absent	retain_as_candidate	
+UMOD	chr16:20348897:C:A	global	site_absent	retain_as_candidate	
+UMOD	chr16:20348897:C:A	grpmax	site_absent	retain_as_candidate	
+UNC80	chr2:209793792:C:T	faf95	present	evaluate	0.0
+UNC80	chr2:209793792:C:T	global	present	evaluate	1.36817e-06
+UNC80	chr2:209793792:C:T	grpmax	present	evaluate	8.99316e-07
+USH2A	chr1:215877785:C:T	faf95	site_absent	retain_as_candidate	
+USH2A	chr1:215877785:C:T	global	site_absent	retain_as_candidate	
+USH2A	chr1:215877785:C:T	grpmax	site_absent	retain_as_candidate	
+VCP	chr9:35066710:G:A	faf95	present	evaluate	0.0
+VCP	chr9:35066710:G:A	global	present	evaluate	6.84051e-07
+VCP	chr9:35066710:G:A	grpmax	present	evaluate	8.99276e-07
+VPS13B	chr8:99823874:C:T	faf95	present	evaluate	7.2e-07
+VPS13B	chr8:99823874:C:T	global	present	evaluate	2.73724e-06
+VPS13B	chr8:99823874:C:T	grpmax	present	evaluate	2.69844e-06
+WAC	chr10:28583426:C:G	faf95	site_absent	retain_as_candidate	
+WAC	chr10:28583426:C:G	global	site_absent	retain_as_candidate	
+WAC	chr10:28583426:C:G	grpmax	site_absent	retain_as_candidate	
+WNT1	chr12:48980462:G:A	faf95	site_absent	retain_as_candidate	
+WNT1	chr12:48980462:G:A	global	site_absent	retain_as_candidate	
+WNT1	chr12:48980462:G:A	grpmax	site_absent	retain_as_candidate	
+ZBTB20	chr3:114339334:C:T	faf95	site_absent	retain_as_candidate	
+ZBTB20	chr3:114339334:C:T	global	site_absent	retain_as_candidate	
+ZBTB20	chr3:114339334:C:T	grpmax	site_absent	retain_as_candidate	
+ZBTB7A	chr19:4054003:G:T	faf95	present_filtered	retain_as_candidate	
+ZBTB7A	chr19:4054003:G:T	global	present_filtered	retain_as_candidate	
+ZBTB7A	chr19:4054003:G:T	grpmax	present_filtered	retain_as_candidate	
+ZEB2	chr2:144400022:T:G	faf95	present	evaluate	2.003e-05
+ZEB2	chr2:144400022:T:G	global	present	evaluate	2.05216e-06
+ZEB2	chr2:144400022:T:G	grpmax	present	evaluate	7.55668e-05
+ZMYM2	chr13:20082795:C:T	faf95	site_absent	retain_as_candidate	
+ZMYM2	chr13:20082795:C:T	global	site_absent	retain_as_candidate	
+ZMYM2	chr13:20082795:C:T	grpmax	site_absent	retain_as_candidate	
+ZMYND10	chr3:50342083:G:A	faf95	present	evaluate	0.0
+ZMYND10	chr3:50342083:G:A	global	present	evaluate	6.84204e-07
+ZMYND10	chr3:50342083:G:A	grpmax	present	evaluate	8.99368e-07
+ZNF142	chr2:218644610:G:A	faf95	present	evaluate	9.31e-06
+ZNF142	chr2:218644610:G:A	global	present	evaluate	1.23132e-05
+ZNF142	chr2:218644610:G:A	grpmax	present	evaluate	1.52877e-05
